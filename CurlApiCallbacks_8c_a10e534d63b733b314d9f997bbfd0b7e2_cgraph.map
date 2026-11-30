@@ -1,0 +1,31 @@
+<map id="freeCurlApiCallbacks" name="freeCurlApiCallbacks">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,144,163,172"/>
+<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a2f0510dbf519a786a4c8418418983ac1" title=" " alt="" coords="211,118,404,146"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,146,198,144,193,146,164,151"/>
+<area shape="rect" id="Node000014" href="$SslInit_8c.html#aad83b73f60caf85a4c54a99aadeb002c" title=" " alt="" coords="232,170,383,198"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="163,165,218,172,213,174,163,170"/>
+<area shape="rect" id="Node000003" href="$CurlApiCallbacks_8c.html#a80e0f0486b437ba9aa3f2a5be7165dad" title=" " alt="" coords="452,5,693,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,115,387,88,451,60,474,54,469,56,453,65,389,93,336,120"/>
+<area shape="rect" id="Node000005" href="$CurlApiCallbacks_8c.html#a47eb669fd4988fc7a69f6d5f0739824e" title=" " alt="" coords="468,75,677,119"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="404,116,456,112,450,113,405,122"/>
+<area shape="rect" id="Node000006" href="$CurlApiCallbacks_8c.html#a8d86138c22bd10190ec014f2730c9446" title=" " alt="" coords="476,144,669,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="405,142,463,151,458,152,405,147"/>
+<area shape="rect" id="Node000013" href="$CurlApiCallbacks_8c.html#a685c15230b2445f3b77bfeadbe543514" title=" " alt="" coords="476,213,669,258"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="376,143,405,156,420,167,430,178,439,188,453,199,466,207,460,206,451,203,436,192,426,181,417,171,403,161,375,149"/>
+<area shape="rect" id="Node000004" href="$CurlApiCallbacks_8c.html#a0b99cab2c291ae3fc3507b558aa50732" title=" " alt="" coords="741,5,935,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="693,25,728,27,723,28,694,30"/>
+<area shape="rect" id="Node000007" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="775,216,901,244"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="668,187,765,212,760,212,668,192"/>
+<area shape="rect" id="Node000012" href="$Response_8c.html#a46fd3b69d83e915ba67fd37d18d3fc0a" title=" " alt="" coords="757,160,919,188"/>
+<area shape="poly" id="edge11_Node000006_Node000012" title=" " alt="" coords="670,167,745,171,739,172,670,172"/>
+<area shape="rect" id="Node000008" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="1004,190,1140,218"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="901,221,985,213,991,213,902,226"/>
+<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="983,242,1161,270"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="901,234,970,244,965,244,901,240"/>
+<area shape="rect" id="Node000009" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="1209,190,1343,218"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1140,201,1196,204,1191,204,1140,206"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1391,190,1511,218"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1344,201,1378,204,1373,204,1344,206"/>
+<area shape="poly" id="edge13_Node000013_Node000007" title=" " alt="" coords="670,231,762,232,757,232,670,236"/>
+<area shape="poly" id="edge14_Node000013_Node000012" title=" " alt="" coords="669,211,757,193,763,192,670,216"/>
+</map>

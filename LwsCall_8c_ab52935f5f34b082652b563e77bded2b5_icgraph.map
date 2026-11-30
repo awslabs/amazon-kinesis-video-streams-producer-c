@@ -1,0 +1,9 @@
+<map id="lwsIotCallbackRoutine" name="lwsIotCallbackRoutine">
+<area shape="rect" id="Node000001" title=" " alt="" coords="726,14,893,42"/>
+<area shape="rect" id="Node000002" href="$LwsCall_8c.html#a8705286265a9091eddf08dcbfd4b89c4" title=" " alt="" coords="552,14,678,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="708,28,679,30,679,25,713,28"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#gae28f29d61cd81a083bd475601ace42e8" title="Creates an IoT based AWS credential provider object with time function which is based on libWebSocket..." alt="" coords="279,5,504,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="534,28,504,30,504,25,539,28"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga3f966d72311ebdfc66dfcf77aaf41684" title="Creates an IoT based AWS credential provider object using libWebSockets." alt="" coords="5,14,231,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="261,28,231,30,231,25,266,28"/>
+</map>

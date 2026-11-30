@@ -1,0 +1,23 @@
+<map id="continuousRetryStreamRestartHandler" name="continuousRetryStreamRestartHandler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1138,161,1359,206"/>
+<area shape="rect" id="Node000002" href="$ContinuousRetryStreamCallbacks_8c.html#aacc5bf5c8a9993de5a7384d68f4d2c7f" title=" " alt="" coords="884,161,1090,206"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1119,183,1090,186,1090,181,1125,183"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga769a5282a044b423310983b1550694d9" title=" " alt="" coords="619,161,836,206"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="866,183,837,186,836,181,871,183"/>
+<area shape="rect" id="Node000004" href="$CallbacksProvider_8c.html#a020c62e1ff193d474681bef1c94bdcee" title=" " alt="" coords="312,5,540,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="695,148,641,96,607,69,570,47,540,35,540,30,572,42,610,65,645,92,701,149"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga42ffcf860b92e764b2ba56bc5d72fd71" title=" " alt="" coords="312,57,540,102"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="665,154,570,116,532,105,532,99,572,111,670,154"/>
+<area shape="rect" id="Node000006" href="$CallbacksProvider_8c.html#a4888f554a9924ff938cfa522f2ef9ceb" title=" " alt="" coords="281,126,571,171"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="601,169,572,168,571,163,606,169"/>
+<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#gafcd18610ba9ef3d8a4ce62539ddfc2e9" title=" " alt="" coords="312,196,540,240"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="601,198,540,207,539,202,606,197"/>
+<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="289,265,562,310"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="670,212,572,255,533,267,532,262,570,250,665,213"/>
+<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#gacab2eb7cb8bc4a0337c9e257b5933688" title=" " alt="" coords="312,334,540,379"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="700,216,644,274,609,301,572,324,541,338,539,333,570,319,606,297,640,270,695,219"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#gabace8323412b6bd8019502f1f7d13c6a" title=" " alt="" coords="5,126,233,171"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="263,150,234,151,232,146,268,147"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,265,233,310"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="271,288,233,290,233,285,277,287"/>
+</map>

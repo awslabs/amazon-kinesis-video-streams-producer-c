@@ -1,0 +1,11 @@
+<map id="streamLatencyStateMachineHandleStreamLatency" name="streamLatencyStateMachineHandleStreamLatency">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,109,213,154"/>
+<area shape="rect" id="Node000002" href="$StreamLatencyStateMachine_8c.html#a5e76aee0323e5b6ccd1b47ac36ef8088" title=" " alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,107,260,60,281,54,276,57,262,65,158,111"/>
+<area shape="rect" id="Node000003" href="$StreamLatencyStateMachine_8c.html#a8770c07086ce3d8553ee0709a6bdad95" title=" " alt="" coords="261,75,468,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,115,248,112,243,114,214,120"/>
+<area shape="rect" id="Node000004" href="$StreamLatencyStateMachine_8c.html#acfb439b7e3ac5811b03f74c88e78d81f" title=" " alt="" coords="261,144,468,189"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="213,143,248,150,243,151,213,148"/>
+<area shape="rect" id="Node000005" href="$StreamLatencyStateMachine_8c.html#ac95f1fdf11eeb57449dca579bca11a1c" title=" " alt="" coords="261,213,468,258"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="157,152,262,199,281,208,276,208,260,203,156,157"/>
+</map>

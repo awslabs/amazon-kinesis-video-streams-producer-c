@@ -1,0 +1,5 @@
+<map id="lwsIotCallbackRoutine" name="lwsIotCallbackRoutine">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,14,172,42"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="220,5,409,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="172,25,207,27,201,28,172,30"/>
+</map>

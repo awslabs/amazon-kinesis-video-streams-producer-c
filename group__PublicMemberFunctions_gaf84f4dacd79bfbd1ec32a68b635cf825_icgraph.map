@@ -1,7 +1,7 @@
 <map id="setPlatformCallbacks" name="setPlatformCallbacks">
-<area shape="rect" id="Node000001" title=" " alt="" coords="285,45,447,70"/>
-<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga6c756db8510b65b24a817519b19e5ee2" title=" " alt="" coords="5,5,237,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="271,48,237,43,238,38,272,42"/>
-<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga3699db3e21ea25c1efa068ab4f7f2f55" title=" " alt="" coords="23,69,219,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="272,72,220,79,219,74,271,67"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="285,48,445,76"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga6c756db8510b65b24a817519b19e5ee2" title=" " alt="" coords="5,5,237,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="266,49,237,47,237,41,272,48"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga3699db3e21ea25c1efa068ab4f7f2f55" title=" " alt="" coords="23,75,219,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="267,76,219,86,219,80,272,75"/>
 </map>

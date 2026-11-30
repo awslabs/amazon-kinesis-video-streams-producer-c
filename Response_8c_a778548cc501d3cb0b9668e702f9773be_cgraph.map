@@ -1,0 +1,9 @@
+<map id="curlCompleteSync" name="curlCompleteSync">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,65,145,93"/>
+<area shape="rect" id="Node000002" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="208,5,366,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,62,192,42,220,36,216,39,193,47,125,67"/>
+<area shape="rect" id="Node000003" href="$Response_8c.html#acfb13a87640fc1c4f0a38962c5afcb57" title=" " alt="" coords="193,57,382,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="144,77,179,78,174,80,146,82"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="193,126,382,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="120,91,204,120,200,122,119,96"/>
+</map>

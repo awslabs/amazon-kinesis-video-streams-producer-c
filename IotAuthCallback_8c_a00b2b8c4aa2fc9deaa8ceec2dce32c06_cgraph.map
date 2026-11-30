@@ -1,0 +1,9 @@
+<map id="freeIotAuthCallbacksFunc" name="freeIotAuthCallbacksFunc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,193,33"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#gaefb55592d3e82672a97d95005e9510ea" title=" " alt="" coords="241,5,398,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,17,228,19,222,19,193,22"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="446,5,631,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="398,17,433,19,428,19,398,22"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="679,5,828,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="632,17,666,19,661,19,632,22"/>
+</map>

@@ -1,0 +1,59 @@
+<map id="putStreamCurlHandler" name="putStreamCurlHandler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,196,172,224"/>
+<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a685c15230b2445f3b77bfeadbe543514" title=" " alt="" coords="220,101,413,146"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,193,219,155,239,149,235,153,221,160,127,197"/>
+<area shape="rect" id="Node000009" href="$CurlApiCallbacks_8c.html#a8d62bf6addd66eb42d60e393bd83f059" title=" " alt="" coords="271,169,362,197"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="170,198,257,188,253,192,173,202"/>
+<area shape="rect" id="Node000014" href="$CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="254,221,378,249"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="171,217,241,225,236,228,173,222"/>
+<area shape="rect" id="Node000015" href="$group__PublicMemberFunctions.html#gabc9cba91eff17dd6b7ddc04204e294ee" title="Signs a request by appending SigV4 headers." alt="" coords="240,469,393,497"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="103,222,296,456,291,458,100,226"/>
+<area shape="rect" id="Node000003" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="500,57,627,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="412,100,488,86,483,89,415,105"/>
+<area shape="rect" id="Node000008" href="$Response_8c.html#a46fd3b69d83e915ba67fd37d18d3fc0a" title=" " alt="" coords="483,109,644,137"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="413,121,470,122,465,124,415,126"/>
+<area shape="rect" id="Node000004" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="744,5,881,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="626,56,731,35,727,38,628,60"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="723,57,902,85"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="626,69,710,70,705,72,628,74"/>
+<area shape="rect" id="Node000005" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="990,5,1124,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="881,17,977,18,972,20,882,22"/>
+<area shape="rect" id="Node000006" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1204,5,1323,33"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1124,17,1191,19,1186,20,1125,22"/>
+<area shape="rect" id="Node000010" href="$Response_8c.html#a778548cc501d3cb0b9668e702f9773be" title=" " alt="" coords="494,169,633,197"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="362,181,481,182,476,185,363,186"/>
+<area shape="rect" id="Node000011" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="733,109,892,137"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="623,166,740,140,735,142,625,171"/>
+<area shape="rect" id="Node000012" href="$Response_8c.html#acfb13a87640fc1c4f0a38962c5afcb57" title=" " alt="" coords="718,161,907,206"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="633,181,705,182,700,184,634,186"/>
+<area shape="rect" id="Node000013" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="718,230,907,275"/>
+<area shape="poly" id="edge12_Node000010_Node000013" title=" " alt="" coords="616,195,718,225,712,226,616,200"/>
+<area shape="rect" id="Node000016" href="$AwsV4Signer_8c.html#a62b4afef0c19c6c33697ca6c67373967" title=" " alt="" coords="461,417,666,445"/>
+<area shape="poly" id="edge15_Node000015_Node000016" title=" " alt="" coords="385,466,482,448,477,450,386,471"/>
+<area shape="rect" id="Node000025" href="$AwsV4Signer_8c.html#a3242f05235395fe08e93fe928fabb69d" title=" " alt="" coords="461,469,666,497"/>
+<area shape="poly" id="edge26_Node000015_Node000025" title=" " alt="" coords="393,481,448,483,443,484,394,486"/>
+<area shape="rect" id="Node000026" href="$group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144" title="Gets a request host string." alt="" coords="501,521,626,549"/>
+<area shape="poly" id="edge27_Node000015_Node000026" title=" " alt="" coords="386,495,488,519,483,519,386,500"/>
+<area shape="rect" id="Node000027" href="$group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="493,573,634,601"/>
+<area shape="poly" id="edge28_Node000015_Node000027" title=" " alt="" coords="341,495,395,526,462,558,487,569,481,568,460,563,393,531,340,500"/>
+<area shape="rect" id="Node000017" href="$AwsV4Signer_8c.html#ad218fad7261d0b0045ca697b921ba10c" title=" " alt="" coords="714,350,911,395"/>
+<area shape="poly" id="edge16_Node000016_Node000017" title=" " alt="" coords="625,414,703,398,698,400,626,419"/>
+<area shape="rect" id="Node000019" href="$AwsV4Signer_8c.html#a486305f06a6be62b4e9237d17a59a098" title=" " alt="" coords="969,255,1146,282"/>
+<area shape="poly" id="edge24_Node000016_Node000019" title=" " alt="" coords="582,414,638,375,675,353,713,335,757,322,818,308,956,284,951,286,819,313,758,327,715,340,677,358,641,379,584,419"/>
+<area shape="rect" id="Node000022" href="$AwsV4Signer_8c.html#aa67eb49f569dfa8e986445f36832c5f7" title=" " alt="" coords="983,463,1132,490"/>
+<area shape="poly" id="edge25_Node000016_Node000022" title=" " alt="" coords="667,435,911,455,970,464,965,465,910,460,667,440"/>
+<area shape="rect" id="Node000023" href="$AwsV4Signer_8c.html#a44b1d3966ce72a73bd52d4c0f40cf241" title=" " alt="" coords="720,469,905,497"/>
+<area shape="poly" id="edge22_Node000016_Node000023" title=" " alt="" coords="634,443,730,465,725,466,633,448"/>
+<area shape="rect" id="Node000024" href="$AwsV4Signer_8c.html#ae41b196e12580d13f81dae8c852e85d8" title=" " alt="" coords="727,521,898,549"/>
+<area shape="poly" id="edge23_Node000016_Node000024" title=" " alt="" coords="640,443,668,456,683,468,693,482,701,494,716,506,729,516,724,515,713,511,697,498,688,485,679,472,665,460,639,448"/>
+<area shape="rect" id="Node000018" href="$AwsV4Signer_8c.html#aa9a42c29594cb306e6ab537c1f45b1c1" title=" " alt="" coords="959,307,1156,334"/>
+<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="911,349,977,337,972,339,912,354"/>
+<area shape="poly" id="edge18_Node000017_Node000019" title=" " alt="" coords="873,347,909,329,933,310,957,293,973,289,978,287,960,297,936,315,912,333,875,352"/>
+<area shape="rect" id="Node000020" href="$AwsV4Signer_8c.html#ad4614a1a0a6694f33c619c20900a48e3" title=" " alt="" coords="995,359,1120,386"/>
+<area shape="poly" id="edge19_Node000017_Node000020" title=" " alt="" coords="911,370,982,372,976,373,912,375"/>
+<area shape="rect" id="Node000021" href="$AwsV4Signer_8c.html#a712ec4f93fdd8f80a848bf99ca6abe34" title=" " alt="" coords="976,411,1138,438"/>
+<area shape="poly" id="edge20_Node000017_Node000021" title=" " alt="" coords="911,391,977,407,972,407,911,396"/>
+<area shape="poly" id="edge21_Node000017_Node000022" title=" " alt="" coords="874,393,912,412,936,430,960,448,978,457,973,457,957,452,933,435,909,416,873,398"/>
+<area shape="rect" id="Node000028" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="731,573,894,601"/>
+<area shape="poly" id="edge29_Node000027_Node000028" title=" " alt="" coords="635,585,718,587,713,587,635,590"/>
+</map>

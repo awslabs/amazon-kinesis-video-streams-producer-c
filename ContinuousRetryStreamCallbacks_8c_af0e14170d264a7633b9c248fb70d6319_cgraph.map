@@ -1,0 +1,7 @@
+<map id="getStreamMapping" name="getStreamMapping">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,32,151,60"/>
+<area shape="rect" id="Node000002" href="$ConnectionStaleStateMachine_8c.html#a54b6d386f1d1ba4db7064d30ada5561a" title=" " alt="" coords="199,5,435,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,35,186,33,181,35,151,40"/>
+<area shape="rect" id="Node000003" href="$StreamLatencyStateMachine_8c.html#a8e92a612c27580d5a86d96c9f8d929b3" title=" " alt="" coords="203,57,431,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="151,51,190,57,185,58,151,56"/>
+</map>

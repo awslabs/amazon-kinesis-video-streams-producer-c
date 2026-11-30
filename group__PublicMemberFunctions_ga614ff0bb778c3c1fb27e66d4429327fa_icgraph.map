@@ -1,11 +1,11 @@
 <map id="createCurlIotCredentialProviderWithTime" name="createCurlIotCredentialProviderWithTime">
-<area shape="rect" id="Node000001" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="879,23,1105,63"/>
-<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#gab4a9b009056672dbeeea6c79bfc6a797" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="604,5,831,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="865,34,831,31,831,26,865,29"/>
-<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga8a84bd94812cefeab5b52176e5d7401c" title=" " alt="" coords="631,55,804,80"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="865,57,804,62,804,57,865,52"/>
-<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="281,47,556,87"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="617,70,556,70,556,65,617,65"/>
-<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,47,233,87"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="268,70,233,70,233,65,268,65"/>
+<area shape="rect" id="Node000001" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="876,24,1103,68"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#gab4a9b009056672dbeeea6c79bfc6a797" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="602,5,828,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="858,33,829,33,829,28,863,33"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga8a84bd94812cefeab5b52176e5d7401c" title=" " alt="" coords="629,57,801,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="863,58,802,66,802,61,858,58"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="281,49,554,94"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="611,71,554,74,554,69,616,71"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,49,233,94"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="262,71,233,74,233,69,268,71"/>
 </map>

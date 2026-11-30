@@ -22,7 +22,7 @@ var searchData=
   ['getiotcredentials_19',['getIotCredentials',['../IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df',1,'IotCredentialProvider.c']]],
   ['getrandomnumberaggregate_20',['getRandomNumberAggregate',['../CallbacksProvider_8c.html#a3c2aae771e35c0873f21f027274dea11',1,'CallbacksProvider.c']]],
   ['getrandomnumberfn_21',['getRandomNumberFn',['../struct____PlatformCallbacks.html#a80dbf52dd62e3ba7f784bd2c2b2ca3ec',1,'__PlatformCallbacks']]],
-  ['getrequesthost_22',['getrequesthost',['../group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144',1,'getRequestHost(PCHAR pUrl, PCHAR *ppStart, PCHAR *ppEnd):&#160;AwsV4Signer.c'],['../group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144',1,'getRequestHost(PCHAR, PCHAR *, PCHAR *):&#160;AwsV4Signer.c']]],
+  ['getrequesthost_22',['getRequestHost',['../group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144',1,'getRequestHost(PCHAR, PCHAR *, PCHAR *):&#160;AwsV4Signer.c'],['../group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144',1,'getRequestHost(PCHAR pUrl, PCHAR *ppStart, PCHAR *ppEnd):&#160;AwsV4Signer.c']]],
   ['getrequestverbstring_23',['getRequestVerbString',['../AwsV4Signer_8c.html#a712ec4f93fdd8f80a848bf99ca6abe34',1,'AwsV4Signer.c']]],
   ['getsecuritytokenaggregate_24',['getSecurityTokenAggregate',['../CallbacksProvider_8c.html#add9bf6e3a774069651a149f299c9cd0e',1,'CallbacksProvider.c']]],
   ['getsecuritytokencredentialproviderfunc_25',['getSecurityTokenCredentialProviderFunc',['../CredentialProviderAuthCallbacks_8c.html#a5ff17d5407940807a20ab2d34454f6e1',1,'CredentialProviderAuthCallbacks.c']]],
@@ -31,7 +31,7 @@ var searchData=
   ['getsecuritytokeniotfunc_28',['getSecurityTokenIotFunc',['../IotAuthCallback_8c.html#a878b8105f7b05b6575a49ecad0f59f2a',1,'IotAuthCallback.c']]],
   ['getsecuritytokenstaticfunc_29',['getSecurityTokenStaticFunc',['../StaticAuthCallbacks_8c.html#ae40218d7597a2dbf04c65657b36baf25',1,'StaticAuthCallbacks.c']]],
   ['getservicecallresultfromcurlstatus_30',['getServiceCallResultFromCurlStatus',['../Response_8c.html#acfb13a87640fc1c4f0a38962c5afcb57',1,'Response.c']]],
-  ['getservicecallresultfromhttpstatus_31',['getservicecallresultfromhttpstatus',['../group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b',1,'getServiceCallResultFromHttpStatus(UINT32):&#160;RequestInfo.c'],['../group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b',1,'getServiceCallResultFromHttpStatus(UINT32 httpStatus):&#160;RequestInfo.c']]],
+  ['getservicecallresultfromhttpstatus_31',['getServiceCallResultFromHttpStatus',['../group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b',1,'getServiceCallResultFromHttpStatus(UINT32):&#160;RequestInfo.c'],['../group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b',1,'getServiceCallResultFromHttpStatus(UINT32 httpStatus):&#160;RequestInfo.c']]],
   ['getsslcertnamefromtype_32',['getSslCertNameFromType',['../Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1',1,'Util.c']]],
   ['getstaticcredentials_33',['getStaticCredentials',['../StaticCredentialProvider_8c.html#a2f5490ab05f15466a4218788806af6d5',1,'StaticCredentialProvider.c']]],
   ['getstreamingendpointaggregate_34',['getStreamingEndpointAggregate',['../CallbacksProvider_8c.html#a8223219816d48805165bb7e742851995',1,'CallbacksProvider.c']]],
@@ -47,5 +47,5 @@ var searchData=
   ['getstreamingtokenstaticfunc_44',['getStreamingTokenStaticFunc',['../StaticAuthCallbacks_8c.html#a210eaa03571b74e4ca79dad52d98d4b0',1,'StaticAuthCallbacks.c']]],
   ['getstreammapping_45',['getStreamMapping',['../ContinuousRetryStreamCallbacks_8c.html#af0e14170d264a7633b9c248fb70d6319',1,'ContinuousRetryStreamCallbacks.c']]],
   ['getstreamstatusfromstring_46',['getStreamStatusFromString',['../CurlApiCallbacks_8c.html#a553e06924d20397f3f9a6a3a1e8acec0',1,'CurlApiCallbacks.c']]],
-  ['getuseragentstring_47',['getuseragentstring',['../group__PublicMemberFunctions.html#ga30d52b573e074f5a4b59fe5acfefb290',1,'getUserAgentString(PCHAR, PCHAR, UINT32, PCHAR):&#160;Version.c'],['../group__PublicMemberFunctions.html#ga30d52b573e074f5a4b59fe5acfefb290',1,'getUserAgentString(PCHAR userAgentName, PCHAR customUserAgent, UINT32 len, PCHAR pUserAgent):&#160;Version.c']]]
+  ['getuseragentstring_47',['getUserAgentString',['../group__PublicMemberFunctions.html#ga30d52b573e074f5a4b59fe5acfefb290',1,'getUserAgentString(PCHAR, PCHAR, UINT32, PCHAR):&#160;Version.c'],['../group__PublicMemberFunctions.html#ga30d52b573e074f5a4b59fe5acfefb290',1,'getUserAgentString(PCHAR userAgentName, PCHAR customUserAgent, UINT32 len, PCHAR pUserAgent):&#160;Version.c']]]
 ];

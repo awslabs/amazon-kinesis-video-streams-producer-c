@@ -1,0 +1,9 @@
+<map id="blockingLwsCall" name="blockingLwsCall">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,32,132,60"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144" title="Gets a request host string." alt="" coords="200,5,326,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,35,187,29,182,31,133,40"/>
+<area shape="rect" id="Node000003" href="$LwsCall_8c.html#ab52935f5f34b082652b563e77bded2b5" title=" " alt="" coords="180,57,346,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,51,166,58,161,59,132,57"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="394,49,583,94"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="347,69,381,71,376,71,347,74"/>
+</map>

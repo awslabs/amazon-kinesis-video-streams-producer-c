@@ -1,0 +1,19 @@
+<map id="continuousRetryStreamLatencyPressureHandler" name="continuousRetryStreamLatencyPressureHandler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,114,231,159"/>
+<area shape="rect" id="Node000002" href="$ContinuousRetryStreamCallbacks_8c.html#af0e14170d264a7633b9c248fb70d6319" title=" " alt="" coords="310,57,455,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,111,311,88,306,91,212,116"/>
+<area shape="rect" id="Node000005" href="$StreamLatencyStateMachine_8c.html#a10b35289b7c56815ae6725e943d5a692" title=" " alt="" coords="279,178,486,223"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="213,157,275,173,270,175,213,162"/>
+<area shape="rect" id="Node000003" href="$ConnectionStaleStateMachine_8c.html#a54b6d386f1d1ba4db7064d30ada5561a" title=" " alt="" coords="534,5,770,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="455,55,564,35,559,38,456,60"/>
+<area shape="rect" id="Node000004" href="$StreamLatencyStateMachine_8c.html#a8e92a612c27580d5a86d96c9f8d929b3" title=" " alt="" coords="538,57,766,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="455,69,525,70,520,72,456,74"/>
+<area shape="rect" id="Node000006" href="$StreamLatencyStateMachine_8c.html#a5e76aee0323e5b6ccd1b47ac36ef8088" title=" " alt="" coords="548,109,756,154"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="471,175,550,157,545,159,473,180"/>
+<area shape="rect" id="Node000007" href="$StreamLatencyStateMachine_8c.html#a8770c07086ce3d8553ee0709a6bdad95" title=" " alt="" coords="548,178,756,223"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="486,198,535,200,530,201,487,203"/>
+<area shape="rect" id="Node000008" href="$StreamLatencyStateMachine_8c.html#acfb439b7e3ac5811b03f74c88e78d81f" title=" " alt="" coords="548,248,756,292"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="472,221,550,243,545,243,472,226"/>
+<area shape="rect" id="Node000009" href="$StreamLatencyStateMachine_8c.html#ac95f1fdf11eeb57449dca579bca11a1c" title=" " alt="" coords="548,317,756,362"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="412,221,467,262,535,302,551,311,546,310,533,307,464,267,410,226"/>
+</map>

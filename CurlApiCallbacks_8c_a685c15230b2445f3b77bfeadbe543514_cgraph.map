@@ -1,0 +1,15 @@
+<map id="curlApiCallbacksShutdownActiveUploads" name="curlApiCallbacksShutdownActiveUploads">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,49,199,94"/>
+<area shape="rect" id="Node000002" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="264,31,390,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,57,251,53,246,54,199,62"/>
+<area shape="rect" id="Node000007" href="$Response_8c.html#a46fd3b69d83e915ba67fd37d18d3fc0a" title=" " alt="" coords="247,83,408,110"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="199,79,234,86,228,86,199,85"/>
+<area shape="rect" id="Node000003" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="477,5,613,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="391,35,464,28,459,29,391,40"/>
+<area shape="rect" id="Node000006" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="456,57,634,85"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="391,50,443,58,438,58,391,55"/>
+<area shape="rect" id="Node000004" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="682,5,817,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="613,17,669,19,664,19,614,22"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="865,5,984,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="817,17,851,19,846,19,817,22"/>
+</map>

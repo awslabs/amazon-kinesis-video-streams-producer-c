@@ -1,23 +1,23 @@
 <map id="getUserAgentString" name="getUserAgentString">
-<area shape="rect" id="Node000001" title="Creates a user agent string." alt="" coords="1117,159,1267,184"/>
-<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a130e64adf86a4615c3e31fe7044c014a" title=" " alt="" coords="896,159,1069,184"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1104,174,1070,174,1070,169,1104,169"/>
-<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83" title=" " alt="" coords="620,151,848,191"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="882,174,848,174,848,169,882,169"/>
-<area shape="rect" id="Node000004" href="$CallbacksProvider_8c.html#a020c62e1ff193d474681bef1c94bdcee" title=" " alt="" coords="313,5,541,31"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="703,143,645,92,609,67,571,46,534,33,536,28,573,41,612,62,648,88,706,139"/>
-<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga42ffcf860b92e764b2ba56bc5d72fd71" title=" " alt="" coords="313,55,541,95"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="675,148,571,110,527,98,529,93,573,105,676,143"/>
-<area shape="rect" id="Node000006" href="$CallbacksProvider_8c.html#a4888f554a9924ff938cfa522f2ef9ceb" title=" " alt="" coords="281,119,572,159"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="606,161,572,157,573,152,606,155"/>
-<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#gafcd18610ba9ef3d8a4ce62539ddfc2e9" title=" " alt="" coords="313,183,541,223"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="607,187,541,194,541,189,606,182"/>
-<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="289,247,564,287"/>
-<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="676,199,573,238,529,250,527,245,571,233,675,194"/>
-<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#gacab2eb7cb8bc4a0337c9e257b5933688" title=" " alt="" coords="313,311,541,351"/>
-<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="705,203,647,254,611,280,573,302,542,314,540,309,571,297,609,276,644,250,702,199"/>
-<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#gabace8323412b6bd8019502f1f7d13c6a" title=" " alt="" coords="5,119,233,159"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="268,142,233,142,233,137,268,137"/>
-<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,247,233,287"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="276,270,234,270,234,265,276,265"/>
+<area shape="rect" id="Node000001" title="Creates a user agent string." alt="" coords="1115,169,1263,197"/>
+<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a130e64adf86a4615c3e31fe7044c014a" title=" " alt="" coords="894,169,1067,197"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1096,183,1068,186,1067,181,1102,183"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83" title=" " alt="" coords="619,161,846,206"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="876,183,847,186,846,181,881,183"/>
+<area shape="rect" id="Node000004" href="$CallbacksProvider_8c.html#a020c62e1ff193d474681bef1c94bdcee" title=" " alt="" coords="312,5,540,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="700,149,644,96,608,69,570,47,540,36,540,30,572,42,611,65,647,92,705,149"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga42ffcf860b92e764b2ba56bc5d72fd71" title=" " alt="" coords="312,57,540,102"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="668,154,570,116,532,105,531,99,572,111,673,154"/>
+<area shape="rect" id="Node000006" href="$CallbacksProvider_8c.html#a4888f554a9924ff938cfa522f2ef9ceb" title=" " alt="" coords="281,126,571,171"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="601,169,572,168,571,162,606,168"/>
+<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#gafcd18610ba9ef3d8a4ce62539ddfc2e9" title=" " alt="" coords="312,196,540,240"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="601,198,540,208,539,202,606,197"/>
+<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="289,265,562,310"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="673,212,572,255,532,267,531,262,570,250,668,213"/>
+<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#gacab2eb7cb8bc4a0337c9e257b5933688" title=" " alt="" coords="312,334,540,379"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="704,216,646,273,610,301,572,324,541,337,539,332,570,319,607,297,643,269,699,218"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#gabace8323412b6bd8019502f1f7d13c6a" title=" " alt="" coords="5,126,233,171"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="263,150,234,151,232,146,268,147"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,265,233,310"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="271,288,233,290,233,285,277,287"/>
 </map>

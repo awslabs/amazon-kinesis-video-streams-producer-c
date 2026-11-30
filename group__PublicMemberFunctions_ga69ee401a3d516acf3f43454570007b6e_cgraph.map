@@ -1,40 +1,40 @@
 <map id="createStaticAuthCallbacks" name="createStaticAuthCallbacks">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,289,199,315"/>
-<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga6b3d5c98d6dc8b6060fa8a8a2c9669c7" title=" " alt="" coords="285,140,423,165"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,287,245,205,313,169,315,174,248,210,123,291"/>
-<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#ga76944b3c59fd2fad4348349a00c1bc49" title="Creates a Static AWS credential provider object." alt="" coords="511,252,733,277"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="184,287,246,279,376,270,498,265,498,270,376,275,247,285,185,292"/>
-<area shape="rect" id="Node000013" href="$group__PublicMemberFunctions.html#ga5d6efb4bcce7b45136d21dd7c21b05d3" title=" " alt="" coords="533,301,711,327"/>
-<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="199,298,461,301,519,304,519,309,461,306,199,303"/>
-<area shape="rect" id="Node000014" href="$StaticAuthCallbacks_8c.html#a6ed8933ffce03b0b35f1a6fc5afaa943" title=" " alt="" coords="250,315,458,340"/>
-<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="199,309,237,313,236,318,199,314"/>
-<area shape="rect" id="Node000015" href="$StaticAuthCallbacks_8c.html#ae40218d7597a2dbf04c65657b36baf25" title=" " alt="" coords="254,364,454,389"/>
-<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="137,312,247,350,278,358,277,363,246,355,135,317"/>
-<area shape="rect" id="Node000016" href="$StaticAuthCallbacks_8c.html#a210eaa03571b74e4ca79dad52d98d4b0" title=" " alt="" coords="247,413,461,439"/>
-<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="119,313,173,356,209,379,248,400,267,407,265,412,246,404,207,384,170,360,116,317"/>
-<area shape="rect" id="Node000003" href="$CallbacksProvider_8c.html#ad12c94ae140c934f01effa3c122bd735" title=" " alt="" coords="517,5,727,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="367,138,426,90,465,62,508,40,528,32,530,37,510,44,468,67,429,94,371,142"/>
-<area shape="rect" id="Node000004" href="$CallbacksProvider_8c.html#a8744dc5e9cc05cb24af5e62123f90205" title=" " alt="" coords="511,55,733,80"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="382,137,440,113,509,89,539,80,541,86,510,94,442,118,384,142"/>
-<area shape="rect" id="Node000005" href="$CallbacksProvider_8c.html#a5e3f4330afe31e4329e7415e764a762c" title=" " alt="" coords="509,104,735,129"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="423,141,513,129,514,134,424,146"/>
-<area shape="rect" id="Node000006" href="$CallbacksProvider_8c.html#add9bf6e3a774069651a149f299c9cd0e" title=" " alt="" coords="522,153,722,179"/>
-<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="424,153,508,158,508,163,424,159"/>
-<area shape="rect" id="Node000007" href="$CallbacksProvider_8c.html#ae3e9564183aef54c638217b317359189" title=" " alt="" coords="515,203,729,228"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="408,163,510,187,552,197,550,202,509,193,406,168"/>
-<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="804,203,968,228"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="690,249,803,228,804,233,691,255"/>
-<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#ga94a14bb7bbda0b12bd2afb55da9374ce" title="Frees a Static Aws credential provider object." alt="" coords="783,301,989,327"/>
-<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="691,275,804,296,803,301,690,280"/>
-<area shape="rect" id="Node000012" href="$StaticCredentialProvider_8c.html#a2f5490ab05f15466a4218788806af6d5" title=" " alt="" coords="809,252,963,277"/>
-<area shape="poly" id="edge12_Node000008_Node000012" title=" " alt="" coords="733,262,795,262,795,267,733,267"/>
-<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1037,252,1187,277"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="945,225,1040,246,1039,252,944,231"/>
-<area shape="poly" id="edge11_Node000011_Node000010" title=" " alt="" coords="944,299,1039,278,1040,283,945,304"/>
-<area shape="poly" id="edge14_Node000013_Node000011" title=" " alt="" coords="711,311,769,311,769,317,711,317"/>
-<area shape="poly" id="edge16_Node000014_Node000013" title=" " alt="" coords="458,319,519,316,519,322,458,325"/>
-<area shape="rect" id="Node000017" href="$CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="533,364,711,389"/>
-<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="423,411,538,389,539,395,424,416"/>
-<area shape="rect" id="Node000018" href="$CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="559,413,685,439"/>
-<area shape="poly" id="edge20_Node000016_Node000018" title=" " alt="" coords="461,423,546,423,546,429,461,429"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,292,198,320"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga6b3d5c98d6dc8b6060fa8a8a2c9669c7" title=" " alt="" coords="283,136,422,164"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,290,244,209,314,170,310,173,247,213,125,294"/>
+<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#ga76944b3c59fd2fad4348349a00c1bc49" title="Creates a Static AWS credential provider object." alt="" coords="509,265,729,293"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="186,289,245,282,373,275,496,276,491,278,373,281,246,287,188,294"/>
+<area shape="rect" id="Node000013" href="$group__PublicMemberFunctions.html#ga5d6efb4bcce7b45136d21dd7c21b05d3" title=" " alt="" coords="530,317,708,345"/>
+<area shape="poly" id="edge13_Node000001_Node000013" title=" " alt="" coords="198,299,323,298,459,303,531,314,526,315,459,308,322,303,199,304"/>
+<area shape="rect" id="Node000014" href="$StaticAuthCallbacks_8c.html#a6ed8933ffce03b0b35f1a6fc5afaa943" title=" " alt="" coords="249,317,456,345"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="198,313,236,318,231,320,199,318"/>
+<area shape="rect" id="Node000015" href="$StaticAuthCallbacks_8c.html#ae40218d7597a2dbf04c65657b36baf25" title=" " alt="" coords="253,369,452,397"/>
+<area shape="poly" id="edge17_Node000001_Node000015" title=" " alt="" coords="140,317,246,354,278,365,273,365,245,359,140,323"/>
+<area shape="rect" id="Node000016" href="$StaticAuthCallbacks_8c.html#a210eaa03571b74e4ca79dad52d98d4b0" title=" " alt="" coords="246,421,459,449"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="119,317,174,362,209,386,247,406,267,416,262,416,245,411,206,390,171,366,118,323"/>
+<area shape="rect" id="Node000003" href="$CallbacksProvider_8c.html#ad12c94ae140c934f01effa3c122bd735" title=" " alt="" coords="514,5,724,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="369,133,427,89,465,64,506,43,530,37,525,39,508,48,468,69,430,93,372,138"/>
+<area shape="rect" id="Node000004" href="$CallbacksProvider_8c.html#a8744dc5e9cc05cb24af5e62123f90205" title=" " alt="" coords="508,57,730,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="392,133,506,95,541,88,537,90,508,100,394,138"/>
+<area shape="rect" id="Node000005" href="$CallbacksProvider_8c.html#a5e3f4330afe31e4329e7415e764a762c" title=" " alt="" coords="507,109,731,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="421,140,494,135,489,137,423,145"/>
+<area shape="rect" id="Node000006" href="$CallbacksProvider_8c.html#add9bf6e3a774069651a149f299c9cd0e" title=" " alt="" coords="520,161,719,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="422,154,506,163,501,165,423,159"/>
+<area shape="rect" id="Node000007" href="$CallbacksProvider_8c.html#ae3e9564183aef54c638217b317359189" title=" " alt="" coords="512,213,726,241"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="394,162,508,198,542,209,536,209,506,203,394,167"/>
+<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="800,213,964,241"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="692,262,796,244,791,245,694,267"/>
+<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#ga94a14bb7bbda0b12bd2afb55da9374ce" title="Frees a Static Aws credential provider object." alt="" coords="779,317,985,345"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="693,291,796,314,791,314,693,296"/>
+<area shape="rect" id="Node000012" href="$StaticCredentialProvider_8c.html#a2f5490ab05f15466a4218788806af6d5" title=" " alt="" coords="805,265,959,293"/>
+<area shape="poly" id="edge12_Node000008_Node000012" title=" " alt="" coords="729,277,792,279,787,280,730,282"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1033,265,1181,293"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="945,239,1031,261,1026,261,945,244"/>
+<area shape="poly" id="edge11_Node000011_Node000010" title=" " alt="" coords="945,314,1026,298,1031,297,946,319"/>
+<area shape="poly" id="edge14_Node000013_Node000011" title=" " alt="" coords="708,329,767,331,761,331,708,334"/>
+<area shape="poly" id="edge16_Node000014_Node000013" title=" " alt="" coords="456,329,518,331,512,332,457,334"/>
+<area shape="rect" id="Node000017" href="$CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="531,395,707,422"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="459,422,518,419,513,419,460,427"/>
+<area shape="rect" id="Node000018" href="$CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="557,447,681,474"/>
+<area shape="poly" id="edge20_Node000016_Node000018" title=" " alt="" coords="460,443,544,453,539,453,459,448"/>
 </map>

@@ -1,0 +1,21 @@
+<map id="generateAwsSigV4Signature" name="generateAwsSigV4Signature">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,169,211,197"/>
+<area shape="rect" id="Node000002" href="$AwsV4Signer_8c.html#ad218fad7261d0b0045ca697b921ba10c" title=" " alt="" coords="259,101,455,146"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,166,249,148,244,151,169,171"/>
+<area shape="rect" id="Node000004" href="$AwsV4Signer_8c.html#a486305f06a6be62b4e9237d17a59a098" title=" " alt="" coords="513,5,690,33"/>
+<area shape="poly" id="edge9_Node000001_Node000004" title=" " alt="" coords="125,167,182,126,219,105,258,86,318,65,380,49,500,29,495,31,382,54,320,70,260,91,221,109,185,131,129,171"/>
+<area shape="rect" id="Node000007" href="$AwsV4Signer_8c.html#aa67eb49f569dfa8e986445f36832c5f7" title=" " alt="" coords="528,213,676,241"/>
+<area shape="poly" id="edge10_Node000001_Node000007" title=" " alt="" coords="211,186,455,206,515,215,509,215,455,211,211,192"/>
+<area shape="rect" id="Node000008" href="$AwsV4Signer_8c.html#a44b1d3966ce72a73bd52d4c0f40cf241" title=" " alt="" coords="264,220,450,248"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="179,195,273,215,268,217,179,200"/>
+<area shape="rect" id="Node000009" href="$AwsV4Signer_8c.html#ae41b196e12580d13f81dae8c852e85d8" title=" " alt="" coords="272,272,442,300"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="134,195,191,225,260,257,284,267,278,267,258,262,189,230,133,200"/>
+<area shape="rect" id="Node000003" href="$AwsV4Signer_8c.html#aa9a42c29594cb306e6ab537c1f45b1c1" title=" " alt="" coords="503,57,700,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="455,100,521,88,516,90,456,105"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="394,98,444,70,502,43,527,37,523,39,504,48,447,75,396,103"/>
+<area shape="rect" id="Node000005" href="$AwsV4Signer_8c.html#ad4614a1a0a6694f33c619c20900a48e3" title=" " alt="" coords="539,109,664,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="455,121,526,123,521,124,456,126"/>
+<area shape="rect" id="Node000006" href="$AwsV4Signer_8c.html#a712ec4f93fdd8f80a848bf99ca6abe34" title=" " alt="" coords="520,161,683,189"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="456,141,521,157,516,158,456,147"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="418,143,456,162,480,181,504,198,522,208,517,207,502,203,477,185,454,167,418,149"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="freeFileLoggerPlatformCallbacksFunc" name="freeFileLoggerPlatformCallbacksFunc">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,269,33"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#gac0b619e03e3077d3fff0c1e93813f0f1" title="Frees the static file logger object and resets the global logging function if it was previously set b..." alt="" coords="317,5,431,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,17,304,19,299,19,269,22"/>
+</map>

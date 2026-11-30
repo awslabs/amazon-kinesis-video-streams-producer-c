@@ -1,11 +1,11 @@
 <map id="createOfflineAudioStreamInfoProviderWithCodecs" name="createOfflineAudioStreamInfoProviderWithCodecs">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,196,87"/>
-<area shape="rect" id="Node000002" href="$StreamInfoProvider_8c.html#a7b48d1f01f7d970a9e9b785efed5d1b4" title=" " alt="" coords="244,55,416,80"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,65,230,65,230,70,196,70"/>
-<area shape="rect" id="Node000003" href="$StreamInfoProvider_8c.html#acabe2f99f2e1937b598bf55fa4655757" title=" " alt="" coords="472,5,631,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="387,52,480,31,481,36,388,57"/>
-<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#gac6ee2669ba7255b501b631f6f6117249" title=" " alt="" coords="464,55,639,80"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="417,65,450,65,450,70,417,70"/>
-<area shape="rect" id="Node000005" href="$StreamInfoProvider_8c.html#a4b2dccb57947255c377bfa22bdb7ca3e" title=" " alt="" coords="467,104,636,129"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="388,77,481,98,480,104,387,83"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,49,195,94"/>
+<area shape="rect" id="Node000002" href="$StreamInfoProvider_8c.html#a7b48d1f01f7d970a9e9b785efed5d1b4" title=" " alt="" coords="243,57,414,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,69,229,71,224,72,195,74"/>
+<area shape="rect" id="Node000003" href="$StreamInfoProvider_8c.html#acabe2f99f2e1937b598bf55fa4655757" title=" " alt="" coords="470,5,628,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,54,469,38,474,37,391,59"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#gac6ee2669ba7255b501b631f6f6117249" title=" " alt="" coords="462,57,635,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="414,69,449,71,444,71,415,74"/>
+<area shape="rect" id="Node000005" href="$StreamInfoProvider_8c.html#a4b2dccb57947255c377bfa22bdb7ca3e" title=" " alt="" coords="464,109,633,137"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="391,83,474,105,469,105,390,88"/>
 </map>

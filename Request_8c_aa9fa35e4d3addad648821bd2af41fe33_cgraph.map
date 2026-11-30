@@ -1,0 +1,30 @@
+<map id="createCurlRequest" name="createCurlRequest">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,213,147,241"/>
+<area shape="rect" id="Node000002" href="$Response_8c.html#a535017328c891b65717523a0d400cf29" title=" " alt="" coords="195,161,346,189"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,210,203,192,199,195,132,215"/>
+<area shape="rect" id="Node000013" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="207,265,334,293"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="131,239,203,260,198,262,131,244"/>
+<area shape="rect" id="Node000003" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="428,265,564,293"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="291,187,337,219,395,250,417,260,412,260,393,255,335,223,290,192"/>
+<area shape="rect" id="Node000006" href="$Response_8c.html#a84e560b7c9ca16f15850cf4f8c4f6c25" title=" " alt="" coords="419,109,572,137"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="333,158,420,140,415,142,335,163"/>
+<area shape="rect" id="Node000008" href="$Response_8c.html#a0d30c0d62aee74d9409fb11ef6625508" title=" " alt="" coords="426,161,565,189"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="346,173,414,174,408,176,347,178"/>
+<area shape="rect" id="Node000009" href="$Response_8c.html#a08b725da7af361ca8949ad90f0ef57ed" title=" " alt="" coords="394,213,597,241"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="334,187,420,209,415,210,334,192"/>
+<area shape="rect" id="Node000010" href="$Response_8c.html#a5abde17f661c4455a491b38624ecbd09" title=" " alt="" coords="426,5,566,33"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="279,159,323,103,356,71,393,44,413,36,409,39,395,48,359,75,327,107,283,163"/>
+<area shape="rect" id="Node000011" href="$Response_8c.html#aebd94be007e57e77989f786989061735" title=" " alt="" coords="417,57,574,85"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="289,159,335,127,393,95,417,89,412,91,395,100,337,132,292,163"/>
+<area shape="rect" id="Node000004" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="700,265,835,293"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="564,277,688,279,682,279,564,282"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="938,265,1057,293"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="835,277,925,279,920,279,835,282"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="645,109,890,137"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="572,121,632,123,627,124,573,126"/>
+<area shape="rect" id="Node000012" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="686,57,849,85"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="574,69,673,70,668,72,575,74"/>
+<area shape="poly" id="edge13_Node000013_Node000003" title=" " alt="" coords="334,277,414,279,409,280,334,282"/>
+<area shape="rect" id="Node000014" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="406,317,585,345"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="334,291,420,313,415,313,333,296"/>
+</map>

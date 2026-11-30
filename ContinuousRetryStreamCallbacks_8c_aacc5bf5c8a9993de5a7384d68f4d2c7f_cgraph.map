@@ -1,0 +1,11 @@
+<map id="continuousRetryStreamErrorReportHandler" name="continuousRetryStreamErrorReportHandler">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,211,81"/>
+<area shape="rect" id="Node000002" href="$ContinuousRetryStreamCallbacks_8c.html#ab92b079670f2208dbb629237b9ba685a" title=" " alt="" coords="259,5,480,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,44,246,42,241,43,212,49"/>
+<area shape="rect" id="Node000003" href="$ContinuousRetryStreamCallbacks_8c.html#af0e14170d264a7633b9c248fb70d6319" title=" " alt="" coords="297,74,442,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,67,284,77,278,78,211,73"/>
+<area shape="rect" id="Node000004" href="$ConnectionStaleStateMachine_8c.html#a54b6d386f1d1ba4db7064d30ada5561a" title=" " alt="" coords="528,47,764,75"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="442,78,515,74,510,74,443,83"/>
+<area shape="rect" id="Node000005" href="$StreamLatencyStateMachine_8c.html#a8e92a612c27580d5a86d96c9f8d929b3" title=" " alt="" coords="532,99,760,127"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="442,92,519,101,514,101,442,97"/>
+</map>

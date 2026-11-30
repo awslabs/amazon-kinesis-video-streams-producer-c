@@ -1,0 +1,23 @@
+<map id="createVideoTrackInfo" name="createVideoTrackInfo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="536,256,694,284"/>
+<area shape="rect" id="Node000002" href="$StreamInfoProvider_8c.html#aa23defed686418bae50b0d19deb73bce" title=" " alt="" coords="280,152,488,180"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="566,250,417,183,417,178,571,249"/>
+<area shape="rect" id="Node000007" href="$StreamInfoProvider_8c.html#a5c26f8d9518a9c6d3dcf2baccf97a9c7" title=" " alt="" coords="298,360,470,388"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="571,290,418,362,416,358,566,292"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga8c784ef1f2639742b65a76a162dcf9ae" title=" " alt="" coords="5,5,232,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="351,143,297,104,230,65,204,53,202,48,233,60,300,100,356,142"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga70f651dfddea8ff8e60c89571204be15" title=" " alt="" coords="5,75,232,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="311,150,207,123,206,117,316,147"/>
+<area shape="rect" id="Node000005" href="$group__PublicMemberFunctions.html#ga6f9f574d825407dd045e87351951ba85" title=" " alt="" coords="21,144,216,189"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="262,168,218,169,216,164,266,165"/>
+<area shape="rect" id="Node000006" href="$group__PublicMemberFunctions.html#ga07a041952a2f6903caff94343621bb5c" title=" " alt="" coords="6,213,231,258"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="312,186,208,215,205,210,316,183"/>
+<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#gabffb66f6cffe57ec0fa39c1257008697" title=" " alt="" coords="24,283,213,327"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="311,357,207,331,207,325,316,355"/>
+<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#ga6e083dfc57516c4efaa9951df09c6848" title=" " alt="" coords="24,352,213,397"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="280,375,214,377,213,372,285,373"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga6f65415b32d0ffca37e95c5d6b9723b7" title=" " alt="" coords="16,421,221,466"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="311,394,208,423,206,418,316,391"/>
+<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#ga727bdc885fc70ac48b9ddc784f504ce4" title=" " alt="" coords="16,491,221,535"/>
+<area shape="poly" id="edge10_Node000007_Node000011" title=" " alt="" coords="356,397,300,441,233,481,204,493,203,488,230,476,297,436,351,399"/>
+</map>
