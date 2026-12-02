@@ -179,7 +179,12 @@ STATUS initializeCurlSession(PRequestInfo pRequestInfo, PCallInfo pCallInfo, CUR
         curl_easy_setopt(pCurl, CURLOPT_SSL_VERIFYHOST, 2L);
         curl_easy_setopt(pCurl, CURLOPT_SSLVERSION, CURL_SSLVERSION_TLSv1_2);
 #if defined(KVS_USE_AWS_LC) && !defined(_WIN32)
-        curl_easy_setopt(pCurl, CURLOPT_SSL_CTX_FUNCTION, (curl_ssl_ctx_callback) kvsCurlSslCtxCallback);
+        // A libcurl whose TLS library has no SSL_CTX callback (GnuTLS, rustls) rejects this
+        // option, and would then do TLS without the settings kvsCurlSslCtxCallback() applies
+        CHK_ERR(CURLE_OK == curl_easy_setopt(pCurl, CURLOPT_SSL_CTX_FUNCTION, (curl_ssl_ctx_callback) kvsCurlSslCtxCallback),
+                STATUS_CURL_PERFORM_FAILED,
+                "libcurl uses %s, which cannot apply the AWS-LC TLS settings. Build libcurl against the same AWS-LC as the SDK",
+                curl_version_info(CURLVERSION_NOW)->ssl_version);
 #endif
     }
 
@@ -263,6 +268,11 @@ STATUS initializeCurlSession(PRequestInfo pRequestInfo, PCallInfo pCallInfo, CUR
     *ppCurl = pCurl;
 
 CleanUp:
+
+    // The handle is handed to the caller only on success
+    if (STATUS_FAILED(retStatus) && pCurl != NULL) {
+        curl_easy_cleanup(pCurl);
+    }
 
     LEAVES();
     return retStatus;

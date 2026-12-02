@@ -526,7 +526,10 @@ if(BUILD_COMMON_CURL)
       # splits awkwardly for -framework pairs, so add them explicitly).
       if(APPLE)
         list(APPEND CURL_LIBRARIES "-framework SystemConfiguration" "-framework CoreFoundation" "-framework CoreServices")
-      elseif(CURL_STATIC_LIBRARIES)
+      elseif(CURL_STATIC_LIBRARIES AND (USE_AWS_LC OR USE_AWS_LC_FIPS))
+        # AWS-LC backends only: the bundled libcurl's Libs.private are all built here. A system
+        # libcurl.pc can list private libraries (nghttp2, krb5, ldap, ...) that are not installed,
+        # and the other backends never needed them to link.
         list(APPEND CURL_LIBRARIES ${CURL_STATIC_LIBRARIES})
       endif()
     endif()

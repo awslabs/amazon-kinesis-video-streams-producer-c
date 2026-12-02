@@ -34,7 +34,7 @@ BOOL isCurlFinalHttpStatusLine(PCHAR pBuffer, SIZE_T dataSize)
  * The final (non-1xx) HTTP status line ("HTTP/1.1 200 OK") arrives exactly once per transfer,
  * which makes it a convenient one-shot hook while the TLS session pointer is still valid.
  */
-static SIZE_T tlsInfoHeaderCallback(PCHAR pBuffer, SIZE_T size, SIZE_T numItems, PVOID customData)
+SIZE_T tlsInfoHeaderCallback(PCHAR pBuffer, SIZE_T size, SIZE_T numItems, PVOID customData)
 {
     SIZE_T dataSize = size * numItems;
     if (customData != NULL && isCurlFinalHttpStatusLine(pBuffer, dataSize)) {
@@ -67,6 +67,13 @@ CURLcode kvsCurlSslCtxCallback(CURL* pCurl, PVOID pSslCtx, PVOID pUserData)
         return CURLE_SSL_CONNECT_ERROR;
     }
 #endif
+    // pSslCtx belongs to curl's TLS library. Use the AWS-LC API on it only when that library is
+    // AWS-LC: a libcurl built against another OpenSSL-family library accepts this callback but
+    // its objects are not AWS-LC's, and the calls below would crash instead of failing.
+    if (!KVS_CURL_USES_AWS_LC()) {
+        DLOGE("libcurl uses %s, not AWS-LC. Build libcurl against the same AWS-LC as the SDK", curl_version_info(CURLVERSION_NOW)->ssl_version);
+        return CURLE_SSL_CONNECT_ERROR;
+    }
     if (pSslCtx == NULL || 1 != SSL_CTX_set1_groups_list((SSL_CTX*) pSslCtx, KVS_TLS_KEY_EXCHANGE_GROUP_LIST)) {
         DLOGE("Failed to set TLS key exchange groups list");
         return CURLE_SSL_CONNECT_ERROR;
@@ -90,33 +97,22 @@ VOID logCurlTlsKeyExchange(PVOID pCurlHandle)
     }
 
 #if defined(KVS_CURL_TLS_USES_OPENSSL_API)
-    // curl reports AWS-LC and BoringSSL under the OpenSSL backend id
-    if (pTlsInfo->backend == CURLSSLBACKEND_OPENSSL) {
+    // curl reports AWS-LC under the OpenSSL backend id; the SSL object is AWS-LC's only when
+    // libcurl itself was built against AWS-LC (see KVS_CURL_USES_AWS_LC in CurlCall.h).
+    if (pTlsInfo->backend == CURLSSLBACKEND_OPENSSL && KVS_CURL_USES_AWS_LC()) {
         SSL* pSsl = (SSL*) pTlsInfo->internals;
         const CHAR* pGroupName = "unknown";
-
-#if defined(OPENSSL_IS_AWSLC) || defined(OPENSSL_IS_BORINGSSL)
         UINT16 groupId = SSL_get_group_id(pSsl);
         if (groupId != 0) {
             pGroupName = SSL_get_group_name(groupId);
         }
-#elif OPENSSL_VERSION_NUMBER >= 0x30000000L
-        INT32 groupNid = SSL_get_negotiated_group(pSsl);
-        if (groupNid != NID_undef) {
-            pGroupName = SSL_group_to_name(pSsl, groupNid);
-        }
-#else
-        // OpenSSL 1.1.1 has no public accessor for the negotiated group: a per-request INFO
-        // line with no key exchange data would only add noise to the default build's logs.
-        return;
-#endif
 
         DLOGI("TLS negotiated: version=%s keyExchange=%s cipher=%s backend=%s", SSL_get_version(pSsl), pGroupName, SSL_get_cipher_name(pSsl),
               OPENSSL_VERSION_TEXT);
     }
 #else
+    // Other crypto backends: curl's TLS session is not read, nothing is logged per request.
     UNUSED_PARAM(pTlsInfo);
-    DLOGD("TLS negotiated: key exchange introspection not implemented for this crypto backend");
 #endif
 }
 
@@ -170,7 +166,12 @@ STATUS blockingCurlCall(PRequestInfo pRequestInfo, PCallInfo pCallInfo)
         curl_easy_setopt(curl, CURLOPT_SSL_VERIFYHOST, 2L);
         curl_easy_setopt(curl, CURLOPT_SSLVERSION, CURL_SSLVERSION_TLSv1_2);
 #if defined(KVS_USE_AWS_LC) && !defined(_WIN32)
-        curl_easy_setopt(curl, CURLOPT_SSL_CTX_FUNCTION, (curl_ssl_ctx_callback) kvsCurlSslCtxCallback);
+        // A libcurl whose TLS library has no SSL_CTX callback (GnuTLS, rustls) rejects this
+        // option, and would then do TLS without the settings kvsCurlSslCtxCallback() applies
+        CHK_ERR(CURLE_OK == curl_easy_setopt(curl, CURLOPT_SSL_CTX_FUNCTION, (curl_ssl_ctx_callback) kvsCurlSslCtxCallback),
+                STATUS_CURL_PERFORM_FAILED,
+                "libcurl uses %s, which cannot apply the AWS-LC TLS settings. Build libcurl against the same AWS-LC as the SDK",
+                curl_version_info(CURLVERSION_NOW)->ssl_version);
 #endif
     }
 
