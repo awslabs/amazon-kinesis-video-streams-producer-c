@@ -32,6 +32,7 @@ set(CMAKE_ARGS
         -DUSE_LIBIDN2=OFF
         -DCURL_BROTLI=OFF
         -DCURL_ZSTD=OFF
+        # Only HTTP and HTTPS. curl 8.23.0 dropped this option: see the AWS-LC branch below.
         -DHTTP_ONLY=ON)
 
 # Apple only: pipe2() is macOS 27+, but check_function_exists() uses its own prototype
@@ -103,11 +104,29 @@ endif()
 # USE_LEGACY_MBEDTLS (deprecated, mbedTLS builds only) pins 8.15.0 instead: 8.16.0 raised
 # curl's mbedTLS minimum to 3.2.0, so 8.15.0 is the last release that builds on mbedTLS 2.x.
 if (USE_AWS_LC OR USE_AWS_LC_FIPS)
-    set(CURL_DEFAULT_GIT_TAG curl-8_22_0)
+    set(CURL_DEFAULT_GIT_TAG curl-8_23_0)
     set(CMAKE_ARGS ${CMAKE_ARGS}
         -DBUILD_LIBCURL_DOCS=OFF
         -DBUILD_MISC_DOCS=OFF
-        -DENABLE_CURL_MANUAL=OFF)
+        -DENABLE_CURL_MANUAL=OFF
+        # curl 8.23.0 ignores the HTTP_ONLY passed above, so disable the other protocols
+        # one by one, with the list HTTP_ONLY set in curl 8.22.0. The older pins below
+        # still honor HTTP_ONLY.
+        -DCURL_DISABLE_DICT=ON
+        -DCURL_DISABLE_FILE=ON
+        -DCURL_DISABLE_FTP=ON
+        -DCURL_DISABLE_GOPHER=ON
+        -DCURL_DISABLE_IMAP=ON
+        -DCURL_DISABLE_IPFS=ON
+        -DCURL_DISABLE_LDAP=ON
+        -DCURL_DISABLE_LDAPS=ON
+        -DCURL_DISABLE_MQTT=ON
+        -DCURL_DISABLE_POP3=ON
+        -DCURL_DISABLE_RTSP=ON
+        -DCURL_DISABLE_SMTP=ON
+        -DCURL_DISABLE_TELNET=ON
+        -DCURL_DISABLE_TFTP=ON
+        -DCURL_DISABLE_WEBSOCKETS=ON)
     if (NOT WIN32)
         # curl skips CA bundle detection when cross-compiling: use AWS-LC's default CA store then
         set(CMAKE_ARGS ${CMAKE_ARGS} -DCURL_CA_FALLBACK=ON)
