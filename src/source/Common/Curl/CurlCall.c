@@ -51,8 +51,7 @@ SIZE_T tlsInfoHeaderCallback(PCHAR pBuffer, SIZE_T size, SIZE_T numItems, PVOID 
  * branches default to classical-only groups, so an explicit list is required there. The list
  * is set explicitly on both variants so behavior does not depend on upstream defaults; the
  * FIPS variant leaves out plain X25519 (see CurlCall.h). Order: hybrid post-quantum first,
- * classical fallback so endpoints without ML-KEM (including all KVS endpoints today) keep
- * working.
+ * classical groups as a fallback for endpoints without ML-KEM.
  */
 CURLcode kvsCurlSslCtxCallback(CURL* pCurl, PVOID pSslCtx, PVOID pUserData)
 {

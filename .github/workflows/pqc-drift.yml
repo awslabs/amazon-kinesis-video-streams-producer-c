@@ -13,9 +13,9 @@ name: PQC key exchange drift check
 #     regression); investigate before anything else.
 #
 # Expected groups are repository variables (Settings -> Secrets and variables ->
-# Actions -> Variables), with defaults matching the state observed on 2026-10-12:
+# Actions -> Variables), with defaults matching the state observed on 2026-12-02:
 #   KVS_EXPECTED_CONTROL_PLANE_GROUP  default X25519MLKEM768  (kinesisvideo.<region>)
-#   KVS_EXPECTED_DATA_PLANE_GROUP     default X25519          (PutMedia data endpoint)
+#   KVS_EXPECTED_DATA_PLANE_GROUP     default X25519MLKEM768  (PutMedia data endpoint)
 #
 # On failure an issue labelled "pqc-drift" is opened (or the open one updated).
 
@@ -43,7 +43,7 @@ jobs:
       KVS_STREAM_NAME: demo-stream-producer-c-aws-lc-pqc-drift
       EXECUTABLE_TIMEOUT_SECS: 300
       EXPECTED_CP: ${{ inputs.control_plane_group || vars.KVS_EXPECTED_CONTROL_PLANE_GROUP || 'X25519MLKEM768' }}
-      EXPECTED_DP: ${{ inputs.data_plane_group || vars.KVS_EXPECTED_DATA_PLANE_GROUP || 'X25519' }}
+      EXPECTED_DP: ${{ inputs.data_plane_group || vars.KVS_EXPECTED_DATA_PLANE_GROUP || 'X25519MLKEM768' }}
 
     permissions:
       id-token: write
@@ -89,12 +89,15 @@ jobs:
       - name: Control plane probe (strict)
         working-directory: ./build
         run: |
+          # Without pipefail the step's status would be tee's (always 0), never the probe's
+          set -o pipefail
           echo "Expected control plane group: $EXPECTED_CP"
           ./kvsTlsKeyExchangeProbe https://kinesisvideo.${{ secrets.AWS_REGION }}.amazonaws.com/ - "$EXPECTED_CP" | tee probe-control-plane.log
 
       - name: Data plane probe (strict)
         working-directory: ./build
         run: |
+          set -o pipefail
           echo "Expected data plane group: $EXPECTED_DP"
           data_endpoint=$(aws kinesisvideo get-data-endpoint --stream-name "$KVS_STREAM_NAME" --api-name PUT_MEDIA --query DataEndpoint --output text --no-cli-pager)
           echo "PutMedia data endpoint: $data_endpoint"

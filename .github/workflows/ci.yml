@@ -514,7 +514,8 @@ jobs:
       - name: Verify key exchange group against the live control plane
         working-directory: ./build
         run: |
-          ./kvsTlsKeyExchangeProbe https://kinesisvideo.${{ secrets.AWS_REGION }}.amazonaws.com/ - X25519MLKEM768:X25519
+          # The FIPS group list has no plain X25519, so its classical fallback is P-256
+          ./kvsTlsKeyExchangeProbe https://kinesisvideo.${{ secrets.AWS_REGION }}.amazonaws.com/ - X25519MLKEM768:P-256
 
   sanitizers-aws-lc:
     strategy:

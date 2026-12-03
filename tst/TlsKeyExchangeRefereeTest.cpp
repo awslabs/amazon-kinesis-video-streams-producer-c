@@ -2,9 +2,8 @@
  * TLS key exchange referee tests (AWS-LC backend, network-free, no credentials).
  *
  * Which key exchange group a KVS endpoint negotiates depends on the service's rollout
- * state, not on the SDK (PutMedia endpoints still negotiate classical X25519, the control
- * plane only recently switched to X25519MLKEM768), so a service-facing test cannot prove
- * that the SDK offers post-quantum groups, and it cannot run without credentials. These
+ * state, not on the SDK, so a service-facing test cannot prove that the SDK offers
+ * post-quantum groups, and it cannot run without credentials. These
  * tests stand up an in-process TLS server on the loopback interface whose allowed key
  * exchange groups are controlled by the test, then drive the SDK's real HTTPS code path
  * (blockingCurlCall and initializeCurlSession, which both install kvsCurlSslCtxCallback)
@@ -36,6 +35,7 @@
 #include <sys/socket.h>
 #include <netinet/in.h>
 #include <arpa/inet.h>
+#include <poll.h>
 #include <unistd.h>
 #include <signal.h>
 
@@ -321,6 +321,7 @@ static PVOID refereeServerThread(PVOID arg)
     INT32 clientFd = -1;
     CHAR requestBuf[2048];
     INT32 readLen;
+    struct pollfd listenPoll = {0};
     const CHAR* pResponse = pServer->httpResponse != NULL ? pServer->httpResponse : REFEREE_HTTP_RESPONSE;
 
     pCtx = SSL_CTX_new(TLS_method());
@@ -331,7 +332,13 @@ static PVOID refereeServerThread(PVOID arg)
     }
     SSL_CTX_set_select_certificate_cb(pCtx, refereeRecordOfferedGroups);
 
-    clientFd = accept(pServer->listenFd, NULL, NULL);
+    // SO_RCVTIMEO does not bound accept() on macOS, so wait for the client with poll(); a request
+    // that never reaches the referee then fails the test instead of hanging it.
+    listenPoll.fd = pServer->listenFd;
+    listenPoll.events = POLLIN;
+    if (1 == poll(&listenPoll, 1, REFEREE_ACCEPT_TIMEOUT_SEC * 1000)) {
+        clientFd = accept(pServer->listenFd, NULL, NULL);
+    }
     if (clientFd < 0) {
         SNPRINTF(pServer->errorText, SIZEOF(pServer->errorText), "accept timed out or failed");
         goto CleanUp;
@@ -427,6 +434,10 @@ static STATUS refereeRunSdkRequestWithCert(const CHAR* serverGroups, const CHAR*
 
     CHK_STATUS(THREAD_CREATE(&serverTid, refereeServerThread, (PVOID) pServer));
     threadStarted = TRUE;
+
+    // The referee is local: keep a developer's https_proxy / all_proxy from routing the request
+    // away from it (curl has no automatic bypass for 127.0.0.1).
+    setenv("no_proxy", "127.0.0.1", 1);
 
     SNPRINTF(url, SIZEOF(url), "https://127.0.0.1:%u/", (UINT32) pServer->port);
     CHK_STATUS(createRequestInfo(url, NULL, TEST_DEFAULT_REGION, caPath, NULL, NULL, SSL_CERTIFICATE_TYPE_NOT_SPECIFIED,

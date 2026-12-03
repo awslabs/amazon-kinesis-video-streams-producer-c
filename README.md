@@ -42,7 +42,7 @@ If you do wish to link to existing libraries you can use the following flags to 
 
 #### Cross-Compilation
 
-If you wish to cross-compile `CC` and `CXX` are respected when building the library and all its dependencies. See our [ci.yml](.github/workflows/ci.yml) for an example of this. Every commit is cross compiled to ensure that it continues to work.
+If you wish to cross-compile `CC` and `CXX` are respected when building the library and all its dependencies. See our [ci.yml](.github/workflows/ci.yml) for an example of this. Every commit is cross compiled to ensure that it continues to work. With `-DUSE_AWS_LC=ON`, cross-compile with a CMake toolchain file, such as [CMake/toolchains/aarch64-linux-gnu.cmake](CMake/toolchains/aarch64-linux-gnu.cmake): AWS-LC's own configure step needs the target system set, and `CC`/`CXX` alone stop it at `Could NOT find Threads`.
 
 
 #### CMake Arguments
@@ -341,7 +341,7 @@ AWS-LC exposes the same API surface as OpenSSL 1.1.1, so no application changes 
 * libcurl is built at a newer version (8.x) than with the other backends, since AWS-LC support requires curl >= 7.87.0.
 * The `kvsTlsKeyExchangeProbe` sample is built. It performs one HTTPS request through the SDK's networking path and asserts the negotiated key exchange group, which can be used as a regression check against silent fallback from post-quantum to classical key exchange: `./kvsTlsKeyExchangeProbe <https-url> [ca-cert.pem] [expected-group]`.
 
-On Windows, libcurl uses Schannel (the OS TLS stack) regardless of the selected crypto library; the selected library is then only used for request signing, and TLS capabilities (including post-quantum key exchange) are determined by the OS.
+On Windows, with OpenSSL or AWS-LC, libcurl uses Schannel (the OS TLS stack); the selected library is then only used for request signing, and TLS capabilities (including post-quantum key exchange) are determined by the OS. With `-DUSE_MBEDTLS=ON`, libcurl is built against mbedTLS on Windows too.
 
 **Cryptographic module selection and compliance.** Selection of the cryptographic library, the operational environment it runs in, approved-mode operation, and any FIPS 140-3 or post-quantum compliance obligations that apply to your deployment are the responsibility of the customer under the AWS shared responsibility model. AWS does not certify or validate customer-built configurations. `-DUSE_AWS_LC_FIPS=ON` (Linux only for static builds; requires Go) builds the AWS-LC-FIPS 3.1.0 module, which holds FIPS 140-3 certificates [#5314](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5314) (static library) and [#5298](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5298) (dynamic library); their security policies list the tested operational environments and the approved services. Building the SDK with this option is not by itself a compliance claim: the module keeps non-approved algorithms callable, and the SDK does not consult the module's service indicator. Consult the [AWS-LC FIPS documentation](https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/FIPS.md) for the validation status of the pinned release before relying on it.
 
