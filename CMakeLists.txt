@@ -366,6 +366,59 @@ if(BUILD_COMMON_CURL)
     set(CURL_LIBRARIES CURL::libcurl)
   else()
     pkg_check_modules(CURL REQUIRED libcurl)
+
+    if(USE_AWS_LC OR USE_AWS_LC_FIPS)
+      # The AWS-LC backends hand curl's SSL_CTX and SSL objects to AWS-LC functions, so the
+      # libcurl in use must itself be built against AWS-LC. The check above covers the crypto
+      # headers only; with a prebuilt libcurl (-DBUILD_DEPENDENCIES=OFF, or a prefix whose
+      # libcurl.pc is not on PKG_CONFIG_PATH) pkg-config can resolve a system libcurl built
+      # against OpenSSL or LibreSSL. On Linux that build does not even reach the SDK's own
+      # run-time check in kvsCurlSslCtxCallback(): both libraries export the same OpenSSL
+      # symbol names into one process, curl's OpenSSL code binds to AWS-LC's functions, and
+      # the process crashes inside curl_global_init(). So refuse the mismatch here.
+      #
+      # curl compiles the name of its TLS library into libcurl as the OSSL_PACKAGE string
+      # ("AWS-LC", "OpenSSL", "LibreSSL", "BoringSSL"; lib/vtls/openssl.c) and reports it from
+      # curl_version_info()->ssl_version. Read it from the library file, the way the FIPS
+      # check above reads the AWS-LC version string from libcrypto.
+      find_library(KVS_CURL_LIBRARY_FILE NAMES curl libcurl
+                   HINTS ${CURL_LIBRARY_DIRS} ${CURL_STATIC_LIBRARY_DIRS}
+                   NO_DEFAULT_PATH)
+      if(NOT KVS_CURL_LIBRARY_FILE)
+        find_library(KVS_CURL_LIBRARY_FILE NAMES curl libcurl)
+      endif()
+      if(KVS_CURL_LIBRARY_FILE)
+        file(STRINGS "${KVS_CURL_LIBRARY_FILE}" KVS_CURL_TLS_PACKAGE
+             REGEX "^(AWS-LC|OpenSSL|LibreSSL|BoringSSL|GnuTLS|mbedTLS|wolfSSL|Schannel|SecureTransport)$"
+             LIMIT_COUNT 1)
+        if(NOT KVS_CURL_TLS_PACKAGE STREQUAL "AWS-LC")
+          set(KVS_WRONG_CURL_LIBRARY ${KVS_CURL_LIBRARY_FILE})
+          if(KVS_CURL_TLS_PACKAGE)
+            set(KVS_WRONG_CURL_REASON "is built against ${KVS_CURL_TLS_PACKAGE}, not AWS-LC")
+          else()
+            # A stub with no embedded strings, such as macOS's dyld-shared-cache libcurl
+            set(KVS_WRONG_CURL_REASON "does not identify AWS-LC as its TLS library")
+          endif()
+          # Drop the cached results so the next configure re-searches with a corrected
+          # PKG_CONFIG_PATH. pkg_check_modules() caches its answer and is skipped on a re-run,
+          # so its entries must go too, not only the library path found from them.
+          unset(KVS_CURL_LIBRARY_FILE CACHE)
+          unset(__pkg_config_checked_CURL CACHE)
+          unset(CURL_FOUND CACHE)
+          unset(CURL_LIBRARY_DIRS CACHE)
+          unset(CURL_STATIC_LIBRARY_DIRS CACHE)
+          unset(pkgcfg_lib_CURL_curl CACHE)
+          message(FATAL_ERROR "USE_AWS_LC/USE_AWS_LC_FIPS is set, but the libcurl found (${KVS_WRONG_CURL_LIBRARY}) "
+                              "${KVS_WRONG_CURL_REASON}. Build libcurl against the same AWS-LC as the SDK "
+                              "(-DBUILD_DEPENDENCIES=ON does this), or put that libcurl's pkgconfig directory on "
+                              "PKG_CONFIG_PATH.")
+        endif()
+        message(STATUS "libcurl TLS library: ${KVS_CURL_TLS_PACKAGE} (${KVS_CURL_LIBRARY_FILE})")
+      else()
+        message(WARNING "Could not locate the libcurl library file to confirm it is built against AWS-LC; "
+                        "a libcurl built against another TLS library crashes at run time with the AWS-LC backends.")
+      endif()
+    endif()
   endif()
 
   set(OPEN_SRC_INCLUDE_DIRS ${OPEN_SRC_INCLUDE_DIRS} ${CURL_INCLUDE_DIRS})
