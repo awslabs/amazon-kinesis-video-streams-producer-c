@@ -137,7 +137,7 @@ else()
     set(CURL_DEFAULT_GIT_TAG curl-8_17_0)
 endif()
 
-# CURL_GIT_TAG may be passed in to override the pin (weekly latest-dependency CI build).
+# CURL_GIT_TAG may be passed in to override the pin.
 if (NOT CURL_GIT_TAG)
     set(CURL_GIT_TAG ${CURL_DEFAULT_GIT_TAG})
 endif()

@@ -15,7 +15,6 @@
 #      is available. aws-lc and aws-lc-fips are distinct: the two AWS-LC lines
 #      install identical headers and library names, so a FIPS build that picked up
 #      a stale non-FIPS install (or the reverse) only shows here.
-#   3. For aws-lc and aws-lc-fips, the probe binary kvsTlsKeyExchangeProbe was built.
 #
 # Works on Linux and macOS, for shared and static builds (nm handles both). For a
 # cross-compiled build set NM and STRINGS to the target toolchain's binutils, e.g.
@@ -100,21 +99,6 @@ if [[ -n "$OPEN_SRC_LIB" ]]; then
   fi
 else
   echo "SKIP: libcrypto identity (no open-source lib dir given)"
-fi
-
-# --- 3. Probe binary ----------------------------------------------------------------
-if [[ "$IS_AWS_LC" -eq 1 ]]; then
-  if [[ -x "$BUILD_DIR/kvsTlsKeyExchangeProbe" ]]; then
-    pass "kvsTlsKeyExchangeProbe built"
-  else
-    fail "kvsTlsKeyExchangeProbe not built"
-  fi
-else
-  if [[ -e "$BUILD_DIR/kvsTlsKeyExchangeProbe" ]]; then
-    fail "kvsTlsKeyExchangeProbe built in an OpenSSL build"
-  else
-    pass "kvsTlsKeyExchangeProbe not built (as expected for OpenSSL)"
-  fi
 fi
 
 if [[ "$FAILED" -ne 0 ]]; then

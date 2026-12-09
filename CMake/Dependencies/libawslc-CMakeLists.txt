@@ -24,7 +24,7 @@ else()
     set(AWS_LC_FIPS_ARG "")
 endif()
 
-# AWS_LC_GIT_TAG may be passed in to override the pin (weekly latest-dependency CI build).
+# AWS_LC_GIT_TAG may be passed in to override the pin.
 if (NOT AWS_LC_GIT_TAG)
     set(AWS_LC_GIT_TAG ${AWS_LC_DEFAULT_GIT_TAG})
 endif()

@@ -60,7 +60,7 @@ CURLcode kvsCurlSslCtxCallback(CURL* pCurl, PVOID pSslCtx, PVOID pUserData)
 #if defined(KVS_USE_AWS_LC_FIPS)
     // Built for the FIPS module: never complete a TLS connection through a non-FIPS AWS-LC.
     // createCurlApiCallbacks() refuses to initialise on this mismatch; this is the per-connection
-    // backstop for callers that bypass the callbacks provider (blockingCurlCall, the probe sample).
+    // backstop for callers that bypass the callbacks provider (blockingCurlCall).
     if (FIPS_mode() != 1) {
         DLOGE("Built with USE_AWS_LC_FIPS but the linked AWS-LC is not in FIPS mode; refusing the TLS connection");
         return CURLE_SSL_CONNECT_ERROR;

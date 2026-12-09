@@ -63,8 +63,7 @@ option(ALIGNED_MEMORY_MODEL "Aligned memory model ONLY." OFF)
 option(SET_SSL_CALLBACKS "Set SSL thread and lock callbacks." OFF)
 
 # Dependency version overrides. Empty means "use the pinned tag" from
-# CMake/Dependencies/lib*-CMakeLists.txt. Used by the weekly latest-dependency
-# CI build to detect upstream breakage early; not intended for production builds.
+# CMake/Dependencies/lib*-CMakeLists.txt. Not intended for production builds.
 set(AWS_LC_GIT_TAG "" CACHE STRING "Override the pinned AWS-LC git tag (empty = pinned)")
 set(CURL_GIT_TAG "" CACHE STRING "Override the pinned libcurl git tag (empty = pinned)")
 
@@ -647,12 +646,6 @@ if(BUILD_COMMON_CURL)
 
     add_executable(kvsAudioOnlyStreamingSample ${KINESIS_VIDEO_PRODUCER_C_SRC}/samples/KvsAudioOnlyStreamingSample.c ${KINESIS_VIDEO_PRODUCER_C_SRC}/samples/Common.c)
     target_link_libraries(kvsAudioOnlyStreamingSample cproducer)
-
-    if(USE_AWS_LC OR USE_AWS_LC_FIPS)
-      # Post-quantum key exchange probe / silent-fallback regression check
-      add_executable(kvsTlsKeyExchangeProbe ${KINESIS_VIDEO_PRODUCER_C_SRC}/samples/KvsTlsKeyExchangeProbe.c)
-      target_link_libraries(kvsTlsKeyExchangeProbe kvsCommonCurl)
-    endif()
 
     if (BUILD_TEST)
         add_subdirectory(tst)

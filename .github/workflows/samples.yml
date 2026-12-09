@@ -366,8 +366,7 @@ jobs:
           fi
           # Rollout-tolerant: the control plane already negotiates X25519MLKEM768 and PutMedia
           # hosts still negotiate X25519; either is accepted so a service-side rollout step
-          # cannot break unrelated pull requests. The nightly pqc-drift workflow pins the
-          # exact group per plane.
+          # cannot break unrelated pull requests.
           # Any other group (or an 'unknown') is a regression in the SDK's group list.
           if grep 'TLS negotiated:' output.log | grep -v -E 'keyExchange=(X25519|X25519MLKEM768) '; then
             echo "Unexpected key exchange group negotiated (see lines above)"
