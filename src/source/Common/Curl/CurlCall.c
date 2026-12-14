@@ -106,7 +106,7 @@ VOID logCurlTlsKeyExchange(PVOID pCurlHandle)
             pGroupName = SSL_get_group_name(groupId);
         }
 
-        DLOGI("TLS negotiated: version=%s keyExchange=%s cipher=%s backend=%s", SSL_get_version(pSsl), pGroupName, SSL_get_cipher_name(pSsl),
+        DLOGV("TLS negotiated: version=%s keyExchange=%s cipher=%s backend=%s", SSL_get_version(pSsl), pGroupName, SSL_get_cipher_name(pSsl),
               OPENSSL_VERSION_TEXT);
     }
 #else

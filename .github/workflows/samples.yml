@@ -290,7 +290,8 @@ jobs:
       credentials: ${{ fromJSON(needs.ecr-login.outputs.attempt == github.run_attempt && needs.ecr-login.outputs.credentials || '{}') }}
 
     env:
-      AWS_KVS_LOG_LEVEL: 2
+      # Verbose: the "TLS negotiated" line this job checks is logged at LOG_LEVEL_VERBOSE.
+      AWS_KVS_LOG_LEVEL: 1
       DEBIAN_FRONTEND: noninteractive
       KVS_STREAM_NAME: demo-stream-producer-c-aws-lc-ci-${{ matrix.sample-executable.name }}
       EXECUTABLE_TIMEOUT_SECS: 300

@@ -76,7 +76,7 @@ static const CHAR* refereeNegotiatedGroupName(const SSL* pSsl)
 }
 
 // ---------------------------------------------------------------------------
-// Log capture: the SDK emits the negotiated group through DLOGI; hook the PIC
+// Log capture: the SDK emits the negotiated group through DLOGV; hook the PIC
 // logger to record every "keyExchange=" value seen during one request.
 // ---------------------------------------------------------------------------
 static CHAR gRefereeLoggedGroups[16][64];
