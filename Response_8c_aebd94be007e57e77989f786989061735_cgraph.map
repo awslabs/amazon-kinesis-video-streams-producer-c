@@ -1,5 +1,9 @@
 <map id="writeHeaderCallback" name="writeHeaderCallback">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,163,33"/>
-<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="211,5,373,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,17,198,19,192,19,163,22"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,57,163,85"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="222,5,384,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,54,229,36,224,39,146,59"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="211,57,396,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,69,198,71,192,72,163,74"/>
+<area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="217,109,390,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="146,83,229,104,224,106,145,88"/>
 </map>

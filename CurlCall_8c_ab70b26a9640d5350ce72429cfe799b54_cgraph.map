@@ -1,11 +1,17 @@
 <map id="blockingCurlCall" name="blockingCurlCall">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,84,133,112"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,109,133,137"/>
 <area shape="rect" id="Node000002" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="224,5,382,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,81,134,62,180,43,212,36,207,39,182,48,137,67,98,86"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,107,126,75,180,43,211,34,207,37,182,48,129,79,88,111"/>
 <area shape="rect" id="Node000003" href="$Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="208,57,398,85"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,88,195,82,190,85,134,93"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="132,106,180,95,223,88,218,90,181,100,134,111"/>
 <area shape="rect" id="Node000004" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="181,109,425,137"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="133,102,167,107,162,109,133,107"/>
-<area shape="rect" id="Node000005" href="$CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="203,161,402,189"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="98,110,137,128,182,146,213,157,207,157,180,151,135,133,97,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="132,121,167,122,162,124,134,126"/>
+<area shape="rect" id="Node000005" href="$CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="220,161,386,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="133,135,181,146,223,157,218,158,180,151,133,140"/>
+<area shape="rect" id="Node000008" href="$CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="203,213,402,241"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="87,135,129,167,182,198,205,209,199,208,180,203,126,172,86,140"/>
+<area shape="rect" id="Node000006" href="$group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="473,136,658,164"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="386,165,460,160,455,161,386,170"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="479,188,652,216"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="386,181,466,191,461,192,386,186"/>
 </map>

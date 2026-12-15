@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['your_20own_20crypto_20library_0',['Building with your own crypto library',['../md_README.html#autotoc_md10',1,'']]]
+  ['x_0',['Building with legacy mbedTLS 2.x',['../md_README.html#autotoc_md12',1,'']]]
 ];

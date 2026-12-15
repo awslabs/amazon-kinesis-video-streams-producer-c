@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['unit_20tests_0',['Run unit tests',['../md_README.html#autotoc_md17',1,'']]],
-  ['usage_1',['Usage',['../md_README.html#autotoc_md27',1,'']]]
+  ['tests_0',['Run unit tests',['../md_README.html#autotoc_md18',1,'']]],
+  ['the_20bundled_20dependencies_1',['Updating the bundled dependencies',['../md_README.html#autotoc_md8',1,'']]],
+  ['tls_2',['Crypto library selection and post-quantum TLS',['../md_README.html#autotoc_md19',1,'']]]
 ];

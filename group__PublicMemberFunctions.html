@@ -148,6 +148,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga30d52b573e074f5a4b59fe5acfefb290"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a user agent string.  <br /></td></tr>
 <tr class="memitem:ga32ae8a6f5f3ec7fae0d7840e74203053" id="r_ga32ae8a6f5f3ec7fae0d7840e74203053"><td class="memItemLeft" align="right" valign="top">PUBLIC_API STATUS&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga32ae8a6f5f3ec7fae0d7840e74203053">requestRequiresSecureConnection</a> (PCHAR, PBOOL)</td></tr>
 <tr class="memdesc:ga32ae8a6f5f3ec7fae0d7840e74203053"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether the request URL requires a secure connection.  <br /></td></tr>
+<tr class="memitem:ga38566f2b62b01b1ddf7dc6a694a789a1" id="r_ga38566f2b62b01b1ddf7dc6a694a789a1"><td class="memItemLeft" align="right" valign="top">PUBLIC_API VOID&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga38566f2b62b01b1ddf7dc6a694a789a1">logCurlTlsKeyExchange</a> (PVOID)</td></tr>
+<tr class="memdesc:ga38566f2b62b01b1ddf7dc6a694a789a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection backing a curl easy handle. Emitted as evidence for the post-quantum key exchange campaign (expected group: X25519MLKEM768 once both client and server support it).  <br /></td></tr>
+<tr class="memitem:ga201ade8076449867866d50ac93f90814" id="r_ga201ade8076449867866d50ac93f90814"><td class="memItemLeft" align="right" valign="top">PUBLIC_API BOOL&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga201ade8076449867866d50ac93f90814">isCurlFinalHttpStatusLine</a> (PCHAR, SIZE_T)</td></tr>
+<tr class="memdesc:ga201ade8076449867866d50ac93f90814"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks whether a header line delivered to a curl header callback is the status line of the final (non-1xx) response. Header callbacks use it to call logCurlTlsKeyExchange once per transfer: interim responses such as "100 Continue" also start with "HTTP/".  <br /></td></tr>
 <tr class="memitem:ga6a74472309dd33aac2f06fcd6ae60c78" id="r_ga6a74472309dd33aac2f06fcd6ae60c78"><td class="memItemLeft" align="right" valign="top">PUBLIC_API STATUS&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6a74472309dd33aac2f06fcd6ae60c78">setRequestHeader</a> (<a class="el" href="group__PublicStructures.html#ga08b95d208befcbae758d6818d4fb6e28">PRequestInfo</a>, PCHAR, UINT32, PCHAR, UINT32)</td></tr>
 <tr class="memdesc:ga6a74472309dd33aac2f06fcd6ae60c78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets a header in the request info.  <br /></td></tr>
 <tr class="memitem:gabe3debb87be157b88bf34540a16007ca" id="r_gabe3debb87be157b88bf34540a16007ca"><td class="memItemLeft" align="right" valign="top">PUBLIC_API STATUS&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabe3debb87be157b88bf34540a16007ca">removeRequestHeader</a> (<a class="el" href="group__PublicStructures.html#ga08b95d208befcbae758d6818d4fb6e28">PRequestInfo</a>, PCHAR)</td></tr>
@@ -1555,57 +1559,63 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="group__PublicMemberFunctions_gab4a9b009056672dbeeea6c79bfc6a797_cgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_gab4a9b009056672dbeeea6c79bfc6a797_cgraph" loading="lazy" alt=""/></div>
 <map name="agroup__PublicMemberFunctions_gab4a9b009056672dbeeea6c79bfc6a797_cgraph" id="agroup__PublicMemberFunctions_gab4a9b009056672dbeeea6c79bfc6a797_cgraph">
-<area shape="rect" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="5,143,232,170"/>
-<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,80,1063,108"/>
-<area shape="poly" title=" " alt="" coords="232,145,788,102,786,108,233,150"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="280,164,506,208"/>
-<area shape="poly" title=" " alt="" coords="231,166,267,171,262,173,233,171"/>
-<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="590,336,718,364"/>
-<area shape="poly" title=" " alt="" coords="431,206,620,327,615,328,429,211"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="554,164,754,208"/>
-<area shape="poly" title=" " alt="" coords="506,183,541,185,536,187,507,188"/>
-<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,336,1012,364"/>
-<area shape="poly" title=" " alt="" coords="718,347,840,350,835,350,719,352"/>
-<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,388,1028,416"/>
-<area shape="poly" title=" " alt="" coords="719,359,843,385,837,385,718,364"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,440,1055,468"/>
-<area shape="poly" title=" " alt="" coords="679,362,734,394,803,425,832,436,827,435,801,430,732,398,677,367"/>
-<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,284,1032,312"/>
-<area shape="poly" title=" " alt="" coords="718,335,837,316,842,315,719,341"/>
-<area shape="poly" title=" " alt="" coords="699,161,748,138,801,118,836,111,831,113,803,123,750,143,701,165"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="1111,299,1296,326"/>
-<area shape="poly" title=" " alt="" coords="755,202,901,232,1063,270,1143,294,1138,294,1062,275,900,238,755,208"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,132,999,160"/>
-<area shape="poly" title=" " alt="" coords="754,169,853,157,848,158,755,174"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1146,132,1261,160"/>
-<area shape="poly" title=" " alt="" coords="755,184,900,180,1062,169,1133,160,1128,161,1063,174,901,185,755,189"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1793,313,1941,341"/>
-<area shape="poly" title=" " alt="" coords="1296,319,1532,335,1631,338,1730,335,1780,335,1775,335,1730,340,1631,343,1532,340,1296,324"/>
-<area shape="poly" title=" " alt="" coords="999,143,1133,145,1128,146,1000,148"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1344,107,1484,134"/>
-<area shape="poly" title=" " alt="" coords="1261,136,1331,130,1326,131,1262,142"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1568,55,1694,82"/>
-<area shape="poly" title=" " alt="" coords="1236,129,1286,110,1343,93,1453,75,1556,70,1550,71,1453,81,1345,98,1287,115,1237,134"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1560,107,1702,134"/>
-<area shape="poly" title=" " alt="" coords="1261,146,1365,148,1484,143,1548,137,1543,138,1485,148,1365,153,1262,151"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1346,211,1483,238"/>
-<area shape="poly" title=" " alt="" coords="1243,158,1363,205,1358,205,1243,163"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1354,5,1474,33"/>
-<area shape="poly" title=" " alt="" coords="1222,129,1275,91,1343,49,1363,41,1368,39,1345,53,1278,96,1225,134"/>
-<area shape="poly" title=" " alt="" coords="1475,103,1558,86,1553,87,1476,109"/>
-<area shape="poly" title=" " alt="" coords="1484,118,1547,120,1542,121,1485,123"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1778,55,1956,82"/>
-<area shape="poly" title=" " alt="" coords="1694,66,1765,68,1759,69,1694,71"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1786,107,1948,134"/>
-<area shape="poly" title=" " alt="" coords="1702,118,1773,120,1768,121,1703,123"/>
-<area shape="poly" title=" " alt="" coords="1432,236,1476,270,1504,286,1533,299,1595,316,1659,325,1722,329,1780,332,1775,332,1721,335,1659,330,1594,321,1531,304,1501,291,1473,274,1431,242"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1559,159,1703,186"/>
-<area shape="poly" title=" " alt="" coords="1475,207,1553,191,1558,190,1476,213"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1532,211,1730,238"/>
-<area shape="poly" title=" " alt="" coords="1483,222,1519,224,1514,225,1483,227"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1549,263,1713,290"/>
-<area shape="poly" title=" " alt="" coords="1475,236,1558,259,1553,258,1475,242"/>
-<area shape="poly" title=" " alt="" coords="1699,288,1787,310,1782,309,1698,294"/>
+<area shape="rect" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="5,123,232,151"/>
+<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,62,1063,90"/>
+<area shape="poly" title=" " alt="" coords="232,126,788,84,786,89,233,131"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="280,144,506,189"/>
+<area shape="poly" title=" " alt="" coords="231,147,267,151,262,154,233,152"/>
+<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="590,342,718,370"/>
+<area shape="poly" title=" " alt="" coords="426,187,624,332,619,333,425,192"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="554,144,754,189"/>
+<area shape="poly" title=" " alt="" coords="506,164,541,166,536,167,507,169"/>
+<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,317,1012,344"/>
+<area shape="poly" title=" " alt="" coords="718,347,841,338,835,339,719,353"/>
+<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,369,1028,396"/>
+<area shape="poly" title=" " alt="" coords="718,359,825,372,820,372,718,364"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,421,1055,448"/>
+<area shape="poly" title=" " alt="" coords="692,367,803,405,841,417,835,417,802,410,692,373"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="850,473,1015,500"/>
+<area shape="poly" title=" " alt="" coords="672,367,728,413,764,437,803,457,837,471,832,471,801,462,762,441,725,417,670,372"/>
+<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,265,1032,292"/>
+<area shape="poly" title=" " alt="" coords="692,339,802,302,841,295,836,297,803,308,694,344"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="1111,446,1296,474"/>
+<area shape="poly" title=" " alt="" coords="1016,476,1093,470,1098,470,1016,481"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="1117,498,1290,526"/>
+<area shape="poly" title=" " alt="" coords="1016,491,1104,502,1099,502,1016,497"/>
+<area shape="poly" title=" " alt="" coords="707,141,801,105,854,93,849,95,803,110,709,146"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="1111,291,1296,319"/>
+<area shape="poly" title=" " alt="" coords="746,187,803,200,934,223,991,233,1063,250,1157,285,1152,285,1062,256,990,238,933,228,802,205,746,192"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,163,999,191"/>
+<area shape="poly" title=" " alt="" coords="754,168,853,173,847,175,755,173"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1146,113,1261,140"/>
+<area shape="poly" title=" " alt="" coords="754,153,802,149,1132,129,1127,131,803,154,756,159"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1793,293,1941,320"/>
+<area shape="poly" title=" " alt="" coords="1296,308,1495,315,1730,314,1780,314,1775,315,1730,320,1495,321,1296,313"/>
+<area shape="poly" title=" " alt="" coords="999,162,1133,139,1128,141,1000,167"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1344,87,1484,115"/>
+<area shape="poly" title=" " alt="" coords="1261,117,1331,111,1326,112,1262,122"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1568,9,1694,36"/>
+<area shape="poly" title=" " alt="" coords="1216,110,1268,64,1304,39,1343,21,1397,9,1452,3,1505,4,1555,10,1550,10,1505,9,1452,9,1397,14,1345,26,1306,44,1271,68,1219,115"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1560,86,1702,114"/>
+<area shape="poly" title=" " alt="" coords="1261,127,1365,129,1484,124,1552,116,1547,118,1485,129,1365,134,1262,132"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1346,190,1483,218"/>
+<area shape="poly" title=" " alt="" coords="1244,138,1362,184,1357,184,1243,143"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1354,35,1474,63"/>
+<area shape="poly" title=" " alt="" coords="1242,109,1357,70,1362,68,1244,115"/>
+<area shape="poly" title=" " alt="" coords="1454,84,1573,43,1578,41,1456,89"/>
+<area shape="poly" title=" " alt="" coords="1484,98,1547,100,1542,101,1485,103"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1778,9,1956,36"/>
+<area shape="poly" title=" " alt="" coords="1694,20,1765,22,1759,23,1695,25"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1786,86,1948,114"/>
+<area shape="poly" title=" " alt="" coords="1702,97,1773,99,1768,100,1703,102"/>
+<area shape="poly" title=" " alt="" coords="1432,216,1476,249,1504,266,1533,279,1595,295,1659,304,1722,309,1780,311,1775,312,1721,314,1659,310,1594,300,1531,284,1501,270,1473,254,1431,221"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1559,190,1703,218"/>
+<area shape="poly" title=" " alt="" coords="1483,201,1547,203,1541,204,1484,206"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1532,242,1730,270"/>
+<area shape="poly" title=" " alt="" coords="1475,216,1558,238,1553,238,1475,221"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1549,138,1713,166"/>
+<area shape="poly" title=" " alt="" coords="1475,187,1553,170,1558,169,1476,192"/>
+<area shape="poly" title=" " alt="" coords="1702,163,1731,176,1766,199,1798,227,1847,281,1842,280,1794,230,1763,204,1728,181,1701,169"/>
 </map>
 </div>
 
@@ -1686,54 +1696,60 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="group__PublicMemberFunctions_ga614ff0bb778c3c1fb27e66d4429327fa_cgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_ga614ff0bb778c3c1fb27e66d4429327fa_cgraph" loading="lazy" alt=""/></div>
 <map name="agroup__PublicMemberFunctions_ga614ff0bb778c3c1fb27e66d4429327fa_cgraph" id="agroup__PublicMemberFunctions_ga614ff0bb778c3c1fb27e66d4429327fa_cgraph">
-<area shape="rect" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="5,180,232,224"/>
-<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="316,109,444,137"/>
-<area shape="poly" title=" " alt="" coords="194,177,318,140,315,144,197,181"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="280,257,480,302"/>
-<area shape="poly" title=" " alt="" coords="196,222,290,251,285,253,197,227"/>
-<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="579,5,737,33"/>
-<area shape="poly" title=" " alt="" coords="402,107,458,75,527,43,566,34,561,36,529,48,460,79,405,111"/>
-<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="563,57,753,85"/>
-<area shape="poly" title=" " alt="" coords="443,109,568,87,563,90,445,114"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="536,109,780,137"/>
-<area shape="poly" title=" " alt="" coords="443,121,523,122,518,124,445,126"/>
+<area shape="rect" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="5,230,232,275"/>
+<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="316,136,444,164"/>
+<area shape="poly" title=" " alt="" coords="176,227,330,168,326,172,179,232"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="280,306,480,351"/>
+<area shape="poly" title=" " alt="" coords="198,273,288,300,283,302,198,278"/>
+<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="579,213,737,241"/>
+<area shape="poly" title=" " alt="" coords="419,162,529,198,567,209,561,210,527,203,419,167"/>
+<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="563,5,753,33"/>
+<area shape="poly" title=" " alt="" coords="395,134,450,89,487,64,527,43,552,36,547,39,529,48,490,69,453,93,398,138"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="536,57,780,85"/>
+<area shape="poly" title=" " alt="" coords="416,133,527,95,566,88,561,90,529,100,419,138"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="576,109,741,137"/>
+<area shape="poly" title=" " alt="" coords="443,141,562,131,557,134,445,146"/>
 <area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="558,161,758,189"/>
-<area shape="poly" title=" " alt="" coords="444,132,568,157,563,159,444,138"/>
-<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="528,213,788,241"/>
-<area shape="poly" title=" " alt="" coords="480,258,568,244,563,245,481,263"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="836,443,1022,470"/>
-<area shape="poly" title=" " alt="" coords="452,299,871,436,867,439,451,305"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="592,265,725,293"/>
-<area shape="poly" title=" " alt="" coords="480,277,578,279,573,280,481,282"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="871,265,987,293"/>
-<area shape="poly" title=" " alt="" coords="480,296,528,302,658,309,788,302,859,294,853,295,789,307,658,315,528,307,481,301"/>
+<area shape="poly" title=" " alt="" coords="444,153,546,164,541,166,445,158"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="836,84,1022,112"/>
+<area shape="poly" title=" " alt="" coords="741,113,824,107,818,109,742,118"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="842,136,1016,164"/>
+<area shape="poly" title=" " alt="" coords="741,129,830,139,824,140,742,134"/>
+<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="528,315,788,342"/>
+<area shape="poly" title=" " alt="" coords="480,326,515,328,510,329,481,331"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="836,457,1022,485"/>
+<area shape="poly" title=" " alt="" coords="417,349,469,378,529,403,604,425,680,441,824,463,818,463,680,446,602,430,527,408,467,383,416,354"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="592,367,725,394"/>
+<area shape="poly" title=" " alt="" coords="480,345,579,365,573,366,480,350"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="871,264,987,292"/>
+<area shape="poly" title=" " alt="" coords="480,307,528,301,705,285,859,280,853,281,705,290,528,306,481,312"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1518,445,1667,473"/>
-<area shape="poly" title=" " alt="" coords="1022,460,1221,468,1338,469,1455,467,1500,467,1506,467,1455,472,1338,475,1221,473,1022,465"/>
-<area shape="poly" title=" " alt="" coords="725,277,859,279,853,280,726,282"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1070,240,1210,268"/>
-<area shape="poly" title=" " alt="" coords="987,270,1057,264,1052,264,988,275"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1294,161,1419,189"/>
-<area shape="poly" title=" " alt="" coords="942,263,993,216,1029,192,1069,174,1122,161,1177,156,1231,156,1281,163,1276,163,1230,162,1177,162,1123,167,1071,179,1032,197,997,221,945,267"/>
+<area shape="poly" title=" " alt="" coords="1022,470,1221,472,1455,467,1500,467,1506,467,1455,472,1221,477,1022,476"/>
+<area shape="poly" title=" " alt="" coords="725,368,787,351,844,326,891,301,896,299,846,331,789,356,726,373"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1070,239,1210,266"/>
+<area shape="poly" title=" " alt="" coords="987,268,1057,262,1052,263,988,274"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1294,187,1419,214"/>
+<area shape="poly" title=" " alt="" coords="961,261,1011,242,1069,225,1178,207,1281,202,1276,203,1179,213,1070,230,1013,247,963,266"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1286,239,1427,266"/>
-<area shape="poly" title=" " alt="" coords="987,280,1091,281,1210,277,1278,269,1273,270,1210,282,1091,287,987,285"/>
+<area shape="poly" title=" " alt="" coords="987,278,1091,280,1210,275,1274,269,1269,270,1210,280,1091,285,987,283"/>
 <area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1071,343,1208,370"/>
-<area shape="poly" title=" " alt="" coords="969,291,1088,337,1083,337,969,296"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1080,188,1200,216"/>
-<area shape="poly" title=" " alt="" coords="968,262,1083,222,1088,221,970,267"/>
-<area shape="poly" title=" " alt="" coords="1180,237,1299,196,1304,194,1181,242"/>
-<area shape="poly" title=" " alt="" coords="1210,251,1273,253,1268,253,1210,256"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1503,161,1682,189"/>
-<area shape="poly" title=" " alt="" coords="1420,173,1490,175,1485,175,1420,178"/>
+<area shape="poly" title=" " alt="" coords="969,290,1089,337,1084,337,968,295"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1080,137,1200,165"/>
+<area shape="poly" title=" " alt="" coords="948,261,1001,223,1068,181,1089,173,1093,171,1071,185,1004,228,950,266"/>
+<area shape="poly" title=" " alt="" coords="1200,235,1278,219,1284,218,1201,241"/>
+<area shape="poly" title=" " alt="" coords="1210,250,1273,252,1268,253,1210,255"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1503,187,1682,214"/>
+<area shape="poly" title=" " alt="" coords="1420,198,1490,200,1485,201,1420,203"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1511,239,1674,266"/>
 <area shape="poly" title=" " alt="" coords="1428,250,1499,252,1494,253,1428,255"/>
 <area shape="poly" title=" " alt="" coords="1158,368,1202,402,1230,418,1259,431,1321,448,1385,457,1447,461,1506,464,1500,464,1447,467,1385,462,1320,453,1257,436,1227,423,1199,406,1156,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1285,343,1428,370"/>
-<area shape="poly" title=" " alt="" coords="1209,354,1272,356,1267,357,1209,359"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1258,395,1455,422"/>
-<area shape="poly" title=" " alt="" coords="1201,368,1284,391,1278,390,1201,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1275,291,1438,318"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1285,291,1428,318"/>
 <area shape="poly" title=" " alt="" coords="1200,339,1278,323,1284,322,1201,345"/>
-<area shape="poly" title=" " alt="" coords="1428,316,1457,329,1491,352,1523,379,1573,434,1568,432,1520,383,1488,356,1454,334,1427,322"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1258,343,1455,370"/>
+<area shape="poly" title=" " alt="" coords="1209,354,1245,356,1240,357,1209,359"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1275,395,1438,422"/>
+<area shape="poly" title=" " alt="" coords="1201,368,1284,391,1278,390,1201,374"/>
+<area shape="poly" title=" " alt="" coords="1424,420,1513,442,1507,441,1424,426"/>
 </map>
 </div>
 <div class="dynheader">
@@ -1842,54 +1858,60 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="group__PublicMemberFunctions_gacc88aa81762b337b7156cb587abb5dfe_cgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_gacc88aa81762b337b7156cb587abb5dfe_cgraph" loading="lazy" alt=""/></div>
 <map name="agroup__PublicMemberFunctions_gacc88aa81762b337b7156cb587abb5dfe_cgraph" id="agroup__PublicMemberFunctions_gacc88aa81762b337b7156cb587abb5dfe_cgraph">
-<area shape="rect" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="5,180,232,224"/>
-<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="316,109,444,137"/>
-<area shape="poly" title=" " alt="" coords="194,177,318,140,315,144,197,181"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="280,257,480,302"/>
-<area shape="poly" title=" " alt="" coords="196,222,290,251,285,253,197,227"/>
-<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="579,5,737,33"/>
-<area shape="poly" title=" " alt="" coords="402,107,458,75,527,43,566,34,561,36,529,48,460,79,405,111"/>
-<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="563,57,753,85"/>
-<area shape="poly" title=" " alt="" coords="443,109,568,87,563,90,445,114"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="536,109,780,137"/>
-<area shape="poly" title=" " alt="" coords="443,121,523,122,518,124,445,126"/>
+<area shape="rect" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="5,230,232,275"/>
+<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="316,136,444,164"/>
+<area shape="poly" title=" " alt="" coords="176,227,330,168,326,172,179,232"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="280,306,480,351"/>
+<area shape="poly" title=" " alt="" coords="198,273,288,300,283,302,198,278"/>
+<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="579,213,737,241"/>
+<area shape="poly" title=" " alt="" coords="419,162,529,198,567,209,561,210,527,203,419,167"/>
+<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="563,5,753,33"/>
+<area shape="poly" title=" " alt="" coords="395,134,450,89,487,64,527,43,552,36,547,39,529,48,490,69,453,93,398,138"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="536,57,780,85"/>
+<area shape="poly" title=" " alt="" coords="416,133,527,95,566,88,561,90,529,100,419,138"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="576,109,741,137"/>
+<area shape="poly" title=" " alt="" coords="443,141,562,131,557,134,445,146"/>
 <area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="558,161,758,189"/>
-<area shape="poly" title=" " alt="" coords="444,132,568,157,563,159,444,138"/>
-<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="528,213,788,241"/>
-<area shape="poly" title=" " alt="" coords="480,258,568,244,563,245,481,263"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="836,443,1022,470"/>
-<area shape="poly" title=" " alt="" coords="452,299,871,436,867,439,451,305"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="592,265,725,293"/>
-<area shape="poly" title=" " alt="" coords="480,277,578,279,573,280,481,282"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="871,265,987,293"/>
-<area shape="poly" title=" " alt="" coords="480,296,528,302,658,309,788,302,859,294,853,295,789,307,658,315,528,307,481,301"/>
+<area shape="poly" title=" " alt="" coords="444,153,546,164,541,166,445,158"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="836,84,1022,112"/>
+<area shape="poly" title=" " alt="" coords="741,113,824,107,818,109,742,118"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="842,136,1016,164"/>
+<area shape="poly" title=" " alt="" coords="741,129,830,139,824,140,742,134"/>
+<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="528,315,788,342"/>
+<area shape="poly" title=" " alt="" coords="480,326,515,328,510,329,481,331"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="836,457,1022,485"/>
+<area shape="poly" title=" " alt="" coords="417,349,469,378,529,403,604,425,680,441,824,463,818,463,680,446,602,430,527,408,467,383,416,354"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="592,367,725,394"/>
+<area shape="poly" title=" " alt="" coords="480,345,579,365,573,366,480,350"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="871,264,987,292"/>
+<area shape="poly" title=" " alt="" coords="480,307,528,301,705,285,859,280,853,281,705,290,528,306,481,312"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1518,445,1667,473"/>
-<area shape="poly" title=" " alt="" coords="1022,460,1221,468,1338,469,1455,467,1500,467,1506,467,1455,472,1338,475,1221,473,1022,465"/>
-<area shape="poly" title=" " alt="" coords="725,277,859,279,853,280,726,282"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1070,240,1210,268"/>
-<area shape="poly" title=" " alt="" coords="987,270,1057,264,1052,264,988,275"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1294,161,1419,189"/>
-<area shape="poly" title=" " alt="" coords="942,263,993,216,1029,192,1069,174,1122,161,1177,156,1231,156,1281,163,1276,163,1230,162,1177,162,1123,167,1071,179,1032,197,997,221,945,267"/>
+<area shape="poly" title=" " alt="" coords="1022,470,1221,472,1455,467,1500,467,1506,467,1455,472,1221,477,1022,476"/>
+<area shape="poly" title=" " alt="" coords="725,368,787,351,844,326,891,301,896,299,846,331,789,356,726,373"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1070,239,1210,266"/>
+<area shape="poly" title=" " alt="" coords="987,268,1057,262,1052,263,988,274"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1294,187,1419,214"/>
+<area shape="poly" title=" " alt="" coords="961,261,1011,242,1069,225,1178,207,1281,202,1276,203,1179,213,1070,230,1013,247,963,266"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1286,239,1427,266"/>
-<area shape="poly" title=" " alt="" coords="987,280,1091,281,1210,277,1278,269,1273,270,1210,282,1091,287,987,285"/>
+<area shape="poly" title=" " alt="" coords="987,278,1091,280,1210,275,1274,269,1269,270,1210,280,1091,285,987,283"/>
 <area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1071,343,1208,370"/>
-<area shape="poly" title=" " alt="" coords="969,291,1088,337,1083,337,969,296"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1080,188,1200,216"/>
-<area shape="poly" title=" " alt="" coords="968,262,1083,222,1088,221,970,267"/>
-<area shape="poly" title=" " alt="" coords="1180,237,1299,196,1304,194,1181,242"/>
-<area shape="poly" title=" " alt="" coords="1210,251,1273,253,1268,253,1210,256"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1503,161,1682,189"/>
-<area shape="poly" title=" " alt="" coords="1420,173,1490,175,1485,175,1420,178"/>
+<area shape="poly" title=" " alt="" coords="969,290,1089,337,1084,337,968,295"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1080,137,1200,165"/>
+<area shape="poly" title=" " alt="" coords="948,261,1001,223,1068,181,1089,173,1093,171,1071,185,1004,228,950,266"/>
+<area shape="poly" title=" " alt="" coords="1200,235,1278,219,1284,218,1201,241"/>
+<area shape="poly" title=" " alt="" coords="1210,250,1273,252,1268,253,1210,255"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1503,187,1682,214"/>
+<area shape="poly" title=" " alt="" coords="1420,198,1490,200,1485,201,1420,203"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1511,239,1674,266"/>
 <area shape="poly" title=" " alt="" coords="1428,250,1499,252,1494,253,1428,255"/>
 <area shape="poly" title=" " alt="" coords="1158,368,1202,402,1230,418,1259,431,1321,448,1385,457,1447,461,1506,464,1500,464,1447,467,1385,462,1320,453,1257,436,1227,423,1199,406,1156,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1285,343,1428,370"/>
-<area shape="poly" title=" " alt="" coords="1209,354,1272,356,1267,357,1209,359"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1258,395,1455,422"/>
-<area shape="poly" title=" " alt="" coords="1201,368,1284,391,1278,390,1201,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1275,291,1438,318"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1285,291,1428,318"/>
 <area shape="poly" title=" " alt="" coords="1200,339,1278,323,1284,322,1201,345"/>
-<area shape="poly" title=" " alt="" coords="1428,316,1457,329,1491,352,1523,379,1573,434,1568,432,1520,383,1488,356,1454,334,1427,322"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1258,343,1455,370"/>
+<area shape="poly" title=" " alt="" coords="1209,354,1245,356,1240,357,1209,359"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1275,395,1438,422"/>
+<area shape="poly" title=" " alt="" coords="1201,368,1284,391,1278,390,1201,374"/>
+<area shape="poly" title=" " alt="" coords="1424,420,1513,442,1507,441,1424,426"/>
 </map>
 </div>
 <div class="dynheader">
@@ -3535,19 +3557,19 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="group__PublicMemberFunctions_ga8a84bd94812cefeab5b52176e5d7401c_cgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_ga8a84bd94812cefeab5b52176e5d7401c_cgraph" loading="lazy" alt=""/></div>
 <map name="agroup__PublicMemberFunctions_ga8a84bd94812cefeab5b52176e5d7401c_cgraph" id="agroup__PublicMemberFunctions_ga8a84bd94812cefeab5b52176e5d7401c_cgraph">
-<area shape="rect" title=" " alt="" coords="5,449,178,477"/>
+<area shape="rect" title=" " alt="" coords="5,476,178,504"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga6b3d5c98d6dc8b6060fa8a8a2c9669c7" title=" " alt="" coords="270,136,408,164"/>
-<area shape="poly" title=" " alt="" coords="102,447,315,174,319,178,106,450"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="226,356,452,400"/>
-<area shape="poly" title=" " alt="" coords="133,446,259,404,256,408,136,451"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gaefb55592d3e82672a97d95005e9510ea" title=" " alt="" coords="534,475,691,502"/>
-<area shape="poly" title=" " alt="" coords="178,457,307,455,452,461,524,471,519,472,452,466,307,460,179,462"/>
-<area shape="rect" href="IotAuthCallback_8c.html#a00b2b8c4aa2fc9deaa8ceec2dce32c06" title=" " alt="" coords="245,475,432,502"/>
-<area shape="poly" title=" " alt="" coords="178,469,232,476,227,478,179,475"/>
-<area shape="rect" href="IotAuthCallback_8c.html#a878b8105f7b05b6575a49ecad0f59f2a" title=" " alt="" coords="249,527,428,554"/>
-<area shape="poly" title=" " alt="" coords="127,475,226,511,259,522,254,523,225,516,127,480"/>
-<area shape="rect" href="IotAuthCallback_8c.html#abe4ebd53d9d646684f5bb74d7703c8be" title=" " alt="" coords="242,579,436,606"/>
-<area shape="poly" title=" " alt="" coords="107,475,158,519,191,543,227,563,247,574,242,573,224,568,188,548,155,523,106,480"/>
+<area shape="poly" title=" " alt="" coords="101,474,316,175,320,178,105,477"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="226,382,452,427"/>
+<area shape="poly" title=" " alt="" coords="133,473,259,430,256,435,136,478"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gaefb55592d3e82672a97d95005e9510ea" title=" " alt="" coords="534,501,691,529"/>
+<area shape="poly" title=" " alt="" coords="178,483,307,482,452,487,524,498,519,499,452,492,307,487,179,489"/>
+<area shape="rect" href="IotAuthCallback_8c.html#a00b2b8c4aa2fc9deaa8ceec2dce32c06" title=" " alt="" coords="245,501,432,529"/>
+<area shape="poly" title=" " alt="" coords="178,496,232,503,227,505,179,501"/>
+<area shape="rect" href="IotAuthCallback_8c.html#a878b8105f7b05b6575a49ecad0f59f2a" title=" " alt="" coords="249,553,428,581"/>
+<area shape="poly" title=" " alt="" coords="127,502,226,538,259,549,254,550,225,543,127,507"/>
+<area shape="rect" href="IotAuthCallback_8c.html#abe4ebd53d9d646684f5bb74d7703c8be" title=" " alt="" coords="242,605,436,633"/>
+<area shape="poly" title=" " alt="" coords="107,502,158,546,191,570,227,590,247,600,242,600,224,595,188,574,155,550,106,507"/>
 <area shape="rect" href="CallbacksProvider_8c.html#ad12c94ae140c934f01effa3c122bd735" title=" " alt="" coords="508,5,717,33"/>
 <area shape="poly" title=" " alt="" coords="356,134,417,89,457,65,499,43,524,36,519,39,501,48,459,69,420,94,360,137"/>
 <area shape="rect" href="CallbacksProvider_8c.html#a8744dc5e9cc05cb24af5e62123f90205" title=" " alt="" coords="502,57,723,85"/>
@@ -3559,58 +3581,64 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="CallbacksProvider_8c.html#ae3e9564183aef54c638217b317359189" title=" " alt="" coords="506,213,719,241"/>
 <area shape="poly" title=" " alt="" coords="383,162,501,198,535,208,530,210,499,203,383,167"/>
 <area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="548,265,676,293"/>
-<area shape="poly" title=" " alt="" coords="402,353,559,297,555,300,404,357"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="512,385,712,430"/>
-<area shape="poly" title=" " alt="" coords="452,387,499,394,494,395,453,393"/>
-<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="823,135,982,162"/>
-<area shape="poly" title=" " alt="" coords="675,270,700,263,723,250,739,232,746,213,753,192,771,173,811,157,806,159,774,177,758,195,751,215,743,235,726,255,702,267,677,275"/>
-<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="807,187,998,214"/>
-<area shape="poly" title=" " alt="" coords="675,264,723,250,747,237,771,225,802,218,797,220,773,230,750,242,725,255,677,269"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="780,239,1025,266"/>
-<area shape="poly" title=" " alt="" coords="676,271,767,264,762,266,677,276"/>
-<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="803,291,1002,318"/>
-<area shape="poly" title=" " alt="" coords="676,282,790,294,785,295,677,287"/>
-<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="772,444,1033,472"/>
-<area shape="poly" title=" " alt="" coords="713,422,807,440,801,441,713,427"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="810,496,995,524"/>
-<area shape="poly" title=" " alt="" coords="659,428,773,481,804,492,799,492,771,486,658,433"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="836,343,969,370"/>
-<area shape="poly" title=" " alt="" coords="712,387,823,370,818,371,714,392"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1081,343,1196,370"/>
-<area shape="poly" title=" " alt="" coords="712,403,864,397,1032,379,1073,374,1068,375,1033,384,864,402,713,409"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1693,524,1841,552"/>
-<area shape="poly" title=" " alt="" coords="995,517,1121,529,1279,540,1454,547,1630,546,1675,546,1680,546,1630,551,1454,553,1278,546,1120,535,995,523"/>
-<area shape="poly" title=" " alt="" coords="969,354,1068,356,1063,357,970,359"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1244,317,1384,345"/>
-<area shape="poly" title=" " alt="" coords="1196,346,1232,343,1226,344,1197,351"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1468,265,1594,293"/>
-<area shape="poly" title=" " alt="" coords="1162,340,1199,320,1243,303,1297,291,1352,283,1455,278,1450,279,1353,288,1298,296,1245,308,1201,325,1164,345"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1460,317,1602,345"/>
-<area shape="poly" title=" " alt="" coords="1196,357,1285,358,1384,354,1448,348,1443,349,1385,359,1285,363,1197,362"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1246,421,1383,449"/>
-<area shape="poly" title=" " alt="" coords="1172,368,1270,415,1265,414,1171,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1254,216,1374,244"/>
-<area shape="poly" title=" " alt="" coords="1151,340,1190,302,1242,260,1261,252,1265,250,1246,264,1194,306,1154,344"/>
-<area shape="poly" title=" " alt="" coords="1375,314,1453,298,1458,297,1376,319"/>
-<area shape="poly" title=" " alt="" coords="1384,329,1447,331,1442,331,1385,334"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1678,265,1856,293"/>
-<area shape="poly" title=" " alt="" coords="1594,277,1665,279,1659,279,1594,282"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1686,317,1848,345"/>
-<area shape="poly" title=" " alt="" coords="1602,329,1673,331,1668,331,1603,334"/>
-<area shape="poly" title=" " alt="" coords="1332,447,1376,481,1404,497,1433,510,1495,526,1559,536,1622,540,1680,543,1675,543,1621,545,1559,541,1494,532,1431,515,1401,502,1373,485,1331,452"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1459,369,1603,397"/>
-<area shape="poly" title=" " alt="" coords="1375,418,1453,402,1458,401,1376,423"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1432,421,1630,449"/>
-<area shape="poly" title=" " alt="" coords="1383,433,1419,435,1414,435,1383,438"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1449,473,1613,501"/>
-<area shape="poly" title=" " alt="" coords="1375,447,1458,469,1453,469,1375,452"/>
-<area shape="poly" title=" " alt="" coords="1599,499,1687,520,1682,520,1598,504"/>
-<area shape="poly" title=" " alt="" coords="691,492,797,502,792,502,691,497"/>
-<area shape="poly" title=" " alt="" coords="433,486,521,488,515,489,433,491"/>
-<area shape="rect" href="CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="524,552,700,580"/>
-<area shape="poly" title=" " alt="" coords="436,580,511,576,506,576,436,586"/>
-<area shape="rect" href="CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="550,604,674,632"/>
-<area shape="poly" title=" " alt="" coords="436,599,537,611,532,611,436,604"/>
+<area shape="poly" title=" " alt="" coords="389,379,568,298,564,301,391,384"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="512,413,712,458"/>
+<area shape="poly" title=" " alt="" coords="452,415,499,422,494,423,453,420"/>
+<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="823,317,982,345"/>
+<area shape="poly" title=" " alt="" coords="676,288,811,314,806,315,676,293"/>
+<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="807,109,998,137"/>
+<area shape="poly" title=" " alt="" coords="675,272,700,264,723,250,734,239,740,227,746,200,751,174,758,160,771,148,796,136,791,139,774,152,763,163,756,175,751,201,745,228,738,242,726,255,703,268,677,277"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="780,161,1025,189"/>
+<area shape="poly" title=" " alt="" coords="675,268,700,261,723,250,737,238,746,226,755,212,771,200,789,194,784,196,774,204,759,216,750,229,741,242,726,255,702,266,677,273"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="820,213,985,241"/>
+<area shape="poly" title=" " alt="" coords="675,265,809,243,804,245,677,270"/>
+<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="803,265,1002,293"/>
+<area shape="poly" title=" " alt="" coords="676,277,790,278,785,280,677,282"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="1081,188,1266,216"/>
+<area shape="poly" title=" " alt="" coords="985,217,1068,211,1063,213,986,222"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="1087,240,1260,268"/>
+<area shape="poly" title=" " alt="" coords="985,233,1074,243,1069,244,986,238"/>
+<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="772,369,1033,397"/>
+<area shape="poly" title=" " alt="" coords="712,415,809,400,804,401,714,420"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="810,523,995,550"/>
+<area shape="poly" title=" " alt="" coords="661,455,773,502,822,518,816,518,771,507,660,461"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="836,421,969,449"/>
+<area shape="poly" title=" " alt="" coords="713,433,822,435,817,436,713,438"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1116,421,1231,449"/>
+<area shape="poly" title=" " alt="" coords="713,451,773,458,903,465,1032,458,1103,450,1098,451,1033,463,903,470,772,463,713,456"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1763,603,1911,630"/>
+<area shape="poly" title=" " alt="" coords="976,548,1210,589,1355,610,1503,625,1601,628,1700,625,1745,625,1750,624,1700,630,1601,634,1502,630,1355,615,1209,594,976,554"/>
+<area shape="poly" title=" " alt="" coords="970,433,1103,435,1098,436,970,438"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1314,396,1454,424"/>
+<area shape="poly" title=" " alt="" coords="1231,426,1301,420,1296,420,1232,431"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1538,344,1664,372"/>
+<area shape="poly" title=" " alt="" coords="1206,418,1256,399,1313,382,1423,365,1526,359,1520,360,1423,370,1315,387,1257,404,1207,423"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1530,396,1672,424"/>
+<area shape="poly" title=" " alt="" coords="1231,435,1335,437,1454,433,1518,427,1513,427,1455,438,1335,443,1232,441"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1316,500,1453,528"/>
+<area shape="poly" title=" " alt="" coords="1213,447,1333,494,1328,494,1212,452"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1324,295,1444,322"/>
+<area shape="poly" title=" " alt="" coords="1192,419,1245,381,1313,338,1333,330,1338,328,1315,343,1248,385,1195,423"/>
+<area shape="poly" title=" " alt="" coords="1445,393,1523,376,1528,375,1446,398"/>
+<area shape="poly" title=" " alt="" coords="1454,407,1517,410,1512,410,1455,412"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1748,344,1926,372"/>
+<area shape="poly" title=" " alt="" coords="1664,355,1735,358,1729,358,1664,360"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1756,396,1918,424"/>
+<area shape="poly" title=" " alt="" coords="1672,407,1743,410,1738,410,1672,412"/>
+<area shape="poly" title=" " alt="" coords="1402,526,1446,559,1474,576,1503,589,1565,605,1629,615,1692,619,1750,622,1745,622,1691,624,1629,620,1564,610,1501,594,1471,581,1443,564,1401,531"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1529,448,1673,476"/>
+<area shape="poly" title=" " alt="" coords="1445,497,1523,480,1528,479,1446,502"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1502,500,1700,528"/>
+<area shape="poly" title=" " alt="" coords="1453,511,1489,514,1484,514,1453,516"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1519,552,1683,580"/>
+<area shape="poly" title=" " alt="" coords="1445,526,1528,548,1523,548,1445,531"/>
+<area shape="poly" title=" " alt="" coords="1669,578,1757,599,1752,599,1668,583"/>
+<area shape="poly" title=" " alt="" coords="691,518,797,528,792,529,691,524"/>
+<area shape="poly" title=" " alt="" coords="433,513,521,515,515,516,433,518"/>
+<area shape="rect" href="CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="524,579,700,606"/>
+<area shape="poly" title=" " alt="" coords="436,607,511,602,506,603,436,612"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="550,631,674,658"/>
+<area shape="poly" title=" " alt="" coords="436,625,537,637,532,637,436,631"/>
 </map>
 </div>
 <div class="dynheader">
@@ -3709,19 +3737,19 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="group__PublicMemberFunctions_ga4235d1df60b4f123b7b55570f78f1087_cgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_ga4235d1df60b4f123b7b55570f78f1087_cgraph" loading="lazy" alt=""/></div>
 <map name="agroup__PublicMemberFunctions_ga4235d1df60b4f123b7b55570f78f1087_cgraph" id="agroup__PublicMemberFunctions_ga4235d1df60b4f123b7b55570f78f1087_cgraph">
-<area shape="rect" title=" " alt="" coords="5,441,208,486"/>
+<area shape="rect" title=" " alt="" coords="5,468,208,512"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga6b3d5c98d6dc8b6060fa8a8a2c9669c7" title=" " alt="" coords="300,136,438,164"/>
-<area shape="poly" title=" " alt="" coords="124,439,344,174,348,178,129,442"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gacc88aa81762b337b7156cb587abb5dfe" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="256,356,482,400"/>
-<area shape="poly" title=" " alt="" coords="177,438,286,404,282,407,179,443"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gaefb55592d3e82672a97d95005e9510ea" title=" " alt="" coords="564,475,721,502"/>
-<area shape="poly" title=" " alt="" coords="208,456,339,455,482,461,554,471,549,472,482,466,339,460,209,461"/>
-<area shape="rect" href="IotAuthCallback_8c.html#a00b2b8c4aa2fc9deaa8ceec2dce32c06" title=" " alt="" coords="275,475,462,502"/>
-<area shape="poly" title=" " alt="" coords="208,470,262,477,257,479,209,476"/>
-<area shape="rect" href="IotAuthCallback_8c.html#a878b8105f7b05b6575a49ecad0f59f2a" title=" " alt="" coords="279,527,458,554"/>
-<area shape="poly" title=" " alt="" coords="170,483,256,511,290,522,285,523,255,516,170,489"/>
-<area shape="rect" href="IotAuthCallback_8c.html#abe4ebd53d9d646684f5bb74d7703c8be" title=" " alt="" coords="272,579,466,606"/>
-<area shape="poly" title=" " alt="" coords="134,483,189,525,257,563,279,574,273,574,255,568,186,529,133,488"/>
+<area shape="poly" title=" " alt="" coords="123,465,345,174,349,178,127,469"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gacc88aa81762b337b7156cb587abb5dfe" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="256,382,482,427"/>
+<area shape="poly" title=" " alt="" coords="177,464,286,430,282,434,179,469"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gaefb55592d3e82672a97d95005e9510ea" title=" " alt="" coords="564,501,721,529"/>
+<area shape="poly" title=" " alt="" coords="208,483,339,481,482,487,554,498,549,499,482,492,339,487,209,488"/>
+<area shape="rect" href="IotAuthCallback_8c.html#a00b2b8c4aa2fc9deaa8ceec2dce32c06" title=" " alt="" coords="275,501,462,529"/>
+<area shape="poly" title=" " alt="" coords="208,497,262,504,257,506,209,502"/>
+<area shape="rect" href="IotAuthCallback_8c.html#a878b8105f7b05b6575a49ecad0f59f2a" title=" " alt="" coords="279,553,458,581"/>
+<area shape="poly" title=" " alt="" coords="170,510,256,538,290,549,285,549,255,543,170,515"/>
+<area shape="rect" href="IotAuthCallback_8c.html#abe4ebd53d9d646684f5bb74d7703c8be" title=" " alt="" coords="272,605,466,633"/>
+<area shape="poly" title=" " alt="" coords="134,510,189,551,257,590,279,600,273,600,255,595,186,556,133,515"/>
 <area shape="rect" href="CallbacksProvider_8c.html#ad12c94ae140c934f01effa3c122bd735" title=" " alt="" coords="538,5,747,33"/>
 <area shape="poly" title=" " alt="" coords="386,134,447,89,487,65,529,43,554,36,549,39,531,48,489,69,450,94,390,137"/>
 <area shape="rect" href="CallbacksProvider_8c.html#a8744dc5e9cc05cb24af5e62123f90205" title=" " alt="" coords="532,57,753,85"/>
@@ -3733,58 +3761,64 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="CallbacksProvider_8c.html#ae3e9564183aef54c638217b317359189" title=" " alt="" coords="536,213,749,241"/>
 <area shape="poly" title=" " alt="" coords="413,162,531,198,565,208,560,210,529,203,413,167"/>
 <area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="578,265,706,293"/>
-<area shape="poly" title=" " alt="" coords="432,353,589,297,585,300,434,357"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="542,385,742,430"/>
-<area shape="poly" title=" " alt="" coords="482,387,529,394,524,395,483,393"/>
-<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,135,1012,162"/>
-<area shape="poly" title=" " alt="" coords="705,270,730,263,753,250,769,232,776,213,783,192,801,173,841,157,836,159,804,177,788,195,781,215,773,235,756,255,732,267,707,275"/>
-<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,187,1028,214"/>
-<area shape="poly" title=" " alt="" coords="705,264,753,250,777,237,801,225,832,218,827,220,803,230,780,242,755,255,707,269"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,239,1055,266"/>
-<area shape="poly" title=" " alt="" coords="706,271,797,264,792,266,707,276"/>
-<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,291,1032,318"/>
-<area shape="poly" title=" " alt="" coords="706,282,820,294,815,295,707,287"/>
-<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,444,1063,472"/>
-<area shape="poly" title=" " alt="" coords="743,422,837,440,831,441,743,427"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="840,496,1025,524"/>
-<area shape="poly" title=" " alt="" coords="689,428,803,481,834,492,829,492,801,486,688,433"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,343,999,370"/>
-<area shape="poly" title=" " alt="" coords="742,387,853,370,848,371,744,392"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1111,343,1226,370"/>
-<area shape="poly" title=" " alt="" coords="742,403,894,397,1062,379,1103,374,1098,375,1063,384,894,402,743,409"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1723,524,1871,552"/>
-<area shape="poly" title=" " alt="" coords="1025,517,1151,529,1309,540,1484,547,1660,546,1705,546,1710,546,1660,551,1484,553,1308,546,1150,535,1025,523"/>
-<area shape="poly" title=" " alt="" coords="999,354,1098,356,1093,357,1000,359"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1274,317,1414,345"/>
-<area shape="poly" title=" " alt="" coords="1226,346,1262,343,1256,344,1227,351"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1498,265,1624,293"/>
-<area shape="poly" title=" " alt="" coords="1192,340,1229,320,1273,303,1327,291,1382,283,1485,279,1480,279,1383,288,1328,296,1275,308,1231,325,1194,345"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1490,317,1632,345"/>
-<area shape="poly" title=" " alt="" coords="1226,357,1315,358,1414,354,1478,348,1473,349,1415,359,1315,363,1227,362"/>
-<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1276,421,1413,449"/>
-<area shape="poly" title=" " alt="" coords="1202,368,1300,415,1295,414,1201,374"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1284,216,1404,244"/>
-<area shape="poly" title=" " alt="" coords="1181,340,1220,302,1272,260,1291,252,1295,250,1276,264,1224,306,1184,344"/>
-<area shape="poly" title=" " alt="" coords="1405,314,1483,298,1488,297,1406,319"/>
-<area shape="poly" title=" " alt="" coords="1414,329,1477,331,1472,331,1415,334"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1708,265,1886,293"/>
-<area shape="poly" title=" " alt="" coords="1624,277,1695,279,1689,279,1624,282"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1716,317,1878,345"/>
-<area shape="poly" title=" " alt="" coords="1632,329,1703,331,1698,331,1633,334"/>
-<area shape="poly" title=" " alt="" coords="1362,447,1406,481,1434,497,1463,510,1525,526,1589,536,1652,540,1710,543,1705,543,1651,545,1589,541,1524,532,1461,515,1431,502,1403,485,1361,452"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1489,369,1633,397"/>
-<area shape="poly" title=" " alt="" coords="1405,418,1483,402,1488,401,1406,423"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1462,421,1660,449"/>
-<area shape="poly" title=" " alt="" coords="1413,433,1449,435,1444,435,1413,438"/>
-<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1479,473,1643,501"/>
-<area shape="poly" title=" " alt="" coords="1405,447,1488,469,1483,469,1405,452"/>
-<area shape="poly" title=" " alt="" coords="1629,499,1717,520,1712,520,1628,504"/>
-<area shape="poly" title=" " alt="" coords="721,492,827,502,822,502,721,497"/>
-<area shape="poly" title=" " alt="" coords="463,486,551,488,545,489,463,491"/>
-<area shape="rect" href="CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="554,552,730,580"/>
-<area shape="poly" title=" " alt="" coords="466,580,541,576,536,576,466,586"/>
-<area shape="rect" href="CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="580,604,704,632"/>
-<area shape="poly" title=" " alt="" coords="466,599,567,611,562,611,466,604"/>
+<area shape="poly" title=" " alt="" coords="419,379,598,298,594,301,421,384"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="542,413,742,458"/>
+<area shape="poly" title=" " alt="" coords="482,415,529,422,524,423,483,420"/>
+<area shape="rect" href="CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,317,1012,345"/>
+<area shape="poly" title=" " alt="" coords="706,288,841,314,836,315,706,293"/>
+<area shape="rect" href="Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,109,1028,137"/>
+<area shape="poly" title=" " alt="" coords="705,272,730,264,753,250,764,239,770,227,776,200,781,174,788,160,801,148,826,136,821,139,804,152,793,163,786,175,781,201,775,228,768,242,756,255,733,268,707,277"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,161,1055,189"/>
+<area shape="poly" title=" " alt="" coords="705,268,730,261,753,250,767,238,776,226,785,212,801,200,819,194,814,196,804,204,789,216,780,229,771,242,756,255,732,266,707,273"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="850,213,1015,241"/>
+<area shape="poly" title=" " alt="" coords="705,265,839,243,834,245,707,270"/>
+<area shape="rect" href="CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,265,1032,293"/>
+<area shape="poly" title=" " alt="" coords="706,277,820,278,815,280,707,282"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="1111,188,1296,216"/>
+<area shape="poly" title=" " alt="" coords="1015,217,1098,211,1093,213,1016,222"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="1117,240,1290,268"/>
+<area shape="poly" title=" " alt="" coords="1015,233,1104,243,1099,244,1016,238"/>
+<area shape="rect" href="Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,369,1063,397"/>
+<area shape="poly" title=" " alt="" coords="742,415,839,400,834,401,744,420"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="840,523,1025,550"/>
+<area shape="poly" title=" " alt="" coords="691,455,803,502,852,518,846,518,801,507,690,461"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,421,999,449"/>
+<area shape="poly" title=" " alt="" coords="743,433,852,435,847,436,743,438"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1146,421,1261,449"/>
+<area shape="poly" title=" " alt="" coords="743,451,803,458,933,465,1062,458,1133,450,1128,451,1063,463,933,470,802,463,743,456"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1793,603,1941,630"/>
+<area shape="poly" title=" " alt="" coords="1006,548,1240,589,1385,610,1533,625,1631,628,1730,625,1775,625,1780,624,1730,630,1631,634,1532,630,1385,615,1239,594,1006,554"/>
+<area shape="poly" title=" " alt="" coords="1000,433,1133,435,1128,436,1000,438"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1344,396,1484,424"/>
+<area shape="poly" title=" " alt="" coords="1261,426,1331,420,1326,420,1262,431"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1568,344,1694,372"/>
+<area shape="poly" title=" " alt="" coords="1236,418,1286,399,1343,382,1453,365,1556,359,1550,360,1453,370,1345,387,1287,404,1237,423"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1560,396,1702,424"/>
+<area shape="poly" title=" " alt="" coords="1261,435,1365,437,1484,433,1548,427,1543,427,1485,438,1365,443,1262,441"/>
+<area shape="rect" href="IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1346,500,1483,528"/>
+<area shape="poly" title=" " alt="" coords="1243,447,1363,494,1358,494,1242,452"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1354,295,1474,322"/>
+<area shape="poly" title=" " alt="" coords="1222,419,1275,381,1343,338,1363,330,1368,328,1345,343,1278,385,1225,423"/>
+<area shape="poly" title=" " alt="" coords="1475,393,1553,376,1558,375,1476,398"/>
+<area shape="poly" title=" " alt="" coords="1484,407,1547,410,1542,410,1485,412"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1778,344,1956,372"/>
+<area shape="poly" title=" " alt="" coords="1694,355,1765,358,1759,358,1694,360"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1786,396,1948,424"/>
+<area shape="poly" title=" " alt="" coords="1702,407,1773,410,1768,410,1702,412"/>
+<area shape="poly" title=" " alt="" coords="1432,526,1476,559,1504,576,1533,589,1595,605,1659,615,1722,619,1780,622,1775,622,1721,624,1659,620,1594,610,1531,594,1501,581,1473,564,1431,531"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1559,448,1703,476"/>
+<area shape="poly" title=" " alt="" coords="1475,497,1553,480,1558,479,1476,502"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1532,500,1730,528"/>
+<area shape="poly" title=" " alt="" coords="1483,511,1519,514,1514,514,1483,516"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1549,552,1713,580"/>
+<area shape="poly" title=" " alt="" coords="1475,526,1558,548,1553,548,1475,531"/>
+<area shape="poly" title=" " alt="" coords="1699,578,1787,599,1782,599,1698,583"/>
+<area shape="poly" title=" " alt="" coords="721,518,827,528,822,529,721,524"/>
+<area shape="poly" title=" " alt="" coords="463,513,551,515,545,516,463,518"/>
+<area shape="rect" href="CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="554,579,730,606"/>
+<area shape="poly" title=" " alt="" coords="466,607,541,602,536,603,466,612"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="580,631,704,658"/>
+<area shape="poly" title=" " alt="" coords="466,625,567,637,562,637,466,631"/>
 </map>
 </div>
 <div class="dynheader">
@@ -6568,6 +6602,207 @@ Here is the caller graph for this function:</div>
 <area shape="poly" title=" " alt="" coords="263,150,234,151,232,146,268,147"/>
 <area shape="rect" href="group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,265,233,310"/>
 <area shape="poly" title=" " alt="" coords="271,288,233,290,233,285,277,287"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ga201ade8076449867866d50ac93f90814" name="ga201ade8076449867866d50ac93f90814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga201ade8076449867866d50ac93f90814">&#9670;&#160;</a></span>isCurlFinalHttpStatusLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PUBLIC_API BOOL isCurlFinalHttpStatusLine </td>
+          <td>(</td>
+          <td class="paramtype">PCHAR</td>          <td class="paramname"><span class="paramname"><em>pBuffer</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SIZE_T</td>          <td class="paramname"><span class="paramname"><em>dataSize</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Checks whether a header line delivered to a curl header callback is the status line of the final (non-1xx) response. Header callbacks use it to call logCurlTlsKeyExchange once per transfer: interim responses such as "100 Continue" also start with "HTTP/". </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">PCHAR</td><td>Header line as passed to the curl header callback (not NULL-terminated) </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">SIZE_T</td><td>Length of the header line in bytes</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>TRUE for a final (non-1xx) status line, FALSE otherwise </dd></dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="group__PublicMemberFunctions_ga201ade8076449867866d50ac93f90814_icgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_ga201ade8076449867866d50ac93f90814_icgraph" loading="lazy" alt=""/></div>
+<map name="agroup__PublicMemberFunctions_ga201ade8076449867866d50ac93f90814_icgraph" id="agroup__PublicMemberFunctions_ga201ade8076449867866d50ac93f90814_icgraph">
+<area shape="rect" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="2303,142,2489,170"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="2090,64,2255,92"/>
+<area shape="poly" title=" " alt="" coords="2337,136,2215,95,2215,90,2342,137"/>
+<area shape="rect" href="Response_8c.html#aebd94be007e57e77989f786989061735" title=" " alt="" coords="2094,167,2251,195"/>
+<area shape="poly" title=" " alt="" coords="2291,168,2252,175,2251,169,2285,168"/>
+<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="1227,56,1354,84"/>
+<area shape="poly" title=" " alt="" coords="2072,78,1355,74,1355,68,2077,77"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="894,75,1121,119"/>
+<area shape="poly" title=" " alt="" coords="1209,78,1122,89,1121,84,1214,77"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gacc88aa81762b337b7156cb587abb5dfe" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="894,5,1121,50"/>
+<area shape="poly" title=" " alt="" coords="1209,59,1121,47,1121,42,1214,58"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gab4a9b009056672dbeeea6c79bfc6a797" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="620,74,846,102"/>
+<area shape="poly" title=" " alt="" coords="876,93,847,94,846,89,881,92"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga8a84bd94812cefeab5b52176e5d7401c" title=" " alt="" coords="646,126,819,154"/>
+<area shape="poly" title=" " alt="" coords="877,118,820,129,819,124,882,116"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="289,99,562,143"/>
+<area shape="poly" title=" " alt="" coords="629,134,563,132,563,127,634,133"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,99,233,143"/>
+<area shape="poly" title=" " alt="" coords="272,122,234,123,232,119,276,120"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga4235d1df60b4f123b7b55570f78f1087" title=" " alt="" coords="632,5,834,50"/>
+<area shape="poly" title=" " alt="" coords="876,28,835,30,834,25,882,27"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gacab2eb7cb8bc4a0337c9e257b5933688" title=" " alt="" coords="312,13,540,58"/>
+<area shape="poly" title=" " alt="" coords="613,32,541,35,539,30,618,30"/>
+<area shape="rect" href="Response_8c.html#a535017328c891b65717523a0d400cf29" title=" " alt="" coords="1891,174,2042,202"/>
+<area shape="poly" title=" " alt="" coords="2076,184,2043,188,2042,183,2081,184"/>
+<area shape="rect" href="Request_8c.html#aa9fa35e4d3addad648821bd2af41fe33" title=" " alt="" coords="1701,199,1843,227"/>
+<area shape="poly" title=" " alt="" coords="1878,199,1843,206,1843,201,1873,200"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a1d050d58c5c32f4ff2f61c1f1d53e43f" title=" " alt="" coords="1490,160,1625,188"/>
+<area shape="poly" title=" " alt="" coords="1684,198,1625,189,1625,184,1689,198"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a961f559e051708730e5962ba1292d763" title=" " alt="" coords="1482,212,1632,240"/>
+<area shape="poly" title=" " alt="" coords="1684,219,1632,224,1632,219,1689,218"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a2d743329be9b21a3f9e3ba1960e48a54" title=" " alt="" coords="1461,264,1653,292"/>
+<area shape="poly" title=" " alt="" coords="1717,232,1654,254,1612,267,1611,261,1653,249,1712,233"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a7f8ceaabce616c9c2eb4f8656319e6f3" title=" " alt="" coords="1500,316,1615,344"/>
+<area shape="poly" title=" " alt="" coords="1747,237,1705,274,1655,306,1616,321,1614,316,1652,301,1702,270,1742,239"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a6745d65202655fd7ae9ed9b441480607" title=" " alt="" coords="1493,108,1621,136"/>
+<area shape="poly" title=" " alt="" coords="1732,190,1652,151,1618,139,1618,134,1654,147,1738,191"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#ae625942029492c5222a76c99a93692d2" title=" " alt="" coords="1197,160,1384,188"/>
+<area shape="poly" title=" " alt="" coords="1471,175,1385,177,1385,172,1476,174"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a130e64adf86a4615c3e31fe7044c014a" title=" " alt="" coords="921,212,1094,240"/>
+<area shape="poly" title=" " alt="" coords="1199,191,1088,214,1087,209,1194,192"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83" title=" " alt="" coords="619,204,846,249"/>
+<area shape="poly" title=" " alt="" coords="903,227,847,229,846,224,908,226"/>
+<area shape="poly" title=" " alt="" coords="669,197,570,158,532,147,532,141,572,153,674,197"/>
+<area shape="poly" title=" " alt="" coords="660,196,617,167,601,146,593,126,585,107,569,88,546,73,522,61,522,56,549,68,573,84,590,104,598,124,606,143,621,163,665,196"/>
+<area shape="rect" href="CallbacksProvider_8c.html#a020c62e1ff193d474681bef1c94bdcee" title=" " alt="" coords="312,306,540,334"/>
+<area shape="poly" title=" " alt="" coords="674,255,624,279,572,297,527,308,526,303,570,292,622,274,669,256"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga42ffcf860b92e764b2ba56bc5d72fd71" title=" " alt="" coords="312,357,540,402"/>
+<area shape="poly" title=" " alt="" coords="698,258,641,306,607,328,572,347,541,360,540,354,570,343,605,324,638,302,693,260"/>
+<area shape="rect" href="CallbacksProvider_8c.html#a4888f554a9924ff938cfa522f2ef9ceb" title=" " alt="" coords="281,168,571,213"/>
+<area shape="poly" title=" " alt="" coords="601,212,572,210,571,205,606,211"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gafcd18610ba9ef3d8a4ce62539ddfc2e9" title=" " alt="" coords="312,237,540,282"/>
+<area shape="poly" title=" " alt="" coords="601,241,540,250,539,245,606,240"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gabace8323412b6bd8019502f1f7d13c6a" title=" " alt="" coords="5,168,233,213"/>
+<area shape="poly" title=" " alt="" coords="263,191,234,193,233,188,268,189"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a04ab4aae7ba1f0b0be9d009beb7d7eb2" title=" " alt="" coords="1190,212,1392,240"/>
+<area shape="poly" title=" " alt="" coords="1464,227,1392,229,1392,224,1470,226"/>
+<area shape="poly" title=" " alt="" coords="1172,227,1094,229,1094,224,1177,226"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a7f57a0cc68e64ec20ffa294d4e0bd0f5" title=" " alt="" coords="1169,264,1413,292"/>
+<area shape="poly" title=" " alt="" coords="1443,278,1414,281,1413,276,1448,278"/>
+<area shape="poly" title=" " alt="" coords="1194,261,1087,243,1087,238,1199,261"/>
+<area shape="poly" title=" " alt="" coords="1481,334,1416,336,1337,332,1252,323,1168,306,1129,293,1091,276,1031,243,1032,238,1093,272,1131,288,1169,301,1252,318,1337,327,1417,331,1487,333"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a68d690aafbaab0598ee193006d9189e0" title=" " alt="" coords="1201,108,1381,136"/>
+<area shape="poly" title=" " alt="" coords="1474,123,1382,125,1381,120,1480,122"/>
+<area shape="poly" title=" " alt="" coords="1199,140,1170,152,1095,183,1034,215,1033,210,1093,178,1168,146,1194,141"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ga38566f2b62b01b1ddf7dc6a694a789a1" name="ga38566f2b62b01b1ddf7dc6a694a789a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga38566f2b62b01b1ddf7dc6a694a789a1">&#9670;&#160;</a></span>logCurlTlsKeyExchange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">PUBLIC_API VOID logCurlTlsKeyExchange </td>
+          <td>(</td>
+          <td class="paramtype">PVOID</td>          <td class="paramname"><span class="paramname"><em>pCurlHandle</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection backing a curl easy handle. Emitted as evidence for the post-quantum key exchange campaign (expected group: X25519MLKEM768 once both client and server support it). </p>
+<p>Must be called from within a curl transfer callback (e.g. header callback), since the TLS session pointer is only valid while the transfer is in progress. No-op for plain HTTP or when the crypto backend does not expose the negotiated group.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">PVOID</td><td>Active curl easy handle (CURL*) </td></tr>
+  </table>
+  </dd>
+</dl>
+<div class="dynheader">
+Here is the caller graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="group__PublicMemberFunctions_ga38566f2b62b01b1ddf7dc6a694a789a1_icgraph.png" border="0" usemap="#agroup__PublicMemberFunctions_ga38566f2b62b01b1ddf7dc6a694a789a1_icgraph" loading="lazy" alt=""/></div>
+<map name="agroup__PublicMemberFunctions_ga38566f2b62b01b1ddf7dc6a694a789a1_icgraph" id="agroup__PublicMemberFunctions_ga38566f2b62b01b1ddf7dc6a694a789a1_icgraph">
+<area shape="rect" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="2303,142,2477,170"/>
+<area shape="rect" href="CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="2090,64,2255,92"/>
+<area shape="poly" title=" " alt="" coords="2332,136,2214,95,2214,90,2337,136"/>
+<area shape="rect" href="Response_8c.html#aebd94be007e57e77989f786989061735" title=" " alt="" coords="2094,167,2251,195"/>
+<area shape="poly" title=" " alt="" coords="2291,167,2252,174,2252,169,2286,168"/>
+<area shape="rect" href="CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="1227,56,1354,84"/>
+<area shape="poly" title=" " alt="" coords="2072,78,1355,74,1355,68,2077,77"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="894,75,1121,119"/>
+<area shape="poly" title=" " alt="" coords="1209,78,1122,89,1121,84,1214,77"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gacc88aa81762b337b7156cb587abb5dfe" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="894,5,1121,50"/>
+<area shape="poly" title=" " alt="" coords="1209,59,1121,47,1121,42,1214,58"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gab4a9b009056672dbeeea6c79bfc6a797" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="620,74,846,102"/>
+<area shape="poly" title=" " alt="" coords="876,93,847,94,846,89,881,92"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga8a84bd94812cefeab5b52176e5d7401c" title=" " alt="" coords="646,126,819,154"/>
+<area shape="poly" title=" " alt="" coords="877,118,820,129,819,124,882,116"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gaf3fad24f4d68e3c40180d628d70b29f6" title=" " alt="" coords="289,99,562,143"/>
+<area shape="poly" title=" " alt="" coords="629,134,563,132,563,127,634,133"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga750983add758649af12b8317d8483c3e" title=" " alt="" coords="5,99,233,143"/>
+<area shape="poly" title=" " alt="" coords="272,122,234,123,232,119,276,120"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga4235d1df60b4f123b7b55570f78f1087" title=" " alt="" coords="632,5,834,50"/>
+<area shape="poly" title=" " alt="" coords="876,28,835,30,834,25,882,27"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gacab2eb7cb8bc4a0337c9e257b5933688" title=" " alt="" coords="312,13,540,58"/>
+<area shape="poly" title=" " alt="" coords="613,32,541,35,539,30,618,30"/>
+<area shape="rect" href="Response_8c.html#a535017328c891b65717523a0d400cf29" title=" " alt="" coords="1891,174,2042,202"/>
+<area shape="poly" title=" " alt="" coords="2076,184,2043,188,2042,183,2081,184"/>
+<area shape="rect" href="Request_8c.html#aa9fa35e4d3addad648821bd2af41fe33" title=" " alt="" coords="1701,199,1843,227"/>
+<area shape="poly" title=" " alt="" coords="1878,199,1843,206,1843,201,1873,200"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a1d050d58c5c32f4ff2f61c1f1d53e43f" title=" " alt="" coords="1490,160,1625,188"/>
+<area shape="poly" title=" " alt="" coords="1684,198,1625,189,1625,184,1689,198"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a961f559e051708730e5962ba1292d763" title=" " alt="" coords="1482,212,1632,240"/>
+<area shape="poly" title=" " alt="" coords="1684,219,1632,224,1632,219,1689,218"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a2d743329be9b21a3f9e3ba1960e48a54" title=" " alt="" coords="1461,264,1653,292"/>
+<area shape="poly" title=" " alt="" coords="1717,232,1654,254,1612,267,1611,261,1653,249,1712,233"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a7f8ceaabce616c9c2eb4f8656319e6f3" title=" " alt="" coords="1500,316,1615,344"/>
+<area shape="poly" title=" " alt="" coords="1747,237,1705,274,1655,306,1616,321,1614,316,1652,301,1702,270,1742,239"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a6745d65202655fd7ae9ed9b441480607" title=" " alt="" coords="1493,108,1621,136"/>
+<area shape="poly" title=" " alt="" coords="1732,190,1652,151,1618,139,1618,134,1654,147,1738,191"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#ae625942029492c5222a76c99a93692d2" title=" " alt="" coords="1197,160,1384,188"/>
+<area shape="poly" title=" " alt="" coords="1471,175,1385,177,1385,172,1476,174"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a130e64adf86a4615c3e31fe7044c014a" title=" " alt="" coords="921,212,1094,240"/>
+<area shape="poly" title=" " alt="" coords="1199,191,1088,214,1087,209,1194,192"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83" title=" " alt="" coords="619,204,846,249"/>
+<area shape="poly" title=" " alt="" coords="903,227,847,229,846,224,908,226"/>
+<area shape="poly" title=" " alt="" coords="669,197,570,158,532,147,532,141,572,153,674,197"/>
+<area shape="poly" title=" " alt="" coords="660,196,617,167,601,146,593,126,585,107,569,88,546,73,522,61,522,56,549,68,573,84,590,104,598,124,606,143,621,163,665,196"/>
+<area shape="rect" href="CallbacksProvider_8c.html#a020c62e1ff193d474681bef1c94bdcee" title=" " alt="" coords="312,306,540,334"/>
+<area shape="poly" title=" " alt="" coords="674,255,624,279,572,297,527,308,526,303,570,292,622,274,669,256"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#ga42ffcf860b92e764b2ba56bc5d72fd71" title=" " alt="" coords="312,357,540,402"/>
+<area shape="poly" title=" " alt="" coords="698,258,641,306,607,328,572,347,541,360,540,354,570,343,605,324,638,302,693,260"/>
+<area shape="rect" href="CallbacksProvider_8c.html#a4888f554a9924ff938cfa522f2ef9ceb" title=" " alt="" coords="281,168,571,213"/>
+<area shape="poly" title=" " alt="" coords="601,212,572,210,571,205,606,211"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gafcd18610ba9ef3d8a4ce62539ddfc2e9" title=" " alt="" coords="312,237,540,282"/>
+<area shape="poly" title=" " alt="" coords="601,241,540,250,539,245,606,240"/>
+<area shape="rect" href="group__PublicMemberFunctions.html#gabace8323412b6bd8019502f1f7d13c6a" title=" " alt="" coords="5,168,233,213"/>
+<area shape="poly" title=" " alt="" coords="263,191,234,193,233,188,268,189"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a04ab4aae7ba1f0b0be9d009beb7d7eb2" title=" " alt="" coords="1190,212,1392,240"/>
+<area shape="poly" title=" " alt="" coords="1464,227,1392,229,1392,224,1470,226"/>
+<area shape="poly" title=" " alt="" coords="1172,227,1094,229,1094,224,1177,226"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a7f57a0cc68e64ec20ffa294d4e0bd0f5" title=" " alt="" coords="1169,264,1413,292"/>
+<area shape="poly" title=" " alt="" coords="1443,278,1414,281,1413,276,1448,278"/>
+<area shape="poly" title=" " alt="" coords="1194,261,1087,243,1087,238,1199,261"/>
+<area shape="poly" title=" " alt="" coords="1481,334,1416,336,1337,332,1252,323,1168,306,1129,293,1091,276,1031,243,1032,238,1093,272,1131,288,1169,301,1252,318,1337,327,1417,331,1487,333"/>
+<area shape="rect" href="CurlApiCallbacks_8c.html#a68d690aafbaab0598ee193006d9189e0" title=" " alt="" coords="1201,108,1381,136"/>
+<area shape="poly" title=" " alt="" coords="1474,123,1382,125,1381,120,1480,122"/>
+<area shape="poly" title=" " alt="" coords="1199,140,1170,152,1095,183,1034,215,1033,210,1093,178,1168,146,1194,141"/>
 </map>
 </div>
 

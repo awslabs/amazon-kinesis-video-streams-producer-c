@@ -1,0 +1,7 @@
+<map id="tlsInfoHeaderCallback" name="tlsInfoHeaderCallback">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,32,171,60"/>
+<area shape="rect" id="Node000002" href="$group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="219,5,404,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,33,205,32,200,33,171,39"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="225,57,398,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,53,212,59,207,60,171,58"/>
+</map>

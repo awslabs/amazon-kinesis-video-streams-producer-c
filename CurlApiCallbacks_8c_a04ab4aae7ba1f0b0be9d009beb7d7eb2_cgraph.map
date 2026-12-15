@@ -1,95 +1,99 @@
 <map id="describeStreamCachingCurl" name="describeStreamCachingCurl">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,499,207,526"/>
-<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a445f2aca80a1cd3fdaa395d2fa8048ec" title=" " alt="" coords="257,371,428,398"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,496,179,454,253,409,273,402,269,406,256,414,182,458,126,500"/>
-<area shape="rect" id="Node000003" href="$CurlApiCallbacks_8c.html#a961f559e051708730e5962ba1292d763" title=" " alt="" coords="268,423,418,450"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,496,284,453,281,458,153,500"/>
-<area shape="rect" id="Node000028" href="$CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="766,681,890,709"/>
-<area shape="poly" id="edge50_Node000001_Node000028" title=" " alt="" coords="171,524,432,586,728,666,761,677,756,677,727,671,430,591,172,530"/>
-<area shape="rect" id="Node000043" href="$CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="255,600,431,628"/>
-<area shape="poly" id="edge49_Node000001_Node000043" title=" " alt="" coords="136,524,256,579,288,593,283,595,254,584,136,529"/>
-<area shape="rect" id="Node000004" href="$Request_8c.html#aa9fa35e4d3addad648821bd2af41fe33" title=" " alt="" coords="508,252,650,280"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="411,420,429,408,441,395,447,381,452,353,458,325,465,310,477,296,497,285,493,288,481,300,469,313,463,326,458,354,452,383,445,398,433,412,414,424"/>
-<area shape="rect" id="Node000016" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="1016,315,1142,342"/>
-<area shape="poly" id="edge47_Node000003_Node000016" title=" " alt="" coords="396,420,571,374,727,339,872,327,1003,326,998,328,872,332,728,344,572,379,398,424"/>
-<area shape="rect" id="Node000018" href="$CurlApiCallbacks_8c.html#a31ddca30104358dab145d9036d37664c" title=" " alt="" coords="479,499,679,526"/>
-<area shape="poly" id="edge18_Node000003_Node000018" title=" " alt="" coords="388,448,522,492,517,494,389,454"/>
-<area shape="rect" id="Node000041" href="$group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1009,423,1150,450"/>
-<area shape="poly" id="edge48_Node000003_Node000041" title=" " alt="" coords="417,434,994,434,991,439,418,439"/>
-<area shape="rect" id="Node000042" href="$group__PublicMemberFunctions.html#gaf0a1505f677d0197d1202caad5fbed29" title=" " alt="" coords="482,200,676,228"/>
-<area shape="poly" id="edge46_Node000003_Node000042" title=" " alt="" coords="412,420,429,408,444,388,451,367,452,325,453,282,461,260,477,239,485,234,482,238,481,242,466,263,458,283,457,325,456,368,449,390,433,412,416,424"/>
-<area shape="rect" id="Node000005" href="$Response_8c.html#a535017328c891b65717523a0d400cf29" title=" " alt="" coords="752,159,904,186"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="639,249,678,237,787,192,783,195,680,242,641,254"/>
-<area shape="poly" id="edge15_Node000004_Node000016" title=" " alt="" coords="649,267,780,278,929,295,1004,310,998,312,928,300,780,283,651,273"/>
-<area shape="rect" id="Node000006" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="1284,160,1420,188"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="847,156,903,122,939,105,976,93,1033,81,1079,77,1125,81,1183,93,1220,103,1256,118,1318,152,1313,152,1254,123,1218,108,1181,98,1124,86,1079,82,1034,86,977,98,941,110,906,127,851,160"/>
-<area shape="rect" id="Node000009" href="$Response_8c.html#a84e560b7c9ca16f15850cf4f8c4f6c25" title=" " alt="" coords="1003,5,1156,33"/>
-<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="841,156,897,104,934,75,975,49,1007,37,1003,40,978,54,938,79,900,108,845,160"/>
-<area shape="rect" id="Node000011" href="$Response_8c.html#a0d30c0d62aee74d9409fb11ef6625508" title=" " alt="" coords="1010,107,1148,134"/>
-<area shape="poly" id="edge10_Node000005_Node000011" title=" " alt="" coords="898,156,997,137,992,139,900,160"/>
-<area shape="rect" id="Node000012" href="$Response_8c.html#a08b725da7af361ca8949ad90f0ef57ed" title=" " alt="" coords="978,159,1181,186"/>
-<area shape="poly" id="edge11_Node000005_Node000012" title=" " alt="" coords="903,170,965,172,960,173,905,175"/>
-<area shape="rect" id="Node000013" href="$Response_8c.html#a5abde17f661c4455a491b38624ecbd09" title=" " alt="" coords="1009,211,1150,238"/>
-<area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="898,184,996,206,991,208,899,190"/>
-<area shape="rect" id="Node000014" href="$Response_8c.html#aebd94be007e57e77989f786989061735" title=" " alt="" coords="1001,263,1158,290"/>
-<area shape="poly" id="edge13_Node000005_Node000014" title=" " alt="" coords="852,184,909,216,978,247,1002,257,997,258,976,252,907,220,853,189"/>
-<area shape="rect" id="Node000007" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="1554,160,1688,188"/>
-<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1420,171,1541,173,1536,175,1421,176"/>
-<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1768,160,1887,188"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1688,171,1755,173,1750,174,1689,176"/>
-<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="1230,5,1474,33"/>
-<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1156,17,1217,18,1212,20,1157,22"/>
-<area shape="rect" id="Node000015" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1271,372,1433,400"/>
-<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1155,288,1183,301,1199,314,1208,327,1217,340,1231,352,1260,367,1254,367,1229,356,1213,343,1204,330,1195,317,1181,305,1155,294"/>
-<area shape="poly" id="edge16_Node000016_Node000006" title=" " alt="" coords="1142,314,1181,299,1222,276,1261,249,1323,200,1327,197,1265,253,1225,280,1183,304,1144,319"/>
-<area shape="rect" id="Node000017" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1263,315,1441,342"/>
-<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1142,326,1250,328,1245,329,1144,331"/>
-<area shape="rect" id="Node000019" href="$group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="756,473,900,501"/>
-<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="679,500,744,495,739,497,681,505"/>
-<area shape="rect" id="Node000020" href="$CurlApiCallbacks_8c.html#a8d86138c22bd10190ec014f2730c9446" title=" " alt="" coords="731,354,925,399"/>
-<area shape="poly" id="edge20_Node000018_Node000020" title=" " alt="" coords="605,496,774,405,770,408,608,500"/>
-<area shape="rect" id="Node000022" href="$CurlApiCallbacks_8c.html#a8d62bf6addd66eb42d60e393bd83f059" title=" " alt="" coords="782,577,874,605"/>
-<area shape="poly" id="edge23_Node000018_Node000022" title=" " alt="" coords="627,524,680,542,728,562,770,576,765,577,726,567,678,547,628,530"/>
-<area shape="rect" id="Node000027" href="$CurlApiCallbacks_8c.html#a553e06924d20397f3f9a6a3a1e8acec0" title=" " alt="" coords="727,525,929,553"/>
-<area shape="poly" id="edge28_Node000018_Node000027" title=" " alt="" coords="679,521,714,526,709,527,680,526"/>
-<area shape="poly" id="edge29_Node000018_Node000028" title=" " alt="" coords="652,524,681,543,694,558,701,575,706,607,710,637,717,652,729,666,754,684,749,683,726,671,712,655,705,639,700,607,696,576,690,561,678,546,652,530"/>
-<area shape="rect" id="Node000029" href="$group__PublicMemberFunctions.html#gabc9cba91eff17dd6b7ddc04204e294ee" title="Signs a request by appending SigV4 headers." alt="" coords="751,629,905,657"/>
-<area shape="poly" id="edge30_Node000018_Node000029" title=" " alt="" coords="646,524,681,542,698,561,706,580,713,598,729,614,740,623,734,622,726,619,709,601,701,582,693,564,678,547,646,530"/>
-<area shape="poly" id="edge21_Node000020_Node000016" title=" " alt="" coords="924,356,1003,342,998,344,926,361"/>
-<area shape="rect" id="Node000021" href="$Response_8c.html#a46fd3b69d83e915ba67fd37d18d3fc0a" title=" " alt="" coords="999,367,1160,394"/>
-<area shape="poly" id="edge22_Node000020_Node000021" title=" " alt="" coords="925,375,986,378,980,380,926,381"/>
-<area shape="rect" id="Node000023" href="$Response_8c.html#a778548cc501d3cb0b9668e702f9773be" title=" " alt="" coords="1010,516,1149,544"/>
-<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="873,578,1007,547,1002,549,875,583"/>
-<area shape="rect" id="Node000024" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="1273,435,1431,462"/>
-<area shape="poly" id="edge25_Node000023_Node000024" title=" " alt="" coords="1114,513,1229,471,1261,466,1256,467,1231,476,1115,518"/>
-<area shape="rect" id="Node000025" href="$Response_8c.html#acfb13a87640fc1c4f0a38962c5afcb57" title=" " alt="" coords="1258,486,1447,531"/>
-<area shape="poly" id="edge26_Node000023_Node000025" title=" " alt="" coords="1149,522,1245,517,1239,518,1150,527"/>
-<area shape="rect" id="Node000026" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="1258,556,1447,600"/>
-<area shape="poly" id="edge27_Node000023_Node000026" title=" " alt="" coords="1149,539,1245,558,1240,559,1150,545"/>
-<area shape="rect" id="Node000030" href="$AwsV4Signer_8c.html#a62b4afef0c19c6c33697ca6c67373967" title=" " alt="" coords="977,709,1182,737"/>
-<area shape="poly" id="edge31_Node000029_Node000030" title=" " alt="" coords="886,655,929,667,1029,703,1023,703,928,672,886,660"/>
-<area shape="rect" id="Node000039" href="$AwsV4Signer_8c.html#a3242f05235395fe08e93fe928fabb69d" title=" " alt="" coords="977,645,1182,673"/>
-<area shape="poly" id="edge42_Node000029_Node000039" title=" " alt="" coords="905,645,964,651,959,652,906,651"/>
-<area shape="rect" id="Node000040" href="$group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144" title="Gets a request host string." alt="" coords="1017,593,1142,621"/>
-<area shape="poly" id="edge43_Node000029_Node000040" title=" " alt="" coords="905,630,1004,618,999,619,906,635"/>
-<area shape="poly" id="edge44_Node000029_Node000041" title=" " alt="" coords="904,628,927,614,939,602,946,589,952,562,958,534,975,503,1002,477,1032,460,1037,457,1006,481,979,506,963,535,958,563,951,591,943,605,930,619,906,633"/>
-<area shape="rect" id="Node000031" href="$AwsV4Signer_8c.html#ad218fad7261d0b0045ca697b921ba10c" title=" " alt="" coords="1254,778,1450,823"/>
-<area shape="poly" id="edge32_Node000030_Node000031" title=" " alt="" coords="1131,735,1259,773,1253,773,1131,740"/>
-<area shape="rect" id="Node000033" href="$AwsV4Signer_8c.html#a486305f06a6be62b4e9237d17a59a098" title=" " alt="" coords="1532,683,1710,710"/>
-<area shape="poly" id="edge40_Node000030_Node000033" title=" " alt="" coords="1182,721,1321,720,1474,713,1520,711,1514,711,1475,718,1321,725,1183,727"/>
-<area shape="rect" id="Node000036" href="$AwsV4Signer_8c.html#aa67eb49f569dfa8e986445f36832c5f7" title=" " alt="" coords="1547,891,1695,918"/>
-<area shape="poly" id="edge41_Node000030_Node000036" title=" " alt="" coords="1096,735,1152,784,1190,811,1231,833,1308,860,1387,879,1464,891,1534,901,1529,900,1463,896,1386,884,1306,865,1229,838,1187,815,1149,788,1094,740"/>
-<area shape="rect" id="Node000037" href="$AwsV4Signer_8c.html#a44b1d3966ce72a73bd52d4c0f40cf241" title=" " alt="" coords="1260,624,1445,652"/>
-<area shape="poly" id="edge38_Node000030_Node000037" title=" " alt="" coords="1119,706,1181,682,1229,662,1258,656,1263,655,1231,667,1183,687,1120,711"/>
-<area shape="rect" id="Node000038" href="$AwsV4Signer_8c.html#ae41b196e12580d13f81dae8c852e85d8" title=" " alt="" coords="1267,676,1437,704"/>
-<area shape="poly" id="edge39_Node000030_Node000038" title=" " alt="" coords="1182,708,1254,702,1249,702,1183,713"/>
-<area shape="rect" id="Node000032" href="$AwsV4Signer_8c.html#aa9a42c29594cb306e6ab537c1f45b1c1" title=" " alt="" coords="1522,735,1720,762"/>
-<area shape="poly" id="edge33_Node000031_Node000032" title=" " alt="" coords="1450,779,1528,766,1533,765,1451,784"/>
-<area shape="poly" id="edge34_Node000031_Node000033" title=" " alt="" coords="1432,775,1473,757,1497,739,1521,721,1536,717,1542,715,1524,725,1500,743,1476,761,1433,780"/>
-<area shape="rect" id="Node000034" href="$AwsV4Signer_8c.html#ad4614a1a0a6694f33c619c20900a48e3" title=" " alt="" coords="1558,787,1684,814"/>
-<area shape="poly" id="edge35_Node000031_Node000034" title=" " alt="" coords="1451,798,1545,800,1540,801,1451,803"/>
-<area shape="rect" id="Node000035" href="$AwsV4Signer_8c.html#a712ec4f93fdd8f80a848bf99ca6abe34" title=" " alt="" coords="1540,839,1702,866"/>
-<area shape="poly" id="edge36_Node000031_Node000035" title=" " alt="" coords="1451,817,1533,835,1528,835,1451,822"/>
-<area shape="poly" id="edge37_Node000031_Node000036" title=" " alt="" coords="1399,821,1458,849,1523,875,1549,886,1544,885,1521,880,1456,853,1398,826"/>
-<area shape="poly" id="edge45_Node000041_Node000015" title=" " alt="" coords="1150,421,1261,402,1256,404,1151,426"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,545,207,573"/>
+<area shape="rect" id="Node000002" href="$CurlApiCallbacks_8c.html#a445f2aca80a1cd3fdaa395d2fa8048ec" title=" " alt="" coords="257,417,428,445"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,543,179,500,253,455,273,449,269,452,256,460,182,505,126,547"/>
+<area shape="rect" id="Node000003" href="$CurlApiCallbacks_8c.html#a961f559e051708730e5962ba1292d763" title=" " alt="" coords="268,469,418,497"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="151,542,284,500,281,504,153,547"/>
+<area shape="rect" id="Node000030" href="$CurlApiCallbacks_8c.html#a5de89df93a74674899c68cae2b860e4f" title=" " alt="" coords="766,744,890,772"/>
+<area shape="poly" id="edge52_Node000001_Node000030" title=" " alt="" coords="176,571,296,598,432,633,580,680,728,729,759,740,754,739,727,734,579,685,430,638,295,603,176,576"/>
+<area shape="rect" id="Node000045" href="$CallbacksProvider_8c.html#abfe9a11588c84de381d9bafa195d263d" title=" " alt="" coords="255,647,431,674"/>
+<area shape="poly" id="edge51_Node000001_Node000045" title=" " alt="" coords="136,571,256,626,288,640,283,641,254,631,136,576"/>
+<area shape="rect" id="Node000004" href="$Request_8c.html#aa9fa35e4d3addad648821bd2af41fe33" title=" " alt="" coords="508,419,650,446"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="409,466,499,449,494,451,412,471"/>
+<area shape="rect" id="Node000018" href="$Request_8c.html#a36fd2f8a04c9b5d96868fb7ba2900c54" title=" " alt="" coords="1016,471,1142,498"/>
+<area shape="poly" id="edge49_Node000003_Node000018" title=" " alt="" coords="418,481,1002,482,999,487,418,486"/>
+<area shape="rect" id="Node000020" href="$CurlApiCallbacks_8c.html#a31ddca30104358dab145d9036d37664c" title=" " alt="" coords="479,545,679,573"/>
+<area shape="poly" id="edge20_Node000003_Node000020" title=" " alt="" coords="389,495,522,539,517,541,389,500"/>
+<area shape="rect" id="Node000043" href="$group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1009,315,1150,342"/>
+<area shape="poly" id="edge50_Node000003_Node000043" title=" " alt="" coords="404,466,430,454,444,442,453,430,462,417,478,405,543,375,611,352,682,336,752,325,885,316,996,320,991,322,885,322,753,331,683,341,613,357,544,380,480,409,466,421,457,433,448,446,432,459,407,471"/>
+<area shape="rect" id="Node000044" href="$group__PublicMemberFunctions.html#gaf0a1505f677d0197d1202caad5fbed29" title=" " alt="" coords="482,267,676,294"/>
+<area shape="poly" id="edge48_Node000003_Node000044" title=" " alt="" coords="412,467,429,455,443,437,450,420,452,384,455,348,463,329,477,311,494,300,490,304,481,314,467,332,461,349,458,385,455,421,447,440,433,458,415,471"/>
+<area shape="rect" id="Node000005" href="$Response_8c.html#a535017328c891b65717523a0d400cf29" title=" " alt="" coords="752,161,904,189"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="592,416,800,202,805,199,596,420"/>
+<area shape="poly" id="edge17_Node000004_Node000018" title=" " alt="" coords="650,435,929,462,1003,473,998,474,928,467,650,441"/>
+<area shape="rect" id="Node000006" href="$Response_8c.html#ac5a157a934cb29139ae9f4e2a2eddc9d" title=" " alt="" coords="1284,281,1420,309"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="851,187,907,220,978,250,1053,269,1130,281,1271,294,1265,295,1130,286,1052,274,976,255,905,225,851,192"/>
+<area shape="rect" id="Node000009" href="$Response_8c.html#a84e560b7c9ca16f15850cf4f8c4f6c25" title=" " alt="" coords="1003,109,1156,137"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="898,158,996,140,991,142,900,163"/>
+<area shape="rect" id="Node000011" href="$Response_8c.html#a0d30c0d62aee74d9409fb11ef6625508" title=" " alt="" coords="1010,161,1148,189"/>
+<area shape="poly" id="edge10_Node000005_Node000011" title=" " alt="" coords="904,173,997,174,992,176,905,178"/>
+<area shape="rect" id="Node000012" href="$Response_8c.html#a08b725da7af361ca8949ad90f0ef57ed" title=" " alt="" coords="978,213,1181,241"/>
+<area shape="poly" id="edge11_Node000005_Node000012" title=" " alt="" coords="898,187,996,209,991,210,899,192"/>
+<area shape="rect" id="Node000013" href="$Response_8c.html#a5abde17f661c4455a491b38624ecbd09" title=" " alt="" coords="1009,5,1150,33"/>
+<area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="840,159,894,103,933,71,975,43,997,36,992,39,978,48,936,75,898,107,843,163"/>
+<area shape="rect" id="Node000014" href="$Response_8c.html#aebd94be007e57e77989f786989061735" title=" " alt="" coords="1001,57,1158,85"/>
+<area shape="poly" id="edge13_Node000005_Node000014" title=" " alt="" coords="851,159,907,127,976,95,1002,89,997,91,978,100,909,132,854,163"/>
+<area shape="rect" id="Node000007" href="$Response_8c.html#a3772ea3621f6312e8cc3c864f1251190" title=" " alt="" coords="1554,281,1688,309"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="1420,293,1541,295,1536,296,1421,298"/>
+<area shape="rect" id="Node000008" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1768,281,1887,309"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="1688,293,1755,295,1750,296,1689,298"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="1230,109,1474,137"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1156,121,1217,122,1212,124,1157,126"/>
+<area shape="rect" id="Node000015" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1271,187,1433,214"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1155,83,1183,96,1199,108,1209,121,1218,134,1232,146,1262,164,1295,181,1290,181,1259,169,1228,151,1214,137,1204,124,1195,112,1181,100,1155,88"/>
+<area shape="rect" id="Node000016" href="$group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="1260,5,1445,33"/>
+<area shape="poly" id="edge15_Node000014_Node000016" title=" " alt="" coords="1155,54,1263,35,1258,38,1157,59"/>
+<area shape="rect" id="Node000017" href="$group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="1266,57,1439,85"/>
+<area shape="poly" id="edge16_Node000014_Node000017" title=" " alt="" coords="1158,69,1253,70,1247,72,1159,74"/>
+<area shape="poly" id="edge18_Node000018_Node000006" title=" " alt="" coords="1142,475,1162,467,1180,456,1192,442,1199,429,1204,400,1209,369,1216,354,1228,339,1247,324,1267,316,1272,314,1250,328,1232,342,1220,357,1214,371,1209,400,1204,430,1197,445,1184,460,1165,472,1144,480"/>
+<area shape="rect" id="Node000019" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1263,352,1441,380"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="1142,472,1181,456,1195,442,1204,427,1212,411,1228,396,1251,387,1256,384,1232,400,1217,414,1208,429,1200,445,1183,460,1144,477"/>
+<area shape="rect" id="Node000021" href="$group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="756,520,900,548"/>
+<area shape="poly" id="edge21_Node000020_Node000021" title=" " alt="" coords="679,546,744,542,739,543,681,552"/>
+<area shape="rect" id="Node000022" href="$CurlApiCallbacks_8c.html#a8d86138c22bd10190ec014f2730c9446" title=" " alt="" coords="731,624,925,668"/>
+<area shape="poly" id="edge22_Node000020_Node000022" title=" " alt="" coords="628,571,680,589,728,609,748,618,742,618,726,614,678,594,628,576"/>
+<area shape="rect" id="Node000024" href="$CurlApiCallbacks_8c.html#a8d62bf6addd66eb42d60e393bd83f059" title=" " alt="" coords="782,692,874,720"/>
+<area shape="poly" id="edge25_Node000020_Node000024" title=" " alt="" coords="649,571,681,589,699,612,706,636,712,658,729,678,748,689,770,699,765,699,745,694,726,683,707,660,700,637,694,615,678,593,648,576"/>
+<area shape="rect" id="Node000029" href="$CurlApiCallbacks_8c.html#a553e06924d20397f3f9a6a3a1e8acec0" title=" " alt="" coords="727,572,929,600"/>
+<area shape="poly" id="edge30_Node000020_Node000029" title=" " alt="" coords="680,567,715,573,709,574,680,573"/>
+<area shape="poly" id="edge31_Node000020_Node000030" title=" " alt="" coords="653,571,681,589,695,607,702,626,706,661,709,696,716,713,729,729,754,747,749,746,726,733,711,716,704,697,700,662,697,627,691,610,678,593,652,576"/>
+<area shape="rect" id="Node000031" href="$group__PublicMemberFunctions.html#gabc9cba91eff17dd6b7ddc04204e294ee" title="Signs a request by appending SigV4 headers." alt="" coords="751,368,905,396"/>
+<area shape="poly" id="edge32_Node000020_Node000031" title=" " alt="" coords="599,543,792,406,797,403,602,547"/>
+<area shape="poly" id="edge23_Node000022_Node000018" title=" " alt="" coords="911,621,927,609,938,597,944,585,950,560,956,534,963,522,975,509,999,498,1004,496,978,513,967,525,961,536,955,561,949,587,942,600,930,613,913,625"/>
+<area shape="rect" id="Node000023" href="$Response_8c.html#a46fd3b69d83e915ba67fd37d18d3fc0a" title=" " alt="" coords="999,632,1160,660"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="925,643,986,646,980,646,925,648"/>
+<area shape="rect" id="Node000025" href="$Response_8c.html#a778548cc501d3cb0b9668e702f9773be" title=" " alt="" coords="1010,724,1149,752"/>
+<area shape="poly" id="edge26_Node000024_Node000025" title=" " alt="" coords="874,709,997,727,991,727,874,714"/>
+<area shape="rect" id="Node000026" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="1273,815,1431,842"/>
+<area shape="poly" id="edge27_Node000025_Node000026" title=" " alt="" coords="1109,750,1165,775,1231,801,1261,811,1255,811,1229,806,1163,780,1108,755"/>
+<area shape="rect" id="Node000027" href="$Response_8c.html#acfb13a87640fc1c4f0a38962c5afcb57" title=" " alt="" coords="1258,677,1447,722"/>
+<area shape="poly" id="edge28_Node000025_Node000027" title=" " alt="" coords="1149,725,1239,715,1245,714,1150,731"/>
+<area shape="rect" id="Node000028" href="$group__PublicMemberFunctions.html#ga0ca638859f728108fa47b2db3729907b" title="Convenience method to convert HTTP statuses to SERVICE_CALL_RESULT status." alt="" coords="1258,746,1447,791"/>
+<area shape="poly" id="edge29_Node000025_Node000028" title=" " alt="" coords="1150,743,1245,756,1239,756,1149,748"/>
+<area shape="rect" id="Node000032" href="$AwsV4Signer_8c.html#a62b4afef0c19c6c33697ca6c67373967" title=" " alt="" coords="977,523,1182,550"/>
+<area shape="poly" id="edge33_Node000031_Node000032" title=" " alt="" coords="842,394,898,450,936,481,978,507,995,517,990,517,975,512,933,485,895,453,841,399"/>
+<area shape="rect" id="Node000041" href="$AwsV4Signer_8c.html#a3242f05235395fe08e93fe928fabb69d" title=" " alt="" coords="977,419,1182,446"/>
+<area shape="poly" id="edge44_Node000031_Node000041" title=" " alt="" coords="900,394,995,415,989,415,900,399"/>
+<area shape="rect" id="Node000042" href="$group__PublicMemberFunctions.html#ga848d2d791114303aabea0c784ac5c144" title="Gets a request host string." alt="" coords="1017,367,1142,394"/>
+<area shape="poly" id="edge45_Node000031_Node000042" title=" " alt="" coords="905,379,1004,380,999,382,906,384"/>
+<area shape="poly" id="edge46_Node000031_Node000043" title=" " alt="" coords="896,365,998,345,993,347,897,370"/>
+<area shape="rect" id="Node000033" href="$AwsV4Signer_8c.html#ad218fad7261d0b0045ca697b921ba10c" title=" " alt="" coords="1254,454,1450,499"/>
+<area shape="poly" id="edge34_Node000032_Node000033" title=" " alt="" coords="1145,519,1241,501,1236,502,1146,525"/>
+<area shape="rect" id="Node000035" href="$AwsV4Signer_8c.html#a486305f06a6be62b4e9237d17a59a098" title=" " alt="" coords="1532,359,1710,386"/>
+<area shape="poly" id="edge42_Node000032_Node000035" title=" " alt="" coords="1157,520,1180,508,1196,492,1203,474,1211,456,1229,440,1269,426,1342,412,1520,386,1514,387,1343,417,1271,432,1231,444,1216,459,1208,476,1200,495,1184,512,1159,525"/>
+<area shape="rect" id="Node000038" href="$AwsV4Signer_8c.html#aa67eb49f569dfa8e986445f36832c5f7" title=" " alt="" coords="1547,567,1695,594"/>
+<area shape="poly" id="edge43_Node000032_Node000038" title=" " alt="" coords="1182,539,1475,559,1534,568,1529,568,1474,564,1182,544"/>
+<area shape="rect" id="Node000039" href="$AwsV4Signer_8c.html#a44b1d3966ce72a73bd52d4c0f40cf241" title=" " alt="" coords="1260,573,1445,601"/>
+<area shape="poly" id="edge40_Node000032_Node000039" title=" " alt="" coords="1158,548,1262,570,1256,570,1158,554"/>
+<area shape="rect" id="Node000040" href="$AwsV4Signer_8c.html#ae41b196e12580d13f81dae8c852e85d8" title=" " alt="" coords="1267,625,1437,653"/>
+<area shape="poly" id="edge41_Node000032_Node000040" title=" " alt="" coords="1105,548,1162,579,1231,610,1260,621,1255,621,1229,615,1159,584,1104,553"/>
+<area shape="rect" id="Node000034" href="$AwsV4Signer_8c.html#aa9a42c29594cb306e6ab537c1f45b1c1" title=" " alt="" coords="1522,411,1720,438"/>
+<area shape="poly" id="edge35_Node000033_Node000034" title=" " alt="" coords="1450,455,1533,441,1528,442,1451,460"/>
+<area shape="poly" id="edge36_Node000033_Node000035" title=" " alt="" coords="1431,451,1473,433,1497,415,1521,397,1537,393,1542,391,1524,401,1500,419,1476,437,1433,456"/>
+<area shape="rect" id="Node000036" href="$AwsV4Signer_8c.html#ad4614a1a0a6694f33c619c20900a48e3" title=" " alt="" coords="1558,463,1684,490"/>
+<area shape="poly" id="edge37_Node000033_Node000036" title=" " alt="" coords="1450,474,1545,476,1540,477,1451,479"/>
+<area shape="rect" id="Node000037" href="$AwsV4Signer_8c.html#a712ec4f93fdd8f80a848bf99ca6abe34" title=" " alt="" coords="1540,515,1702,542"/>
+<area shape="poly" id="edge38_Node000033_Node000037" title=" " alt="" coords="1451,493,1533,511,1528,511,1451,498"/>
+<area shape="poly" id="edge39_Node000033_Node000038" title=" " alt="" coords="1433,497,1476,516,1500,534,1524,552,1542,561,1536,561,1521,556,1497,538,1473,520,1432,502"/>
+<area shape="poly" id="edge47_Node000043_Node000015" title=" " alt="" coords="1110,312,1309,220,1304,223,1112,316"/>
 </map>

@@ -1,53 +1,59 @@
 <map id="createCurlIotCredentialProvider" name="createCurlIotCredentialProvider">
-<area shape="rect" id="Node000001" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="5,143,232,170"/>
-<area shape="rect" id="Node000002" href="$Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,80,1063,108"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,145,788,102,786,108,233,150"/>
-<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="280,164,506,208"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="231,166,267,171,262,173,233,171"/>
-<area shape="rect" id="Node000004" href="$CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="590,336,718,364"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="431,206,620,327,615,328,429,211"/>
-<area shape="rect" id="Node000009" href="$IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="554,164,754,208"/>
-<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="506,183,541,185,536,187,507,188"/>
-<area shape="rect" id="Node000005" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,336,1012,364"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="718,347,840,350,835,350,719,352"/>
-<area shape="rect" id="Node000006" href="$Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,388,1028,416"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="719,359,843,385,837,385,718,364"/>
-<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,440,1055,468"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="679,362,734,394,803,425,832,436,827,435,801,430,732,398,677,367"/>
-<area shape="rect" id="Node000008" href="$CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,284,1032,312"/>
-<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="718,335,837,316,842,315,719,341"/>
-<area shape="poly" id="edge9_Node000009_Node000002" title=" " alt="" coords="699,161,748,138,801,118,836,111,831,113,803,123,750,143,701,165"/>
-<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="1111,299,1296,326"/>
-<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="755,202,901,232,1063,270,1143,294,1138,294,1062,275,900,238,755,208"/>
-<area shape="rect" id="Node000012" href="$IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,132,999,160"/>
-<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="754,169,853,157,848,158,755,174"/>
-<area shape="rect" id="Node000013" href="$IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1146,132,1261,160"/>
-<area shape="poly" id="edge28_Node000009_Node000013" title=" " alt="" coords="755,184,900,180,1062,169,1133,160,1128,161,1063,174,901,185,755,189"/>
-<area shape="rect" id="Node000011" href="$group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1793,313,1941,341"/>
-<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="1296,319,1532,335,1631,338,1730,335,1780,335,1775,335,1730,340,1631,343,1532,340,1296,324"/>
-<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="999,143,1133,145,1128,146,1000,148"/>
-<area shape="rect" id="Node000014" href="$group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1344,107,1484,134"/>
-<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1261,136,1331,130,1326,131,1262,142"/>
-<area shape="rect" id="Node000015" href="$group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1568,55,1694,82"/>
-<area shape="poly" id="edge19_Node000013_Node000015" title=" " alt="" coords="1236,129,1286,110,1343,93,1453,75,1556,70,1550,71,1453,81,1345,98,1287,115,1237,134"/>
-<area shape="rect" id="Node000017" href="$group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1560,107,1702,134"/>
-<area shape="poly" id="edge27_Node000013_Node000017" title=" " alt="" coords="1261,146,1365,148,1484,143,1548,137,1543,138,1485,148,1365,153,1262,151"/>
-<area shape="rect" id="Node000019" href="$IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1346,211,1483,238"/>
-<area shape="poly" id="edge20_Node000013_Node000019" title=" " alt="" coords="1243,158,1363,205,1358,205,1243,163"/>
-<area shape="rect" id="Node000023" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1354,5,1474,33"/>
-<area shape="poly" id="edge26_Node000013_Node000023" title=" " alt="" coords="1222,129,1275,91,1343,49,1363,41,1368,39,1345,53,1278,96,1225,134"/>
-<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="1475,103,1558,86,1553,87,1476,109"/>
-<area shape="poly" id="edge17_Node000014_Node000017" title=" " alt="" coords="1484,118,1547,120,1542,121,1485,123"/>
-<area shape="rect" id="Node000016" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1778,55,1956,82"/>
-<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="1694,66,1765,68,1759,69,1694,71"/>
-<area shape="rect" id="Node000018" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1786,107,1948,134"/>
-<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="1702,118,1773,120,1768,121,1703,123"/>
-<area shape="poly" id="edge25_Node000019_Node000011" title=" " alt="" coords="1432,236,1476,270,1504,286,1533,299,1595,316,1659,325,1722,329,1780,332,1775,332,1721,335,1659,330,1594,321,1531,304,1501,291,1473,274,1431,242"/>
-<area shape="rect" id="Node000020" href="$group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1559,159,1703,186"/>
-<area shape="poly" id="edge21_Node000019_Node000020" title=" " alt="" coords="1475,207,1553,191,1558,190,1476,213"/>
-<area shape="rect" id="Node000021" href="$group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1532,211,1730,238"/>
-<area shape="poly" id="edge22_Node000019_Node000021" title=" " alt="" coords="1483,222,1519,224,1514,225,1483,227"/>
-<area shape="rect" id="Node000022" href="$group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1549,263,1713,290"/>
-<area shape="poly" id="edge23_Node000019_Node000022" title=" " alt="" coords="1475,236,1558,259,1553,258,1475,242"/>
-<area shape="poly" id="edge24_Node000022_Node000011" title=" " alt="" coords="1699,288,1787,310,1782,309,1698,294"/>
+<area shape="rect" id="Node000001" title="Creates an IoT based AWS credential provider object using libCurl." alt="" coords="5,123,232,151"/>
+<area shape="rect" id="Node000002" href="$Util_8c.html#a479029902f6c9e304dc9432451ac7312" title=" " alt="" coords="802,62,1063,90"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,126,788,84,786,89,233,131"/>
+<area shape="rect" id="Node000003" href="$group__PublicMemberFunctions.html#ga614ff0bb778c3c1fb27e66d4429327fa" title="Creates an IoT based AWS credential provider object with time function which is based on libCurl." alt="" coords="280,144,506,189"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="231,147,267,151,262,154,233,152"/>
+<area shape="rect" id="Node000004" href="$CurlCall_8c.html#ab70b26a9640d5350ce72429cfe799b54" title=" " alt="" coords="590,342,718,370"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="426,187,624,332,619,333,425,192"/>
+<area shape="rect" id="Node000012" href="$IotCredentialProvider_8c.html#aa723d7931db2d162faeafea647dec5a6" title=" " alt="" coords="554,144,754,189"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="506,164,541,166,536,167,507,169"/>
+<area shape="rect" id="Node000005" href="$CurlCall_8c.html#a2d3ad015231b4c7cbd36007e36c42c10" title=" " alt="" coords="853,317,1012,344"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="718,347,841,338,835,339,719,353"/>
+<area shape="rect" id="Node000006" href="$Util_8c.html#a94b854e99ce8a65db46338c9dd12c5d1" title=" " alt="" coords="837,369,1028,396"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="718,359,825,372,820,372,718,364"/>
+<area shape="rect" id="Node000007" href="$group__PublicMemberFunctions.html#ga32ae8a6f5f3ec7fae0d7840e74203053" title="Checks whether the request URL requires a secure connection." alt="" coords="810,421,1055,448"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="692,367,803,405,841,417,835,417,802,410,692,373"/>
+<area shape="rect" id="Node000008" href="$CurlCall_8c.html#a1db195f5707ab69a3c691677d8b89847" title=" " alt="" coords="850,473,1015,500"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="672,367,728,413,764,437,803,457,837,471,832,471,801,462,762,441,725,417,670,372"/>
+<area shape="rect" id="Node000011" href="$CurlCall_8c.html#a254799a28ddab568cda7b34c83abfb3f" title=" " alt="" coords="833,265,1032,292"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="692,339,802,302,841,295,836,297,803,308,694,344"/>
+<area shape="rect" id="Node000009" href="$group__PublicMemberFunctions.html#ga201ade8076449867866d50ac93f90814" title="Checks whether a header line delivered to a curl header callback is the status line of the final (non..." alt="" coords="1111,446,1296,474"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1016,476,1093,470,1098,470,1016,481"/>
+<area shape="rect" id="Node000010" href="$group__PublicMemberFunctions.html#ga38566f2b62b01b1ddf7dc6a694a789a1" title="Logs the negotiated TLS parameters (protocol version, key exchange group, cipher) of the connection b..." alt="" coords="1117,498,1290,526"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1016,491,1104,502,1099,502,1016,497"/>
+<area shape="poly" id="edge12_Node000012_Node000002" title=" " alt="" coords="707,141,801,105,854,93,849,95,803,110,709,146"/>
+<area shape="rect" id="Node000013" href="$group__PublicMemberFunctions.html#ga30de0853f7b9ceadd1971a45a3d0d12d" title="Frees an IoT based Aws credential provider object." alt="" coords="1111,291,1296,319"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="746,187,803,200,934,223,991,233,1063,250,1157,285,1152,285,1062,256,990,238,933,228,802,205,746,192"/>
+<area shape="rect" id="Node000015" href="$IotCredentialProvider_8c.html#a1fc8c2f583060ffb94d647bd1116a7df" title=" " alt="" coords="866,163,999,191"/>
+<area shape="poly" id="edge15_Node000012_Node000015" title=" " alt="" coords="754,168,853,173,847,175,755,173"/>
+<area shape="rect" id="Node000016" href="$IotCredentialProvider_8c.html#aa0846e897b84d5ba30eae8d93938f58f" title=" " alt="" coords="1146,113,1261,140"/>
+<area shape="poly" id="edge31_Node000012_Node000016" title=" " alt="" coords="754,153,802,149,1132,129,1127,131,803,154,756,159"/>
+<area shape="rect" id="Node000014" href="$group__PublicMemberFunctions.html#ga3c6cf4b6ce6b8188234420b5e83e4b60" title="Frees an Aws credentials object." alt="" coords="1793,293,1941,320"/>
+<area shape="poly" id="edge14_Node000013_Node000014" title=" " alt="" coords="1296,308,1495,315,1730,314,1780,314,1775,315,1730,320,1495,321,1296,313"/>
+<area shape="poly" id="edge16_Node000015_Node000016" title=" " alt="" coords="999,162,1133,139,1128,141,1000,167"/>
+<area shape="rect" id="Node000017" href="$group__PublicMemberFunctions.html#ga7603d4fd331e691b00fe65a6fda8ea98" title="Creates a Request Info object." alt="" coords="1344,87,1484,115"/>
+<area shape="poly" id="edge17_Node000016_Node000017" title=" " alt="" coords="1261,117,1331,111,1326,112,1262,122"/>
+<area shape="rect" id="Node000018" href="$group__PublicMemberFunctions.html#ga6dd7dc026ade725d77dc81b87d6315f5" title="Frees a Request Info object." alt="" coords="1568,9,1694,36"/>
+<area shape="poly" id="edge22_Node000016_Node000018" title=" " alt="" coords="1216,110,1268,64,1304,39,1343,21,1397,9,1452,3,1505,4,1555,10,1550,10,1505,9,1452,9,1397,14,1345,26,1306,44,1271,68,1219,115"/>
+<area shape="rect" id="Node000020" href="$group__PublicMemberFunctions.html#ga6a74472309dd33aac2f06fcd6ae60c78" title="Sets a header in the request info." alt="" coords="1560,86,1702,114"/>
+<area shape="poly" id="edge30_Node000016_Node000020" title=" " alt="" coords="1261,127,1365,129,1484,124,1552,116,1547,118,1485,129,1365,134,1262,132"/>
+<area shape="rect" id="Node000022" href="$IotCredentialProvider_8c.html#afb64cf9fde7be4db855766ba2854a26b" title=" " alt="" coords="1346,190,1483,218"/>
+<area shape="poly" id="edge23_Node000016_Node000022" title=" " alt="" coords="1244,138,1362,184,1357,184,1243,143"/>
+<area shape="rect" id="Node000026" href="$group__PublicMemberFunctions.html#ga990bf7f36204bd92eb9137f53c2d4118" title="Releases the CallInfo allocations." alt="" coords="1354,35,1474,63"/>
+<area shape="poly" id="edge29_Node000016_Node000026" title=" " alt="" coords="1242,109,1357,70,1362,68,1244,115"/>
+<area shape="poly" id="edge18_Node000017_Node000018" title=" " alt="" coords="1454,84,1573,43,1578,41,1456,89"/>
+<area shape="poly" id="edge20_Node000017_Node000020" title=" " alt="" coords="1484,98,1547,100,1542,101,1485,103"/>
+<area shape="rect" id="Node000019" href="$group__PublicMemberFunctions.html#ga78fbbf4618d7ecb4e883ff1cc31b9a7f" title="Removes and deletes all headers." alt="" coords="1778,9,1956,36"/>
+<area shape="poly" id="edge19_Node000018_Node000019" title=" " alt="" coords="1694,20,1765,22,1759,23,1695,25"/>
+<area shape="rect" id="Node000021" href="$group__PublicMemberFunctions.html#ga3bcd06b33fcbc9619f81e3920fca97a2" title="Creates a request header." alt="" coords="1786,86,1948,114"/>
+<area shape="poly" id="edge21_Node000020_Node000021" title=" " alt="" coords="1702,97,1773,99,1768,100,1703,102"/>
+<area shape="poly" id="edge28_Node000022_Node000014" title=" " alt="" coords="1432,216,1476,249,1504,266,1533,279,1595,295,1659,304,1722,309,1780,311,1775,312,1721,314,1659,310,1594,300,1531,284,1501,270,1473,254,1431,221"/>
+<area shape="rect" id="Node000023" href="$group__PublicMemberFunctions.html#gae76a515dde6f743c03bbf77bf77a2979" title="Compares JSON strings taking into account the type." alt="" coords="1559,190,1703,218"/>
+<area shape="poly" id="edge24_Node000022_Node000023" title=" " alt="" coords="1483,201,1547,203,1541,204,1484,206"/>
+<area shape="rect" id="Node000024" href="$group__PublicMemberFunctions.html#gadd4141a2d6a95d3e4191489a69f9f433" title="Converts the timestamp string to time." alt="" coords="1532,242,1730,270"/>
+<area shape="poly" id="edge25_Node000022_Node000024" title=" " alt="" coords="1475,216,1558,238,1553,238,1475,221"/>
+<area shape="rect" id="Node000025" href="$group__PublicMemberFunctions.html#ga91f39f496f456f5cfd1c68924edb3c29" title="Creates an AWS credentials object." alt="" coords="1549,138,1713,166"/>
+<area shape="poly" id="edge26_Node000022_Node000025" title=" " alt="" coords="1475,187,1553,170,1558,169,1476,192"/>
+<area shape="poly" id="edge27_Node000025_Node000014" title=" " alt="" coords="1702,163,1731,176,1766,199,1798,227,1847,281,1842,280,1794,230,1763,204,1728,181,1701,169"/>
 </map>

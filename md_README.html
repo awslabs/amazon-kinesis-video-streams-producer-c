@@ -121,7 +121,7 @@ Configure</h3>
 <p>By default we download all the libraries from GitHub and build them locally, so should require nothing to be installed ahead of time. If you do wish to link to existing libraries you can use the following flags to customize your build.</p>
 <h4 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
 Cross-Compilation</h4>
-<p>If you wish to cross-compile <span class="tt">CC</span> and <span class="tt">CXX</span> are respected when building the library and all its dependencies. See our <a href=".github/workflows/ci.yml">ci.yml</a> for an example of this. Every commit is cross compiled to ensure that it continues to work.</p>
+<p>If you wish to cross-compile <span class="tt">CC</span> and <span class="tt">CXX</span> are respected when building the library and all its dependencies. See our <a href=".github/workflows/ci.yml">ci.yml</a> for an example of this. Every commit is cross compiled to ensure that it continues to work. With <span class="tt">-DUSE_AWS_LC=ON</span>, cross-compile with a CMake toolchain file, such as <a href="CMake/toolchains/aarch64-linux-gnu.cmake">CMake/toolchains/aarch64-linux-gnu.cmake</a>: AWS-LC's own configure step needs the target system set, and <span class="tt">CC</span>/<span class="tt">CXX</span> alone stop it at <span class="tt">Could NOT find Threads</span>.</p>
 <h4 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
 CMake Arguments</h4>
 <p>You can pass the following options to <span class="tt">cmake ..</span>.</p>
@@ -130,6 +130,8 @@ CMake Arguments</h4>
 <li><span class="tt">-DUSE_OPENSSL</span> &ndash; Use OpenSSL as the crypto library. ON by default.</li>
 <li><span class="tt">-DUSE_MBEDTLS</span> &ndash; Use mbedTLS as the crypto library. OFF by default. Requires <span class="tt">-DUSE_OPENSSL=OFF</span>.</li>
 <li><span class="tt">-DUSE_LEGACY_MBEDTLS</span> &ndash; Deprecated. Build mbedTLS 2.28.10 and libcurl 8.15.0 instead of mbedTLS 3.6.7 and libcurl 8.17.0. OFF by default. Requires <span class="tt">-DUSE_MBEDTLS=ON</span>. See Building with legacy mbedTLS 2.x.</li>
+<li><span class="tt">-DUSE_AWS_LC</span> &ndash; Use <a href="https://github.com/aws/aws-lc">AWS-LC</a> as the crypto/TLS library. Default is OFF. See Crypto library selection.</li>
+<li><span class="tt">-DUSE_AWS_LC_FIPS</span> &ndash; Use the <a href="https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/FIPS.md">AWS-LC-FIPS</a> release line (FIPS 140-3 cryptographic module; pinned to the certified AWS-LC-FIPS 3.1.0). Default is OFF. Linux only for static builds; requires the Go toolchain. See Crypto library selection.</li>
 <li><span class="tt">-DPARALLEL_BUILD</span> &ndash; Build dependencies with multiple cores. OFF by default. Disabled on Windows.</li>
 <li><span class="tt">-DKVS_ENABLE_VERBOSE_LOGS</span> &ndash; Build with <span class="tt">ENTERS()</span> and <span class="tt">LEAVES()</span> logs enabled, which are <span class="tt">LOG_LEVEL_VERBOSE</span>. Default is OFF.</li>
 <li><span class="tt">-DBUILD_TEST=TRUE</span> &ndash; Build unit/integration tests, may be useful for confirm support for your device. <span class="tt">./tst/producer_test</span></li>
@@ -176,14 +178,27 @@ Bundled dependency versions</h3>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">mbedTLS  </td><td class="markdownTableBodyNone">2.28.10  </td><td class="markdownTableBodyNone"><span class="tt">-DUSE_MBEDTLS=ON -DUSE_LEGACY_MBEDTLS=ON</span> (deprecated)  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">libcurl  </td><td class="markdownTableBodyNone">8.17.0  </td><td class="markdownTableBodyNone">always, except with <span class="tt">-DUSE_LEGACY_MBEDTLS=ON</span>  </td></tr>
+<td class="markdownTableBodyNone">AWS-LC  </td><td class="markdownTableBodyNone">5.15.0  </td><td class="markdownTableBodyNone"><span class="tt">-DUSE_AWS_LC=ON</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">AWS-LC-FIPS  </td><td class="markdownTableBodyNone">3.1.0  </td><td class="markdownTableBodyNone"><span class="tt">-DUSE_AWS_LC_FIPS=ON</span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">libcurl  </td><td class="markdownTableBodyNone">8.17.0  </td><td class="markdownTableBodyNone">always, except with <span class="tt">-DUSE_LEGACY_MBEDTLS=ON</span> or an AWS-LC backend  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">libcurl  </td><td class="markdownTableBodyNone">8.15.0  </td><td class="markdownTableBodyNone"><span class="tt">-DUSE_LEGACY_MBEDTLS=ON</span> (deprecated)  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">libcurl  </td><td class="markdownTableBodyNone">8.23.0  </td><td class="markdownTableBodyNone"><span class="tt">-DUSE_AWS_LC=ON</span> or <span class="tt">-DUSE_AWS_LC_FIPS=ON</span>  </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">googletest  </td><td class="markdownTableBodyNone">1.12.1  </td><td class="markdownTableBodyNone"><span class="tt">-DBUILD_TEST=ON</span>  </td></tr>
 </table>
 <p>Amazon Kinesis Video Streams PIC is fetched from GitHub in both modes, unless <span class="tt">libkvspicUtils</span> is installed and visible to <span class="tt">pkg-config</span>, or <span class="tt">-DLOCAL_KVSPIC_PATH</span> is set. Its version is set in <span class="tt">CMake/Dependencies/libkvspic-CMakeLists.txt</span> and can be changed with <span class="tt">-DPIC_VERSION_OVERRIDE</span>.</p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Updating the bundled dependencies</h3>
+<p>The versions above are pinned and move with SDK releases.</p>
+<ul>
+<li><b>Bumping a pin.</b> Change the tag in the matching <span class="tt">CMake/Dependencies/lib*-CMakeLists.txt</span>, update the table above, and let CI run: the AWS-LC lanes rebuild the dependency from source and run <span class="tt">check_crypto_backend.sh</span>, the referee tests and the tests against the live service with the new version.</li>
+<li><b>Overriding a pin.</b> AWS-LC builds accept <span class="tt">-DAWS_LC_GIT_TAG=&lt;tag&gt;</span> and <span class="tt">-DCURL_GIT_TAG=&lt;tag&gt;</span> to build against a different AWS-LC or curl version than the pinned one. The SDK's CI does not build with these overrides. Do not override the tag of a <span class="tt">-DUSE_AWS_LC_FIPS=ON</span> build: it is pinned to the certified module, and another <span class="tt">AWS-LC-FIPS-*</span> tag still passes the configure check (which only looks for the AWS-LC FIPS version prefix) while leaving the validated module.</li>
+</ul>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 Dependency requirements</h3>
 <p>These apply when the SDK links against system-installed libraries instead of building them.</p>
 <ul>
@@ -193,7 +208,7 @@ Dependency requirements</h3>
 <li>With mbedTLS 2.x, <span class="tt">libcurl</span> must be <span class="tt">&lt;= 8.15.0</span>. libcurl 8.16.0 and newer require mbedTLS 3.2.0 or newer. libcurl 8.15.0 does not build against mbedTLS 2.16.x; it is tested with mbedTLS 2.28.10.</li>
 </ul>
 <dl class="section note"><dt>Note</dt><dd>mbedTLS 2.x must not be built with <span class="tt">MBEDTLS_DEPRECATED_REMOVED</span>. The SDK calls <span class="tt">mbedtls_sha256()</span>, which mbedTLS 2.x marks as deprecated.</dd></dl>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 Building with dependencies off</h3>
 <p>Install the dependencies with your package manager.</p>
 <p>On Ubuntu: <span class="tt">sudo apt-get install pkg-config libssl-dev libcurl4-openssl-dev</span></p>
@@ -207,7 +222,7 @@ Building with dependencies off</h3>
 <dd>
 <span class="tt">brew install mbedtls</span> currently installs mbedTLS 4.x, which the SDK does not support. mbedTLS 4 moved the hashing APIs the SDK uses into TF-PSA-Crypto.</dd></dl>
 <dl class="section remark"><dt>Remarks</dt><dd>If you are unsure, let the SDK build the dependencies using <span class="tt">-DBUILD_DEPENDENCIES=ON</span>.</dd></dl>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Building with your own crypto library</h3>
 <p>To use a pre-installed OpenSSL or mbedTLS but still have the SDK build libcurl against it, keep <span class="tt">-DBUILD_DEPENDENCIES=ON</span> and add <span class="tt">-DLOCAL_CRYPTO_BUILD=ON</span>.</p>
 <p>OpenSSL 3.x on macOS: </p><div class="fragment"><div class="line">brew install openssl@3</div>
@@ -218,13 +233,13 @@ Building with your own crypto library</h3>
 </div><!-- fragment --><dl class="section remark"><dt>Remarks</dt><dd>The SDK passes the mbedTLS it found to the bundled libcurl, so both link the same copy even if another mbedTLS (for example from Homebrew) is installed. To confirm, check that <span class="tt">libcurl</span> and <span class="tt">libcproducer</span> list the same mbedTLS with <span class="tt">ldd</span> (Linux) or <span class="tt">otool -L</span> (macOS).</dd></dl>
 <dl class="section attention"><dt>Attention</dt><dd>The bundled libcurl 8.17.0 requires mbedTLS 3.2.0 or newer. With an older mbedTLS, the build stops at libcurl's configure step with <span class="tt">mbedTLS v3.2.0 or newer is required.</span> Use <span class="tt">-DBUILD_DEPENDENCIES=OFF</span> with your own libcurl if you need to stay on mbedTLS 2.x, or see Building with legacy mbedTLS 2.x.</dd></dl>
 <dl class="section note"><dt>Note</dt><dd><span class="tt">-DLOCAL_CRYPTO_BUILD</span> replaces <span class="tt">-DLOCAL_OPENSSL_BUILD</span>. The old name still works and prints a deprecation warning.</dd></dl>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Building with legacy mbedTLS 2.x</h3>
 <p>If you cannot move to mbedTLS 3.x yet, <span class="tt">-DUSE_LEGACY_MBEDTLS=ON</span> builds mbedTLS 2.28.10 with libcurl 8.15.0, the last libcurl release that supports mbedTLS 2.x.</p>
 <div class="fragment"><div class="line">cmake .. -DUSE_OPENSSL=OFF -DUSE_MBEDTLS=ON -DUSE_LEGACY_MBEDTLS=ON</div>
 </div><!-- fragment --><dl class="section warning"><dt>Warning</dt><dd>This option is deprecated and will be removed in a future release. mbedTLS 2.28 is end-of-life and no longer receives security fixes, and libcurl 8.15.0 does not receive the fixes in later libcurl releases. Use it only as a migration aid.</dd></dl>
 <dl class="section attention"><dt>Attention</dt><dd>Delete the <span class="tt">open-source</span> folder when switching this option on or off. The SDK reuses dependencies already built in <span class="tt">open-source</span> and does not rebuild them when their version changes.</dd></dl>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Run samples</h3>
 <p>To run the samples:</p>
 <div class="fragment"><div class="line">export AWS_SECRET_ACCESS_KEY=&lt;YourAWSSecretAccessKey&gt;</div>
@@ -256,7 +271,7 @@ Run samples</h3>
 <p>Note: The resulting sample video is the same.</p>
 <p>For audio only, run <span class="tt">./kvsAudioOnlyStreamingSample &lt;stream-name&gt; &lt;streaming_duration&gt; &lt;sample_location&gt; &lt;audio-codec&gt;</span>.</p>
 <p>This will stream the audio files from the <span class="tt">samples/aacSampleFrames</span> or <span class="tt">samples/alawSampleFrames</span> (as per the choice of audio codec in the last argument) respectively.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 Running with IoT credential provider</h3>
 <p>To run the samples with IoT credential provider:</p>
 <ol type="1">
@@ -265,14 +280,14 @@ Running with IoT credential provider</h3>
 <li>Build the changes: <span class="tt">make</span></li>
 <li>Run the sample using the instructions in previous section.</li>
 </ol>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 Fragment metadata</h3>
 <p><span class="tt">./kvsVideoOnlyRealtimeStreamingSample</span> is the only sample that has the <a href="https://docs.aws.amazon.com/kinesisvideostreams/latest/dg/how-meta.html">fragment metadata</a> implemented out of the box.</p>
 <p>In addition to the required arguments above, this sample has an additional argument: </p><div class="fragment"><div class="line">./kvsVideoOnlyRealtimeStreamingSample &lt;stream-name&gt; &lt;video-codec&gt; &lt;streaming-duration-in-seconds&gt; &lt;sample-location&gt; &lt;num-metadata&gt;</div>
 </div><!-- fragment --><p><span class="tt">num-metadata</span> &ndash; the number of sample fragment metadata key-value pairs that are added to each fragment. Min: 0, Max: 10. Default: 10.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
-Setting log levels</h3>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+Setting log levels</h3>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 Setup logging:</h3>
 <p>Set up the desired log level. The log levels and corresponding values currently available are:</p><ol type="1">
 <li><span class="tt">LOG_LEVEL_VERBOSE</span> -&mdash; 1</li>
@@ -287,21 +302,49 @@ Setup logging:</h3>
 <p>To set a log level, you can set it using the deviceInfo structure. </p><div class="fragment"><div class="line">pDeviceInfo-&gt;clientInfo.loggerLogLevel = LOG_LEVEL_DEBUG;</div>
 </div><!-- fragment --><p>The samples set the loggerLogLevel based on the log level environment variable. If not set, it falls back to <span class="tt">LOG_LEVEL_DEBUG</span>. </p><div class="fragment"><div class="line">export AWS_KVS_LOG_LEVEL=1</div>
 </div><!-- fragment --><p>The SDK also tracks entry and exit of functions which increases the verbosity of the logs. This will be useful when you want to track the transitions within the codebase. To enable this feature, set the log level to LOG_LEVEL_VERBOSE and compile the code with <span class="tt">-DKVS_ENABLE_VERBOSE_LOGS=ON</span>. Note: This log level is extremely VERBOSE and could flood the files if using file based logging strategy.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
 Run unit tests</h3>
 <p>Since these tests exercise networking you need to have AWS credentials specified, specifically you need to:</p>
 <div class="fragment"><div class="line">export AWS_SECRET_ACCESS_KEY=&lt;YourAWSSecretAccessKey&gt;</div>
 <div class="line">export AWS_ACCESS_KEY_ID=&lt;YourAWSAccessKey&gt;</div>
 </div><!-- fragment --><p>Now you can execute the unit tests from the <span class="tt">build</span> directory as follows: <span class="tt">./tst/producer_test</span></p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+Crypto library selection and post-quantum TLS</h3>
+<p>The SDK can be built against one of three crypto/TLS libraries, selected at build time (exactly one may be enabled):</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Option  </th><th class="markdownTableHeadNone">Library  </th><th class="markdownTableHeadNone">Notes  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">-DUSE_OPENSSL=ON</span> (default)  </td><td class="markdownTableBodyNone">OpenSSL 1.1.1  </td><td class="markdownTableBodyNone">Built from source by default  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">-DUSE_MBEDTLS=ON</span>  </td><td class="markdownTableBodyNone">mbedTLS  </td><td class="markdownTableBodyNone"></td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">-DUSE_AWS_LC=ON</span>  </td><td class="markdownTableBodyNone"><a href="https://github.com/aws/aws-lc">AWS-LC</a>  </td><td class="markdownTableBodyNone">Post-quantum TLS key exchange  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">-DUSE_AWS_LC_FIPS=ON</span>  </td><td class="markdownTableBodyNone"><a href="https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/FIPS.md">AWS-LC-FIPS 3.1.0</a>  </td><td class="markdownTableBodyNone">FIPS 140-3 validated module (certificates #5314 static, #5298 dynamic) + post-quantum TLS key exchange; the offered group list has no plain X25519 (see below). Linux only for static builds; requires Go  </td></tr>
+</table>
+<p>To build with AWS-LC (note <span class="tt">-DUSE_OPENSSL=OFF</span> is required since OpenSSL is the default):</p>
+<div class="fragment"><div class="line">cmake .. -DUSE_OPENSSL=OFF -DUSE_AWS_LC=ON</div>
+<div class="line">make</div>
+</div><!-- fragment --><p>AWS-LC exposes the same API surface as OpenSSL 1.1.1, so no application changes are needed. When built with AWS-LC:</p>
+<ul>
+<li>TLS 1.3 connections offer hybrid post-quantum key exchange (<span class="tt">X25519MLKEM768</span>, NIST FIPS 203 ML-KEM) first, with classical groups as fallback. The negotiated key exchange group is logged at <span class="tt">LOG_LEVEL_VERBOSE</span> (see Setting log levels) once per request, when the final (non-1xx) response status line arrives, so an interim <span class="tt">100 Continue</span> does not add a line. Each SDK request uses its own curl handle and TLS connection, so this is one line per connection: <span class="tt">TLS negotiated: version=... keyExchange=... cipher=...</span>.</li>
+<li>Post-quantum key exchange is negotiated automatically when the service endpoint also supports it; otherwise the connection falls back to classical key exchange with no error.</li>
+<li>The offered group list is <span class="tt">X25519MLKEM768:SecP256r1MLKEM768:X25519:P-256:P-384</span>. With <span class="tt">-DUSE_AWS_LC_FIPS=ON</span> it is <span class="tt">X25519MLKEM768:SecP256r1MLKEM768:P-256:P-384</span>: plain X25519 is left out because it is not an approved key-agreement algorithm under NIST SP 800-56A, so the classical fallback of a FIPS build is P-256 (which every TLS 1.3 endpoint supports), then P-384.</li>
+<li>libcurl is built at a newer version (8.x) than with the other backends, since AWS-LC support requires curl &gt;= 7.87.0.</li>
+</ul>
+<p>On Windows, with OpenSSL or AWS-LC, libcurl uses Schannel (the OS TLS stack); the selected library is then only used for request signing, and TLS capabilities (including post-quantum key exchange) are determined by the OS. With <span class="tt">-DUSE_MBEDTLS=ON</span>, libcurl is built against mbedTLS on Windows too.</p>
+<p><b>Cryptographic module selection and compliance.</b> Selection of the cryptographic library, the operational environment it runs in, approved-mode operation, and any FIPS 140-3 or post-quantum compliance obligations that apply to your deployment are the responsibility of the customer under the AWS shared responsibility model. AWS does not certify or validate customer-built configurations. <span class="tt">-DUSE_AWS_LC_FIPS=ON</span> (Linux only for static builds; requires Go) builds the AWS-LC-FIPS 3.1.0 module, which holds FIPS 140-3 certificates <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5314">#5314</a> (static library) and <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5298">#5298</a> (dynamic library); their security policies list the tested operational environments and the approved services. Building the SDK with this option is not by itself a compliance claim: the module keeps non-approved algorithms callable, and the SDK does not consult the module's service indicator. Consult the <a href="https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/FIPS.md">AWS-LC FIPS documentation</a> for the validation status of the pinned release before relying on it.</p>
+<p>The FIPS and non-FIPS AWS-LC lines install identical headers and library names, and the dependency build is skipped when the install prefix already holds a <span class="tt">libssl</span>. Use one source tree per crypto backend, or delete the <span class="tt">open-source</span> directory before switching between AWS-LC lines. A <span class="tt">-DUSE_AWS_LC_FIPS=ON</span> configure over a prefix holding a non-FIPS AWS-LC (or the reverse) fails at configure time, and a FIPS-configured SDK refuses to initialise or open a TLS connection when the linked AWS-LC reports <span class="tt">FIPS_mode() == 0</span> (<span class="tt"><a class="el" href="group__NewCommonBaseStatusCode.html#ga907fb701ab2c94fc265b7bf20b6e1374">STATUS_CRYPTO_FIPS_MODE_MISMATCH</a></span>).</p>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 Offline mode</h3>
 <p>The samples run in near real time mode by default. In order to set up offline mode, the following APIs can be used in the samples instead of the realtime variant:</p>
 <p>For video only: <span class="tt"><a class="el" href="group__PublicMemberFunctions.html#ga6e083dfc57516c4efaa9951df09c6848">createOfflineVideoStreamInfoProviderWithCodecs()</a></span> For video and audio: <span class="tt"><a class="el" href="group__PublicMemberFunctions.html#ga70f651dfddea8ff8e60c89571204be15">createOfflineAudioVideoStreamInfoProviderWithCodecs()</a></span></p>
 <p>The 2 APIs are available in <a href="https://github.com/awslabs/amazon-kinesis-video-streams-producer-c/blob/412aab82c99a72f9dbde975f5fea81ffdc844ae5/src/include/com/amazonaws/kinesis/video/cproducer/Include.h">this</a> header file.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 KVS Endpoints and DNS resolution</h3>
 <p>The default endpoints and DNS resolution chain is implemented by the SDK. It sequentially checks each place where you can set the configuration for these parameters, and then selects the first one you set. The predefined sequence is as follows:</p>
-<h4 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+<h4 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 Endpoint Configuration</h4>
 <ol type="1">
 <li>The <span class="tt">controlPlaneUrl</span> parameter for <span class="tt"><a class="el" href="group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83">createAbstractDefaultCallbacksProvider</a></span>.</li>
@@ -313,16 +356,16 @@ Endpoint Configuration</h4>
 <li>Otherwise, the legacy endpoint will be constructed.</li>
 </ol>
 <p>With 2, 3, and 4, the endpoint will be constructed based on the region provided to <span class="tt"><a class="el" href="group__PublicMemberFunctions.html#ga6c195173d4fd6f942260e2b81c0d4e83">createAbstractDefaultCallbacksProvider</a></span>.</p>
-<h4 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h4 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 DNS filtering</h4>
 <ol type="1">
 <li>DNS resolution CMake parameters: (<span class="tt">-DAWS_KVS_IPV4_ONLY=TRUE</span>, <span class="tt">-DAWS_KVS_IPV6_ONLY=TRUE</span>, <span class="tt">-DAWS_KVS_IPV4_AND_IPV6_ONLY=TRUE</span>)</li>
 <li>Environment variables (<span class="tt">export AWS_KVS_USE_IPV4=TRUE</span>, <span class="tt">export AWS_KVS_USE_IPV6=TRUE</span>)</li>
 <li>Otherwise, no filtering will take place. Both IPv4 and IPv6 IP addresses, if returned by DNS, may be used.</li>
 </ol>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
 DEBUG</h2>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 Debug Build Issues</h3>
 <ul>
 <li>When building OpenSSL during <span class="tt">cmake ..</span>, if you encounter an architecture error such as <span class="tt">ld: symbol(s) not found for architecture i386</span>, building with a local OpenSSL build may help. First install OpenSSL (for Mac: <span class="tt">brew install openssl@3</span>). Next set <span class="tt">export PKG_CONFIG_PATH="&lt;YOUR-PATH&gt;/openssl@3/lib/pkgconfig"</span> (on Mac, <span class="tt">brew --prefix openssl@3</span> prints the path). Now set the following flag to ON when building: <span class="tt">cmake .. -DLOCAL_CRYPTO_BUILD=ON</span>. If there are still errors regarding locating the local OpenSSL library:<ul>
@@ -332,14 +375,14 @@ Debug Build Issues</h3>
 </ul>
 </li>
 </ul>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
 Debug Media</h3>
 <p>You can do <span class="tt">export KVS_DEBUG_DUMP_DATA_FILE_DIR=/path/to/directory</span> before streaming (the directory must exist). Producer will then dump MKV files into that path. The file is exactly what KVS will receive. You can use open source tools like <a href="https://mkvtoolnix.download/">MKVToolNIX</a> to check that everything looks correct. You can also try to play the MKV file in compatible players.</p>
 <p>To check the frame timestamps submitted to the SDK, enable VERBOSE log level. The PIC library will log the timestamps of each frame submitted.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
 Local Development with Dependency Overrides</h2>
 <p>When developing changes across the SDK stack (C Producer → PIC), you can point the build to a local PIC checkout instead of fetching from GitHub. This avoids the git-fetch cycle and lets you test PIC changes immediately.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md26"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
 CMake Variable</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -347,36 +390,36 @@ CMake Variable</h3>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">LOCAL_KVSPIC_PATH</span>  </td><td class="markdownTableBodyNone">Path to a local <a href="https://github.com/awslabs/amazon-kinesis-video-streams-pic">KVS PIC</a> checkout  </td></tr>
 </table>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md27"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
 Usage</h3>
 <div class="fragment"><div class="line"># Build C Producer using local PIC</div>
 <div class="line">mkdir -p build &amp;&amp; cd build</div>
 <div class="line">cmake .. -DLOCAL_KVSPIC_PATH=/path/to/amazon-kinesis-video-streams-pic</div>
 <div class="line">make</div>
 </div><!-- fragment --><p>When <span class="tt">LOCAL_KVSPIC_PATH</span> is set, the build uses <span class="tt">add_subdirectory</span> to include PIC directly from your local path instead of fetching it from GitHub or using a system-installed version. Changes in PIC source files are picked up on the next <span class="tt">make</span> without re-running <span class="tt">cmake</span>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
 Development</h2>
 <p>The repository is using <span class="tt">develop</span> branch as the aggregation and all of the feature development is done in appropriate feature branches. The PRs (Pull Requests) are cut on a feature branch and once approved with all the checks passed they can be merged by a click of a button on the PR tool. The master branch should always be build-able and all the tests should be passing. We are welcoming any contribution to the code base. The master branch contains our most recent release cycle from <span class="tt">develop</span>.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md29"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
 Release</h3>
 <p>The repository is under active development and even with incremental unit test coverage where some of the tests are actually full integration tests, we require more rigorous internal testing in order to 'cut' release versions. The release is cut against a particular commit that gets approved. The general philosophy is to cut a release when a set of commits contribute to a self-containing feature or when we add major internal functionality improvements.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
 Versioning</h3>
 <p>We deploy 3 digit version strings in a form of 'Major.Minor.Revision' scheme.</p><ul>
 <li>Major version update - Major functionality changes. Might not have direct backward compatibility. For example, multiple public API parameter changes.</li>
 <li>Minor version update - Additional features. Major bug fixes. Might have some minor backward compatibility issues. For example, an extra parameter on a callback function.</li>
 <li>Revision version update - Minor features. Bug fixes. Full backward compatibility. For example, an extra fields added to the public structures with version bump.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md31"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
 Documentation</h2>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
 Related</h2>
 <ul>
 <li><a href="https://github.com/awslabs/amazon-kinesis-video-streams-producer-sdk-cpp/">CPP SDK</a></li>
 <li><a href="https://github.com/awslabs/amazon-kinesis-video-streams-producer-sdk-java/">Java SDK</a></li>
 <li><a href="https://github.com/awslabs/amazon-kinesis-video-streams-pic/">PIC</a></li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md33"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
 License</h2>
 <p>This library is licensed under the Apache 2.0 License. </p>
 </div></div><!-- contents -->
