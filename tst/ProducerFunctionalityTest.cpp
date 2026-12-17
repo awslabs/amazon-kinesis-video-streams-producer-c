@@ -1613,6 +1613,57 @@ TEST_F(ProducerFunctionalityTest, curl_timeout_idling_force_ack)
     mStreams[0] = INVALID_STREAM_HANDLE_VALUE;
 }
 
+// PutMedia is one full-duplex HTTP/1.1 request: the service streams fragment ACKs back on the connection that is still
+// uploading media. The HTTP library has to hand those response bytes to the write callback while the upload is in
+// progress. libcurl 7.74.0 does not do this when the read callback waits for data inside the callback, which
+// postReadCallback does before it falls back to CURL_READFUNC_PAUSE. Every ACK then arrives after the upload ends.
+//
+// Frames are put at real-time pace on purpose. That is the live-stream pattern where postReadCallback waits for the
+// next frame. Putting frames in a burst and then idling, as curl_timeout_idling_force_ack does, would not reproduce
+// the 7.74.0 behavior. Token rotation is pushed out because it ends the upload, which would release withheld ACKs.
+TEST_F(ProducerFunctionalityTest, fragment_acks_arrive_while_media_is_uploading)
+{
+    STREAM_HANDLE streamHandle = INVALID_STREAM_HANDLE_VALUE;
+    UINT32 i, persistedWhileUploading;
+    UINT32 totalFragments = 20;
+    UINT32 totalFrames = totalFragments * TEST_FPS;
+
+    DLOGI("Using %s", curl_version());
+
+    mStreamingRotationPeriod = MAX_ENFORCED_TOKEN_EXPIRATION_DURATION;
+
+    createDefaultProducerClient(FALSE, FUNCTIONALITY_TEST_CREATE_STREAM_TIMEOUT, FUNCTIONALITY_TEST_STOP_STREAM_TIMEOUT);
+
+    EXPECT_EQ(STATUS_SUCCESS, createTestStream(0, STREAMING_TYPE_REALTIME, TEST_MAX_STREAM_LATENCY, TEST_STREAM_BUFFER_DURATION));
+    streamHandle = mStreams[0];
+    EXPECT_TRUE(streamHandle != INVALID_STREAM_HANDLE_VALUE);
+
+    for (i = 0; i < totalFrames; ++i) {
+        EXPECT_EQ(STATUS_SUCCESS, putKinesisVideoFrame(streamHandle, &mFrame));
+        updateFrame();
+        THREAD_SLEEP(mFrame.duration);
+    }
+
+    // Snapshot before stopping: the PutMedia request body is still open at this point
+    MUTEX_LOCK(mTestCallbackLock);
+    persistedWhileUploading = mPersistedFragmentCount;
+    MUTEX_UNLOCK(mTestCallbackLock);
+
+    EXPECT_EQ(STATUS_SUCCESS, stopKinesisVideoStreamSync(streamHandle));
+    EXPECT_EQ(STATUS_SUCCESS, freeKinesisVideoStream(&streamHandle));
+    mStreams[0] = INVALID_STREAM_HANDLE_VALUE;
+
+    DLOGI("Persisted ACKs received while uploading: %u of %u fragments", persistedWhileUploading, totalFragments);
+
+    // A fragment is persisted a few seconds after it ends, so all but the last few are expected here.
+    // A library that holds response data until the upload ends delivers none.
+    EXPECT_LE(totalFragments / 2, persistedWhileUploading) << "Fragment ACKs did not reach the SDK while the PutMedia upload was in progress";
+
+    // Every fragment is persisted by the time the stream has stopped, on the one PutMedia connection
+    EXPECT_EQ(totalFragments, mPersistedFragmentCount);
+    EXPECT_EQ(1, mCurlPutMediaCount);
+}
+
 TEST_F(ProducerFunctionalityTest, token_rotation_collide_with_curl_timeout_idling_with_non_key_frame)
 {
     UINT32 j;
