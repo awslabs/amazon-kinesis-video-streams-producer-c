@@ -4,7 +4,10 @@ permissions:
   contents: read
 jobs:
   check-format:
-    runs-on: ubuntu-latest
+    # ubuntu-24.04, not ubuntu-latest: ubuntu-latest moved to Ubuntu 26.04, whose apt has no
+    # clang-format-14, so the pinned install fails before the check runs. 24.04 is the newest
+    # release that still packages clang-format-14 (14.0.6).
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -27,7 +30,7 @@ jobs:
           echo "All files are properly formatted." >> $GITHUB_STEP_SUMMARY
 
   format-and-upload:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # see check-format: 24.04 is the newest runner packaging clang-format-14
     needs: check-format
     if: failure()  # Only run this job if the check-format job fails
 
