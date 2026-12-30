@@ -32,6 +32,11 @@ typedef StreamLatencyStateMachine* PStreamLatencyStateMachine;
 extern CURLcode kvsCurlSslCtxCallback(CURL*, PVOID, PVOID);
 #endif
 
+// Defined in kvsCommonCurl (Common/Curl/CurlCall.c) and documented in Common/Curl/CurlCall.h:
+// internal helpers that log the negotiated TLS parameters once per transfer.
+extern PUBLIC_API VOID logCurlTlsKeyExchange(PVOID);
+extern PUBLIC_API BOOL isCurlFinalHttpStatusLine(PCHAR, SIZE_T);
+
 #if !defined __WINDOWS_BUILD__
 #include <signal.h>
 #endif
